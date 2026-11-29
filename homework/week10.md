@@ -1,8 +1,8 @@
 # week10
 
-> **定理 1.3.1 (贝塞尔不等式)**
+> **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是希尔伯特空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2\le\left\|x\right\|^2$.
+> 设 $\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2\le\left\|x\right\|^2$.
 
 > **注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**
 > 
@@ -18,13 +18,13 @@
 
 > **例 1.4.14 (商空间)**
 > 
-> 设 $M$ 是赋范线性空间 $X$ 的闭线性子空间, 对 $\left[x\right]\in{}X/M$ 定义 $\left\|\left[x\right]\right\|=d\left(x,M\right)=\inf_{y\in{}M}\left\|x+y\right\|$, 则 $X/M$ 是赋范线性空间, 商映射 $\pi$ 把 $X$ 的开单位球映成 $X/M$ 的开单位球; 当 $X$ 是巴拿赫空间时 $X/M$ 也是巴拿赫空间.
+> 设 $M$ 是赋范线性空间 $X$ 的闭线性子空间, 对 $\left[x\right]\in{}X/M$ 定义 $\left\|\left[x\right]\right\|=d\left(x,M\right)=\inf_{y\in{}M}\left\|x+y\right\|$, 则 $X/M$ 是赋范线性空间, 商映射 $\pi$ 把 $X$ 的开单位球映成 $X/M$ 的开单位球; 当 $X$ 是 Banach 空间时 $X/M$ 也是 Banach 空间.
 
 > **定理 1.6.9 (连续函数空间 $C\left(X\right)$ 的完备性)**
 > 
-> 设 $X$ 是紧度量空间, 对 $f\in{}C\left(X\right)$ 定义 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$, 则 $C\left(X\right)$ 是巴拿赫空间.
+> 设 $X$ 是紧度量空间, 对 $f\in{}C\left(X\right)$ 定义 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$, 则 $C\left(X\right)$ 是 Banach 空间.
 
-> **定理 1.6.11 (魏尔斯特拉斯第二逼近定理)**
+> **定理 1.6.11 (Weierstrass 第二逼近定理)**
 > 
 > 三角多项式全体在 $C\left(T\right)$ 中稠密, 这里 $T$ 是单位圆周.
 
@@ -32,15 +32,15 @@
 > 
 > 有限维赋范空间中的线性算子都是连续算子; 有限维赋范线性空间中依范数收敛等价于按坐标收敛.
 
-> **定理 2.2.2 (希尔伯特空间上的里斯表示定理)**
+> **定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**
 > 
-> 设 $H$ 是希尔伯特空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F\left(x\right)=\left\langle{}x,y\right\rangle$ 对一切 $x\in{}H$ 成立, 且 $\left\|F\right\|=\left\|y\right\|$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F\left(x\right)=\left\langle{}x,y\right\rangle$ 对一切 $x\in{}H$ 成立, 且 $\left\|F\right\|=\left\|y\right\|$.
 
-> **定理 2.2.3 ($l^p$ 空间上的里斯表示定理)**
+> **定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)**
 > 
 > 设 $1\le{}p<\infty$, $\frac1p+\frac1q=1$. 若 $f$ 是 $l^p$ 上的连续线性泛函, 则存在唯一的 $\eta\in{}l^q$ 使 $f\left(x\right)=\sum_{\nu=1}^\infty{}x_\nu\eta_\nu$ 对一切 $x\in{}l^p$ 成立, 且 $\left\|f\right\|=\left\|\eta\right\|_q$; 特别地 $\left(l^1\right)^*=l^\infty$.
 
-> **定理 2.3.1 (哈恩-巴拿赫延拓定理)**
+> **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
 > 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\left\|f\right\|=\left\|f_0\right\|$.
 
@@ -64,7 +64,7 @@
 > 
 > 称 $X$ 中的点列 $\left\{x_n\right\}$ 弱收敛于 $x$ (记作 $x_n\rightharpoonup{x}$) 是指对任意 $f\in{}X^*$ 有 $f\left(x_n\right)\to{}f\left(x\right)$; 称 $X^*$ 中的点列 $\left\{f_n\right\}$ 弱*收敛于 $f$ (记作 $f_n\overset{w^*}{\longrightarrow}f$) 是指对任意 $x\in{}X$ 有 $f_n\left(x\right)\to{}f\left(x\right)$.
 
-> **定理 2.5.2 (连续函数空间上的里斯表示定理)**
+> **定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**
 > 
 > 设 $X$ 是紧度量空间, 对 $C\left(X\right)$ 上的连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f\left(x\right)=\int_Xx\left(t\right)\,\mathrm{d}\mu\left(t\right)$ 对一切 $x\in{}C\left(X\right)$ 成立, 并且 $\left\|f\right\|=\left|\mu\right|\left(X\right)$.
 
@@ -86,11 +86,11 @@
 
 > **定理 3.2.3 (范数等价定理)**
 > 
-> 设 $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$ 是线性空间 $X$ 上的两个范数. 如果 $X$ 按这两个范数都成为巴拿赫空间, 并且 $\left\|\cdot\right\|_1$ 弱于 $\left\|\cdot\right\|_2$, 那么 $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$ 等价.
+> 设 $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$ 是线性空间 $X$ 上的两个范数. 如果 $X$ 按这两个范数都成为 Banach 空间, 并且 $\left\|\cdot\right\|_1$ 弱于 $\left\|\cdot\right\|_2$, 那么 $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$ 等价.
 
 > **定理 3.2.4 (单射算子的值域闭性与下有界性)**
 > 
-> 设 $X,Y$ 是巴拿赫空间, $T\in{}B\left(X,Y\right)$. 若 $T$ 为单射, 则 $T$ 的值域 $R\left(T\right)$ 是闭的, 当且仅当 $T$ 是下有界的, 即存在 $c>0$ 使得对任意 $x\in{}X$ 有 $\left\|Tx\right\|\ge{}c\left\|x\right\|$.
+> 设 $X,Y$ 是 Banach 空间, $T\in{}B\left(X,Y\right)$. 若 $T$ 为单射, 则 $T$ 的值域 $R\left(T\right)$ 是闭的, 当且仅当 $T$ 是下有界的, 即存在 $c>0$ 使得对任意 $x\in{}X$ 有 $\left\|Tx\right\|\ge{}c\left\|x\right\|$.
 
 ## 2.5-10 (零化子与预零化子的对合)
 
@@ -150,7 +150,7 @@ $$
 
 故 $h\in\left(X/M\right)^*$ 且 $\pi^*h=f$. 于是 $R\left(\pi^*\right)=M^{\perp}$.
 
-再说明 $\left(\pi^*\right)^*:X^{**}\to\left(X/M\right)^{**}$ 是满射. 一般地, 设 $T\in{}B\left(Y,Z\right)$ 满足 $\left\|Ty\right\|=\left\|y\right\|$, 则 $T^*:Z^*\to{}Y^*$ 是满射: 任给 $g\in{}Y^*$, 在子空间 $T\left(Y\right)$ 上令 $\varphi\left(Ty\right)=g\left(y\right)$, 由等距性 $\varphi$ 良定义且 $\left|\varphi\left(Ty\right)\right|\le\left\|g\right\|\left\|Ty\right\|$, 即 $\varphi$ 是 $T\left(Y\right)$ 上的有界线性泛函; 由**定理 2.3.1 (哈恩-巴拿赫延拓定理)** (复情形对其实部应用), 把 $\varphi$ 保范延拓为 $\psi\in{}Z^*$, 则 $T^*\psi=g$. 取 $Y=X/M$, $Z=X$, $T=\pi^*$, 即得 $\left(\pi^*\right)^*$ 满射.
+再说明 $\left(\pi^*\right)^*:X^{**}\to\left(X/M\right)^{**}$ 是满射. 一般地, 设 $T\in{}B\left(Y,Z\right)$ 满足 $\left\|Ty\right\|=\left\|y\right\|$, 则 $T^*:Z^*\to{}Y^*$ 是满射: 任给 $g\in{}Y^*$, 在子空间 $T\left(Y\right)$ 上令 $\varphi\left(Ty\right)=g\left(y\right)$, 由等距性 $\varphi$ 良定义且 $\left|\varphi\left(Ty\right)\right|\le\left\|g\right\|\left\|Ty\right\|$, 即 $\varphi$ 是 $T\left(Y\right)$ 上的有界线性泛函; 由**定理 2.3.1 (Hahn-Banach 延拓定理)** (复情形对其实部应用), 把 $\varphi$ 保范延拓为 $\psi\in{}Z^*$, 则 $T^*\psi=g$. 取 $Y=X/M$, $Z=X$, $T=\pi^*$, 即得 $\left(\pi^*\right)^*$ 满射.
 
 任取 $\Lambda\in\left(X/M\right)^{**}$. 由上一段, 存在 $x^{**}\in{}X^{**}$ 使 $\left(\pi^*\right)^*\left(x^{**}\right)=\Lambda$. 由 $X$ 自反, 存在 $x\in{}X$ 使 $x^{**}=J_Xx$. 于是对任意 $h\in\left(X/M\right)^*$,
 
@@ -176,7 +176,7 @@ $$
 
 必要性. 固定 $t\in[a,b]$, 令 $\delta_t\left(x\right)=x\left(t\right)$. 则 $\left|\delta_t\left(x\right)\right|\le\left\|x\right\|$, 故 $\delta_t\in{}C\left[a,b\right]^*$. 由**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n\rightharpoonup{x}_0$ 给出 $\delta_t\left(x_n\right)\to\delta_t\left(x_0\right)$, 即 $x_n\left(t\right)\to{}x_0\left(t\right)$.
 
-充分性. 设 $x_n\left(t\right)\to{}x_0\left(t\right)$ 对一切 $t\in[a,b]$ 成立. 任给 $f\in{}C\left[a,b\right]^*$, 由**定理 2.5.2 (连续函数空间上的里斯表示定理)**, 存在 $\left[a,b\right]$ 上唯一的全有限广义测度 $\mu$ 使得
+充分性. 设 $x_n\left(t\right)\to{}x_0\left(t\right)$ 对一切 $t\in[a,b]$ 成立. 任给 $f\in{}C\left[a,b\right]^*$, 由**定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**, 存在 $\left[a,b\right]$ 上唯一的全有限广义测度 $\mu$ 使得
 
 $$
 f\left(x\right)=\int_a^bx\left(t\right)\,\mathrm{d}\mu\left(t\right),\quad\forall{}x\in{}C\left[a,b\right],
@@ -194,7 +194,7 @@ $\blacksquare$
 
 ## 2.5-13 ($L^1$ 中弱收敛的测度刻画)
 
-设 $\left\{f_n\right\}$ 是 $L^1\left[0,1\right]$ 中的一致有界点列. 证明: $f_n$ 弱收敛于一个可积函数 $f$, 当且仅当对任意 $\left[0,1\right]$ 中勒贝格可测集 $E$ 成立
+设 $\left\{f_n\right\}$ 是 $L^1\left[0,1\right]$ 中的一致有界点列. 证明: $f_n$ 弱收敛于一个可积函数 $f$, 当且仅当对任意 $\left[0,1\right]$ 中 Lebesgue 可测集 $E$ 成立
 
 $$
 \lim_{n\to\infty}\int_Ef_n\,\mathrm{d}m=\int_Ef\,\mathrm{d}m.
@@ -238,7 +238,7 @@ $$
 
 每个 $x_n$ 只有有限个非零分量, 故 $x_n\in{}c_0$.
 
-由**定理 2.2.3 ($l^p$ 空间上的里斯表示定理)** (取 $p=1$), $\left(l^1\right)^*=l^\infty$, 即 $l^\infty$ 是 $l^1$ 的对偶, 其上弱*收敛就是与一切 $\eta\in{}l^1$ 配对后收敛. 对 $\eta=\left(\eta_k\right)\in{}l^1$,
+由**定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)** (取 $p=1$), $\left(l^1\right)^*=l^\infty$, 即 $l^\infty$ 是 $l^1$ 的对偶, 其上弱*收敛就是与一切 $\eta\in{}l^1$ 配对后收敛. 对 $\eta=\left(\eta_k\right)\in{}l^1$,
 
 $$
 \left|\left\langle{}x_n-x,\eta\right\rangle\right|=\left|\sum_{k=n+1}^\infty{}x_k\eta_k\right|\le\left\|x\right\|_\infty\sum_{k=n+1}^\infty\left|\eta_k\right|\to0,
@@ -248,11 +248,11 @@ $$
 
 $\blacksquare$
 
-## 2.5-15 ($L^\infty$ 的弱*逼近与傅里叶系数的唯一性)
+## 2.5-15 ($L^\infty$ 的弱*逼近与 Fourier 系数的唯一性)
 
 (i) 对一个 $L^\infty[a,b]$ 函数 $f$, 给出一个 $C\left[a,b\right]$ 中的函数列 $\left\{f_n\right\}$, 使得 $\left\{f_n\right\}$ 在 $L^\infty[a,b]$ 弱*收敛于 $f$.
 
-(ii) 在第 6 题中, 我们证明了: 若一个 $L^1\left[0,2\pi\right]$ 函数 $f$ 的傅里叶系数全为零, 则 $f$ 是零函数. 使用 (i) 给出这个结果的直接证明.
+(ii) 在第 6 题中, 我们证明了: 若一个 $L^1\left[0,2\pi\right]$ 函数 $f$ 的 Fourier 系数全为零, 则 $f$ 是零函数. 使用 (i) 给出这个结果的直接证明.
 
 ### 解答 2.5-15
 
@@ -262,7 +262,7 @@ $$
 f_n=g_n\min\left\{1,\frac{M}{\left|g_n\right|}\right\}
 $$
 
-($g_n=0$ 处取值 $0$), 即把 $g_n$ 径向截断到闭圆盘 $\left|z\right|\le{}M$. 圆盘上的度量投影是 $1$-利普希茨的, 故 $\left|f_n-f\right|\le\left|g_n-f\right|$ 逐点; 又 $f_n\in{}C\left[a,b\right]$ 且 $\left\|f_n\right\|_\infty\le{}M$, 于是 $\left\|f_n-f\right\|_1<\frac1n$.
+($g_n=0$ 处取值 $0$), 即把 $g_n$ 径向截断到闭圆盘 $\left|z\right|\le{}M$. 圆盘上的度量投影是 $1$-Lipschitz 的, 故 $\left|f_n-f\right|\le\left|g_n-f\right|$ 逐点; 又 $f_n\in{}C\left[a,b\right]$ 且 $\left\|f_n\right\|_\infty\le{}M$, 于是 $\left\|f_n-f\right\|_1<\frac1n$.
 
 任给 $h\in{}L^1\left[a,b\right]$ 与 $K>0$, 记 $h_K=h\chi_{\left\{\left|h\right|\le{}K\right\}}$. 则
 
@@ -274,7 +274,7 @@ $$
 
 $\blacksquare$
 
-(ii) 把 $\left[0,2\pi\right]$ 上的 $f$ 按 $2\pi$ 周期延拓, 看作 $T$ 上的可积函数, 于是 $\hat{f}\left(n\right)$ 就是它在 $T$ 上的傅里叶系数, 且题设即
+(ii) 把 $\left[0,2\pi\right]$ 上的 $f$ 按 $2\pi$ 周期延拓, 看作 $T$ 上的可积函数, 于是 $\hat{f}\left(n\right)$ 就是它在 $T$ 上的 Fourier 系数, 且题设即
 
 $$
 \frac1{2\pi}\int_0^{2\pi}f\left(t\right)\mathrm{e}^{-\mathrm{i}nt}\,\mathrm{d}t=0,\quad\forall{}n\in\mathbb{Z}.
@@ -286,7 +286,7 @@ $$
 \frac1{2\pi}\int_0^{2\pi}f\left(t\right)\overline{p\left(t\right)}\,\mathrm{d}t=\sum_{k=-N}^N\overline{a_k}\hat{f}\left(k\right)=0.
 $$
 
-由**定理 1.6.11 (魏尔斯特拉斯第二逼近定理)**, 三角多项式在 $C\left(T\right)$ 中稠密, 故对任意 $g\in{}C\left(T\right)$, 取 $p$ 使 $\left\|g-p\right\|_\infty<\varepsilon$, 得
+由**定理 1.6.11 (Weierstrass 第二逼近定理)**, 三角多项式在 $C\left(T\right)$ 中稠密, 故对任意 $g\in{}C\left(T\right)$, 取 $p$ 使 $\left\|g-p\right\|_\infty<\varepsilon$, 得
 
 $$
 \left|\frac1{2\pi}\int_0^{2\pi}f\left(t\right)\overline{g\left(t\right)}\,\mathrm{d}t\right|\le\left\|f\right\|_1\left\|g-p\right\|_\infty\to0,
@@ -306,9 +306,9 @@ $$
 
 $\blacksquare$
 
-## 2.5-16 (希尔伯特空间弱拓扑与范数拓扑一致的条件)
+## 2.5-16 (Hilbert 空间弱拓扑与范数拓扑一致的条件)
 
-对希尔伯特空间 $H$, 证明: $H$ 上的范数拓扑和弱拓扑是一致的, 当且仅当 $H$ 是有限维空间.
+对 Hilbert 空间 $H$, 证明: $H$ 上的范数拓扑和弱拓扑是一致的, 当且仅当 $H$ 是有限维空间.
 
 ### 解答 2.5-16
 
@@ -322,13 +322,13 @@ $$
 
 $\blacksquare$
 
-再设 $\dim{}H=\infty$. 取 $H$ 中线性无关点列, 经格拉姆-施密特正交化得标准正交列 $\left\{e_n\right\}$. 由**定理 1.3.1 (贝塞尔不等式)**, 对任意 $y\in{}H$,
+再设 $\dim{}H=\infty$. 取 $H$ 中线性无关点列, 经 Gram-Schmidt 正交化得标准正交列 $\left\{e_n\right\}$. 由**定理 1.3.1 (Bessel 不等式)**, 对任意 $y\in{}H$,
 
 $$
 \sum_{n=1}^\infty\left|\left\langle{}e_n,y\right\rangle\right|^2\le\left\|y\right\|^2,
 $$
 
-故 $\left\langle{}e_n,y\right\rangle\to0$. 由**定理 2.2.2 (希尔伯特空间上的里斯表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\left\langle\cdot,y\right\rangle$, 故 $f\left(e_n\right)\to0=f\left(0\right)$, 即 $e_n\rightharpoonup0$. 但 $\left\|e_n\right\|=1$, 故 $\left\{e_n\right\}$ 不依范数收敛于 $0$.
+故 $\left\langle{}e_n,y\right\rangle\to0$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\left\langle\cdot,y\right\rangle$, 故 $f\left(e_n\right)\to0=f\left(0\right)$, 即 $e_n\rightharpoonup0$. 但 $\left\|e_n\right\|=1$, 故 $\left\{e_n\right\}$ 不依范数收敛于 $0$.
 
 若两种拓扑一致, 则依弱拓扑收敛的点列必依范数拓扑收敛到同一极限; $\left\{e_n\right\}$ 给出矛盾. 故两种拓扑不一致.
 
@@ -354,9 +354,9 @@ $$
 
 $\blacksquare$
 
-## 2.5-18 (希尔伯特空间中范数收敛的弱收敛刻画)
+## 2.5-18 (Hilbert 空间中范数收敛的弱收敛刻画)
 
-对希尔伯特空间 $X$ 中点列 $\left\{x_n\right\}$, 证明: $\left\{x_n\right\}$ 按范数收敛于 $x$, 当且仅当 $\left\{x_n\right\}$ 弱收敛于 $x$ 且
+对 Hilbert 空间 $X$ 中点列 $\left\{x_n\right\}$, 证明: $\left\{x_n\right\}$ 按范数收敛于 $x$, 当且仅当 $\left\{x_n\right\}$ 弱收敛于 $x$ 且
 
 $$
 \lim_{n\to\infty}\left\|x_n\right\|=\left\|x\right\|.
@@ -374,7 +374,7 @@ $$
 
 $\blacksquare$
 
-充分性. 设 $x_n\rightharpoonup{x}$ 且 $\left\|x_n\right\|\to\left\|x\right\|$. 由**定理 2.2.2 (希尔伯特空间上的里斯表示定理)**, $y\mapsto\left\langle{}y,x\right\rangle$ 是 $X$ 上的连续线性泛函, 故 $\left\langle{}x_n,x\right\rangle\to\left\langle{}x,x\right\rangle=\left\|x\right\|^2$. 于是
+充分性. 设 $x_n\rightharpoonup{x}$ 且 $\left\|x_n\right\|\to\left\|x\right\|$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $y\mapsto\left\langle{}y,x\right\rangle$ 是 $X$ 上的连续线性泛函, 故 $\left\langle{}x_n,x\right\rangle\to\left\langle{}x,x\right\rangle=\left\|x\right\|^2$. 于是
 
 $$
 \left\|x_n-x\right\|^2=\left\|x_n\right\|^2-2\operatorname{Re}\left\langle{}x_n,x\right\rangle+\left\|x\right\|^2\to\left\|x\right\|^2-2\left\|x\right\|^2+\left\|x\right\|^2=0.
@@ -386,7 +386,7 @@ $\blacksquare$
 
 ## 3.2-1 (值域闭的商空间刻画)
 
-设 $X,Y$ 是巴拿赫空间, $T\in{}B\left(X,Y\right)$. 证明: $R\left(T\right)$ 是闭的当且仅当存在 $c>0$, 使得对任意 $x\in{}X$ 有
+设 $X,Y$ 是 Banach 空间, $T\in{}B\left(X,Y\right)$. 证明: $R\left(T\right)$ 是闭的当且仅当存在 $c>0$, 使得对任意 $x\in{}X$ 有
 
 $$
 c\left\|Tx\right\|\ge{}d\left(x,\ker{}T\right).
@@ -394,7 +394,7 @@ $$
 
 ### 解答 3.2-1
 
-$\ker{}T=T^{-1}\left(0\right)$ 是 $X$ 的闭线性子空间. 按**例 1.4.14 (商空间)**, $X/\ker{}T$ 是巴拿赫空间, 且 $\left\|\left[x\right]\right\|=d\left(x,\ker{}T\right)$.
+$\ker{}T=T^{-1}\left(0\right)$ 是 $X$ 的闭线性子空间. 按**例 1.4.14 (商空间)**, $X/\ker{}T$ 是 Banach 空间, 且 $\left\|\left[x\right]\right\|=d\left(x,\ker{}T\right)$.
 
 令 $\widetilde{T}\left(\left[x\right]\right)=Tx$. 若 $\left[x\right]=\left[x'\right]$, 则 $x-x'\in\ker{}T$, $Tx=Tx'$, 故 $\widetilde{T}$ 良定义; 它显然线性, 且 $\left\|\widetilde{T}\left(\left[x\right]\right)\right\|=\left\|Tx\right\|$. 又 $T$ 在 $\ker{}T$ 上为零, 故 $\left\|Tx\right\|=\left\|T\left(x+y\right)\right\|\le\left\|T\right\|\left\|x+y\right\|$ 对一切 $y\in\ker{}T$ 成立, 取 $y$ 使 $\left\|x+y\right\|$ 接近 $d\left(x,\ker{}T\right)$, 得 $\left\|Tx\right\|\le\left\|T\right\|d\left(x,\ker{}T\right)=\left\|T\right\|\left\|\left[x\right]\right\|$, 故 $\widetilde{T}$ 有界. 于是 $\widetilde{T}\in{}B\left(X/\ker{}T,Y\right)$, $R\left(\widetilde{T}\right)=R\left(T\right)$. 又 $\widetilde{T}\left(\left[x\right]\right)=0$ 蕴含 $Tx=0$, 即 $x\in\ker{}T$, $\left[x\right]=0$, 故 $\widetilde{T}$ 是单射.
 
@@ -416,13 +416,13 @@ $$
 \left\|f\right\|_1=\int_{\left[0,1\right]}\left|f\left(t\right)\right|\,\mathrm{d}m\left(t\right)
 $$
 
-不是巴拿赫空间.
+不是 Banach 空间.
 
 ### 解答 3.2-2
 
-记 $\left\|f\right\|_\infty=\max_{t\in[0,1]}\left|f\left(t\right)\right|$. 因 $\int_0^1\left|f\right|\,\mathrm{d}m\le\left\|f\right\|_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\left\|\cdot\right\|_1$ 弱于 $\left\|\cdot\right\|_\infty$. 由**定理 1.6.9 (连续函数空间 $C\left(X\right)$ 的完备性)** (取 $X=\left[0,1\right]$), $\left(C\left[0,1\right],\left\|\cdot\right\|_\infty\right)$ 是巴拿赫空间.
+记 $\left\|f\right\|_\infty=\max_{t\in[0,1]}\left|f\left(t\right)\right|$. 因 $\int_0^1\left|f\right|\,\mathrm{d}m\le\left\|f\right\|_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\left\|\cdot\right\|_1$ 弱于 $\left\|\cdot\right\|_\infty$. 由**定理 1.6.9 (连续函数空间 $C\left(X\right)$ 的完备性)** (取 $X=\left[0,1\right]$), $\left(C\left[0,1\right],\left\|\cdot\right\|_\infty\right)$ 是 Banach 空间.
 
-若 $\left(C\left[0,1\right],\left\|\cdot\right\|_1\right)$ 也是巴拿赫空间, 则由**定理 3.2.3 (范数等价定理)**, 两个范数等价, 特别存在 $C>0$ 使
+若 $\left(C\left[0,1\right],\left\|\cdot\right\|_1\right)$ 也是 Banach 空间, 则由**定理 3.2.3 (范数等价定理)**, 两个范数等价, 特别存在 $C>0$ 使
 
 $$
 \left\|f\right\|_\infty\le{}C\left\|f\right\|_1,\quad\forall{}f\in{}C\left[0,1\right].
@@ -434,13 +434,13 @@ $$
 \left\|f_n\right\|_1=\int_0^{1/n}\left(1-nt\right)\,\mathrm{d}t=\frac1{2n}.
 $$
 
-于是 $1=\left\|f_n\right\|_\infty\le\frac{C}{2n}\to0$, 矛盾. 故 $\left(C\left[0,1\right],\left\|\cdot\right\|_1\right)$ 不是巴拿赫空间.
+于是 $1=\left\|f_n\right\|_\infty\le\frac{C}{2n}\to0$, 矛盾. 故 $\left(C\left[0,1\right],\left\|\cdot\right\|_1\right)$ 不是 Banach 空间.
 
 $\blacksquare$
 
 ## 3.2-3 (乘子算子的范数与可逆性)
 
-对勒贝格可测函数 $\varphi\in{}L^\infty[0,1]$, 定义 $L^2\left[0,1\right]$ 上的有界线性算子 $M_\varphi$ 为
+对 Lebesgue 可测函数 $\varphi\in{}L^\infty[0,1]$, 定义 $L^2\left[0,1\right]$ 上的有界线性算子 $M_\varphi$ 为
 
 $$
 M_\varphi\left(f\right)=\varphi{}f,\quad\forall{}f\in{}L^2\left[0,1\right].

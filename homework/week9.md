@@ -12,7 +12,7 @@
 > 
 > 如果赋范线性空间 $X$ 是无限维的, 那么 $X$ 的单位球不是相对列紧的.
 
-> **定理 2.3.1 (哈恩-巴拿赫延拓定理)**
+> **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
 > 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\left\|f\right\|=\left\|f_0\right\|$.
 
@@ -56,7 +56,7 @@
 > 
 > 设 $\left(X,\mathcal{R}\right)$ 是一个可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对赋范线性空间 $L^p\left(X,\mu\right)$ ($1\le{}p<\infty$) 上的一个连续线性泛函 $\psi$, 都存在唯一的 $g\in{}L^q\left(X,\mu\right)$ ($\frac1p+\frac1q=1$), 使得 $\psi\left(f\right)=\int_Xf\left(x\right)g\left(x\right)\,\mathrm{d}\mu\left(x\right)$, $\forall{}f\in{}L^p\left(X,\mu\right)$, 且此时 $\left\|\psi\right\|=\left\|g\right\|_q$.
 
-> **定理 2.5.2 (里斯表示定理)**
+> **定理 2.5.2 (Riesz 表示定理)**
 > 
 > 设 $X$ 是紧度量空间. 对实 (复) 连续函数空间 $C\left(X\right)$ 上的一个连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f\left(x\right)=\int_Xx\left(t\right)\,\mathrm{d}\mu\left(t\right)$, $\forall{}x\in{}C\left(X\right)$, 并且 $\left\|f\right\|=\left|\mu\right|\left(X\right)$, 这里 $\left|\mu\right|$ 是 $\mu$ 的全变差测度.
 
@@ -72,7 +72,7 @@
 > 
 > 设 $A$ 是度量空间 $X$ 的一个子集, 如果 $A$ 的闭包 $\overline{A}$ 不含有 $X$ 的非空开集, 即 $\overline{A}$ 没有内点, 则称 $A$ 在 $X$ 中是疏朗的.
 
-> **定理 3.1.1 (贝尔纲定理)**
+> **定理 3.1.1 (Baire 纲定理)**
 > 
 > 完备度量空间是第二纲的.
 
@@ -384,7 +384,7 @@ $$
 
 ### 解答 2.5-1
 
-勒贝格测度是 $\mathbb{R}$ 上的 $\sigma$-有限测度, 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**, 存在唯一的 $\beta\in{}L^q\left(\mathbb{R}\right)$ 使上式成立, 且
+Lebesgue 测度是 $\mathbb{R}$ 上的 $\sigma$-有限测度, 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**, 存在唯一的 $\beta\in{}L^q\left(\mathbb{R}\right)$ 使上式成立, 且
 
 $$
 \left\|F\right\|=\left\|\beta\right\|_q.
@@ -454,7 +454,7 @@ $\blacksquare$
 
 ## 2.5-4 ($C_0\left(\mathbb{R}\right)$ 上的泛函与有界变差函数)
 
-对巴拿赫空间 $C_0\left(\mathbb{R}\right)=\left\{f\in{}C\left(\mathbb{R}\right):\lim_{\left|x\right|\to\infty}f\left(x\right)=0\right\}$, 设 $F\in{}C_0\left(\mathbb{R}\right)^*$, 证明: 存在直线上的有界变差函数 $\alpha\left(x\right)$, 使得
+对 Banach 空间 $C_0\left(\mathbb{R}\right)=\left\{f\in{}C\left(\mathbb{R}\right):\lim_{\left|x\right|\to\infty}f\left(x\right)=0\right\}$, 设 $F\in{}C_0\left(\mathbb{R}\right)^*$, 证明: 存在直线上的有界变差函数 $\alpha\left(x\right)$, 使得
 
 $$
 F\left(f\right)=\int_{\mathbb{R}}f\left(x\right)\,\mathrm{d}\alpha\left(x\right),\quad\forall{}f\in{}C_0\left(\mathbb{R}\right).
@@ -470,7 +470,7 @@ $$
 
 是 $C\left(\overline{\mathbb{R}}\right)$ 的闭线性子空间, 两者范数相同.
 
-对实赋范线性空间 $C\left(\overline{\mathbb{R}}\right)$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\left\|\operatorname{Re}F\right\|=\left\|F\right\|$. 由**定理 2.3.1 (哈恩-巴拿赫延拓定理)**, 存在 $\widetilde{g}\in{}C\left(\overline{\mathbb{R}}\right)^*$, 使 $\widetilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\left\|\widetilde{g}\right\|=\left\|F\right\|$. 令
+对实赋范线性空间 $C\left(\overline{\mathbb{R}}\right)$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\left\|\operatorname{Re}F\right\|=\left\|F\right\|$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\widetilde{g}\in{}C\left(\overline{\mathbb{R}}\right)^*$, 使 $\widetilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\left\|\widetilde{g}\right\|=\left\|F\right\|$. 令
 
 $$
 \widetilde{F}\left(g\right)=\widetilde{g}\left(g\right)-\mathrm{i}\widetilde{g}\left(\mathrm{i}g\right),\quad{}g\in{}C\left(\overline{\mathbb{R}}\right),
@@ -478,7 +478,7 @@ $$
 
 则 $\widetilde{F}$ 是复线性的, 在 $C_0\left(\mathbb{R}\right)$ 上与 $F$ 一致, 且 $\left\|\widetilde{F}\right\|=\left\|F\right\|$.
 
-由**定理 2.5.2 (里斯表示定理)**, 存在 $\overline{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
+由**定理 2.5.2 (Riesz 表示定理)**, 存在 $\overline{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
 
 $$
 \widetilde{F}\left(g\right)=\int_{\overline{\mathbb{R}}}g\,\mathrm{d}\mu,\quad\forall{}g\in{}C\left(\overline{\mathbb{R}}\right),
@@ -530,7 +530,7 @@ $\blacksquare$
 
 ## 2.5-9 (自反性与对偶空间的自反性)
 
-设 $X$ 是巴拿赫空间, 证明: $X$ 是自反的充要条件是 $X^*$ 是自反的.
+设 $X$ 是 Banach 空间, 证明: $X$ 是自反的充要条件是 $X^*$ 是自反的.
 
 ### 解答 2.5-9
 
@@ -578,13 +578,13 @@ $$
 
 $\blacksquare$
 
-## 3.1-4 (巴拿赫空间与可列个相对列紧集)
+## 3.1-4 (Banach 空间与可列个相对列紧集)
 
-证明无限维的巴拿赫空间不能分解成可列个相对列紧集的并集.
+证明无限维的 Banach 空间不能分解成可列个相对列紧集的并集.
 
 ### 解答 3.1-4
 
-设 $X$ 是无限维巴拿赫空间, 且
+设 $X$ 是无限维 Banach 空间, 且
 
 $$
 X=\bigcup_{n=1}^{\infty}K_n,
@@ -596,13 +596,13 @@ $$
 
 $\blacksquare$
 
-于是每个 $K_n$ 的闭包没有内点, 按**定义 3.1.1 (疏朗集)**, $K_n$ 是疏朗集; 故 $X$ 是可数个疏朗集之并, 即 $X$ 是第一纲集. 但 $X$ 是巴拿赫空间, 完备, 由**定理 3.1.1 (贝尔纲定理)**, $X$ 是第二纲集, 矛盾. 故 $X$ 不能分解成可列个相对列紧集的并集.
+于是每个 $K_n$ 的闭包没有内点, 按**定义 3.1.1 (疏朗集)**, $K_n$ 是疏朗集; 故 $X$ 是可数个疏朗集之并, 即 $X$ 是第一纲集. 但 $X$ 是 Banach 空间, 完备, 由**定理 3.1.1 (Baire 纲定理)**, $X$ 是第二纲集, 矛盾. 故 $X$ 不能分解成可列个相对列紧集的并集.
 
 $\blacksquare$
 
-## 3.1-5 (巴拿赫空间与可列个有限维子空间)
+## 3.1-5 (Banach 空间与可列个有限维子空间)
 
-设 $X$ 是无限维的巴拿赫空间. 证明不存在一列有限维的子空间 $\left\{L_n\right\}$, 使得
+设 $X$ 是无限维的 Banach 空间. 证明不存在一列有限维的子空间 $\left\{L_n\right\}$, 使得
 
 $$
 X=\bigcup_{n=1}^{\infty}L_n.
@@ -620,6 +620,6 @@ $$
 
 于是对任意 $x\ne0$, 有 $\left\|\frac{r}{2\left\|x\right\|}x\right\|=\frac{r}{2}<{r}$, 故 $\frac{r}{2\left\|x\right\|}x\in{}L_n$, 再由 $L_n$ 线性得 $x\in{}L_n$; 于是 $X=L_n$, 矛盾.
 
-按**定义 3.1.1 (疏朗集)**, $L_n$ 是疏朗集. 若 $X=\bigcup_{n=1}^{\infty}L_n$, 则 $X$ 是可数个疏朗集之并, 即第一纲集, 与**定理 3.1.1 (贝尔纲定理)** (完备度量空间是第二纲的) 矛盾. 故不存在这样的 $\left\{L_n\right\}$.
+按**定义 3.1.1 (疏朗集)**, $L_n$ 是疏朗集. 若 $X=\bigcup_{n=1}^{\infty}L_n$, 则 $X$ 是可数个疏朗集之并, 即第一纲集, 与**定理 3.1.1 (Baire 纲定理)** (完备度量空间是第二纲的) 矛盾. 故不存在这样的 $\left\{L_n\right\}$.
 
 $\blacksquare$

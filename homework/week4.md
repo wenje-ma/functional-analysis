@@ -10,17 +10,17 @@
 
 > **习题 1.2-13 (内积空间的可数直和)**
 > 
-> 设 $R_n$ 都是内积空间, $R=\left\{\left\{x_n\right\}:x_n\in{}R_n,\sum_n\left\|x_n\right\|^2<\infty\right\}$ 按 $\left\langle\left\{x_n\right\},\left\{y_n\right\}\right\rangle=\sum_n\left\langle{}x_n,y_n\right\rangle$ 成为内积空间; 若每个 $R_n$ 是希尔伯特空间, 则 $R$ 也是希尔伯特空间.
+> 设 $R_n$ 都是内积空间, $R=\left\{\left\{x_n\right\}:x_n\in{}R_n,\sum_n\left\|x_n\right\|^2<\infty\right\}$ 按 $\left\langle\left\{x_n\right\},\left\{y_n\right\}\right\rangle=\sum_n\left\langle{}x_n,y_n\right\rangle$ 成为内积空间; 若每个 $R_n$ 是 Hilbert 空间, 则 $R$ 也是 Hilbert 空间.
 
-> **定义 1.2.1 (哈梅尔基与维数)**
+> **定义 1.2.1 (Hamel 基与维数)**
 > 
-> 线性空间 $X$ 上的一个极大线性无关组称为 $X$ 的一组哈梅尔基; 若哈梅尔基中只有有限个元素, 则称 $X$ 是有限维线性空间.
+> 线性空间 $X$ 上的一个极大线性无关组称为 $X$ 的一组 Hamel 基; 若 Hamel 基中只有有限个元素, 则称 $X$ 是有限维线性空间.
 
 > **定义 1.2.2 (半范数与范数)**
 > 
 > 设 $X$ 是 $\mathbb{K}$ 上的线性空间. 若每个 $x\in{}X$ 对应实数 $\left\|x\right\|$, 满足 (i) $\left\|x\right\|\ge0$; (ii) $\left\|\alpha{}x\right\|=\left|\alpha\right|\left\|x\right\|$; (iii) $\left\|x+y\right\|\le\left\|x\right\|+\left\|y\right\|$, 则称 $\left\|\cdot\right\|$ 为半范数. 若还满足 $\left\|x\right\|=0\Leftrightarrow{}x=0$, 则称 $\left\|\cdot\right\|$ 为范数, $\left(X,\left\|\cdot\right\|\right)$ 称为赋范线性空间. 范数诱导度量 $d\left(x,y\right)=\left\|x-y\right\|$, 且 $\left\|\cdot\right\|$ 在该度量拓扑下连续.
 
-> **定理 1.2.2 (毕达哥拉斯定理)**
+> **定理 1.2.2 (Pythagoras 定理)**
 > 
 > 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\left\|x+y\right\|^2=\left\|x\right\|^2+\left\|y\right\|^2$.
 
@@ -28,25 +28,25 @@
 > 
 > 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\left\langle{}x,y\right\rangle\in\mathbb{K}$, 满足: (i) 共轭对称性 $\left\langle{}x,y\right\rangle=\overline{\left\langle{}y,x\right\rangle}$; (ii) 对第一变元的线性性 $\left\langle\alpha{}x+\beta{}y,z\right\rangle=\alpha\left\langle{}x,z\right\rangle+\beta\left\langle{}y,z\right\rangle$; (iii) 正定性 $\left\langle{}x,x\right\rangle\ge0$ 且 $\left\langle{}x,x\right\rangle=0$ 当且仅当 $x=0$, 则称 $\left\langle\cdot,\cdot\right\rangle$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
-> **引理 1.2.3 (柯西-施瓦茨不等式)**
+> **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
 > 对内积空间中任意 $x,y$, 成立 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$.
 
-> **例 1.2.12 ($C\left[a,b\right]$ 是巴拿赫空间)**
+> **例 1.2.12 ($C\left[a,b\right]$ 是 Banach 空间)**
 > 
-> 有限闭区间 $\left[a,b\right]$ 上的连续函数空间 $C\left[a,b\right]$ 按范数 $\left\|f\right\|=\max_{x\in\left[a,b\right]}\left|f\left(x\right)\right|$ 是巴拿赫空间.
+> 有限闭区间 $\left[a,b\right]$ 上的连续函数空间 $C\left[a,b\right]$ 按范数 $\left\|f\right\|=\max_{x\in\left[a,b\right]}\left|f\left(x\right)\right|$ 是 Banach 空间.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是希尔伯特空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, 帕塞瓦尔等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **定理 1.3.3 (标准正交系可扩张为标准正交基)**
 > 
-> 希尔伯特空间 $H$ 中的任意标准正交系都可扩张为 $H$ 的一组标准正交基.
+> Hilbert 空间 $H$ 中的任意标准正交系都可扩张为 $H$ 的一组标准正交基.
 
-> **例 1.3.9 (埃尔米特多项式构成完备正交系)**
+> **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
-> 令 $H_n\left(t\right)=\left(-1\right)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为埃尔米特多项式, 则加权多项式族 $\psi_n\left(t\right)=\left(2^nn!\sqrt\pi\right)^{-1/2}\mathrm{e}^{-t^2/2}H_n\left(t\right)$ 组成 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中的完备标准正交系; 特别地, 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备.
+> 令 $H_n\left(t\right)=\left(-1\right)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为 Hermite 多项式, 则加权多项式族 $\psi_n\left(t\right)=\left(2^nn!\sqrt\pi\right)^{-1/2}\mathrm{e}^{-t^2/2}H_n\left(t\right)$ 组成 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中的完备标准正交系; 特别地, 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备.
 
 > **定义 1.4.1 (内点, 内部与开集)**
 > 
@@ -88,7 +88,7 @@
 > 
 > 在度量空间 $\left(X,d\right)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\overline{A}$ (即 $\overline{A}=X$).
 
-> **例 1.4.5 (魏尔斯特拉斯第一逼近定理)**
+> **例 1.4.5 (Weierstrass 第一逼近定理)**
 > 
 > 有界闭区间 $\left[a,b\right]$ 上, 多项式全体 $P$ 在 $C\left[a,b\right]$ 中稠密.
 
@@ -98,7 +98,7 @@
 
 > **定义 1.4.7 (完备性)**
 > 
-> (i) 若 $\left\{x_n\right\}$ 满足: 对任意 $\varepsilon>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d\left(x_n,x_m\right)<\varepsilon$, 则称 $\left\{x_n\right\}$ 是基本点列 (柯西点列); (ii) 若每个基本点列都收敛, 则称 $X$ 完备; (iii) 完备赋范线性空间称为巴拿赫空间; (iv) 完备内积空间称为希尔伯特空间.
+> (i) 若 $\left\{x_n\right\}$ 满足: 对任意 $\varepsilon>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d\left(x_n,x_m\right)<\varepsilon$, 则称 $\left\{x_n\right\}$ 是基本点列 (Cauchy 点列); (ii) 若每个基本点列都收敛, 则称 $X$ 完备; (iii) 完备赋范线性空间称为 Banach 空间; (iv) 完备内积空间称为 Hilbert 空间.
 
 > **例 1.4.9 ($C$ 与 $L^{p}$ 的可分性)**
 > 
@@ -112,21 +112,21 @@
 > 
 > $L^\infty\left[a,b\right]$ 是不可分的.
 
-> **例 1.4.13 ($L^{p}\left(E\right)$ 是巴拿赫空间)**
+> **例 1.4.13 ($L^{p}\left(E\right)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 $\mathbb{R}^n$ 的勒贝格可测集, 则 $L^p\left(E\right)$ ($1\le{}p<\infty$) 是巴拿赫空间; 特别地, $L^2\left(E\right)$ 是希尔伯特空间.
+> 设 $E$ 是 $\mathbb{R}^n$ 的 Lebesgue 可测集, 则 $L^p\left(E\right)$ ($1\le{}p<\infty$) 是 Banach 空间; 特别地, $L^2\left(E\right)$ 是 Hilbert 空间.
 
 > **定义 1.5.1 (不动点)**
 > 
 > 设 $X$ 为集合, $\varphi:X\to{}X$. 若 $x^*\in{}X$ 使 $\varphi\left(x^*\right)=x^*$, 则称 $x^*$ 是 $\varphi$ 的不动点.
 
-> **定理 1.5.1 (巴拿赫不动点定理)**
+> **定理 1.5.1 (Banach 不动点定理)**
 > 
 > 设 $X$ 是完备度量空间, $\varphi:X\to{}X$ 是压缩映射, 则 $\varphi$ 在 $X$ 中有唯一不动点 $x^*$; 对任意初值 $x_0$, 迭代 $x_n=\varphi^n\left(x_0\right)$ 收敛于 $x^*$, 且 $d\left(x^*,x_n\right)\le\frac{\alpha^n}{1-\alpha}d\left(x_1,x_0\right)$.
 
 > **注 1.5.1 (迭代法的误差估计)**
 > 
-> 在**定理 1.5.1 (巴拿赫不动点定理)** 的证明中, 令误差不等式两端取极限可得 $d\left(x^*,x_n\right)\le\frac{\alpha^n}{1-\alpha}d\left(x_1,x_0\right)$.
+> 在**定理 1.5.1 (Banach 不动点定理)** 的证明中, 令误差不等式两端取极限可得 $d\left(x^*,x_n\right)\le\frac{\alpha^n}{1-\alpha}d\left(x_1,x_0\right)$.
 
 > **定义 1.5.2 (压缩映射)**
 > 
@@ -138,7 +138,7 @@
 
 > **定理 1.5.3 (初值问题解的存在唯一性)**
 > 
-> 设 $f\left(x,y\right)$ 在区域 $D$ 上连续且关于 $y$ 满足利普希茨条件 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{}L\left|y_1-y_2\right|$, 则当 $h<\min\left\{a,\frac{\lambda}{M},\frac{1}{L}\right\}$ 时, 初值问题 $y'=f\left(x,y\right)$, $y\left(x_0\right)=y_0$ 在 $\left[x_0-h,x_0+h\right]$ 上有唯一解.
+> 设 $f\left(x,y\right)$ 在区域 $D$ 上连续且关于 $y$ 满足 Lipschitz 条件 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{}L\left|y_1-y_2\right|$, 则当 $h<\min\left\{a,\frac{\lambda}{M},\frac{1}{L}\right\}$ 时, 初值问题 $y'=f\left(x,y\right)$, $y\left(x_0\right)=y_0$ 在 $\left[x_0-h,x_0+h\right]$ 上有唯一解.
 
 > **例 1.6.1 (有限维空间中相对列紧等价于有界)**
 > 
@@ -160,7 +160,7 @@ $$
 c_1\sqrt{\sum_{i=1}^n\left|x_i\right|^2}\le\left\|x\right\|\le{}c_2\sqrt{\sum_{i=1}^n\left|x_i\right|^2}.
 $$
 
-先建立坐标同构. 因 $X$ 是 $n$ 维线性空间, 依据**定义 1.2.1 (哈梅尔基与维数)**, 可取 $X$ 的一组基 $e_1,e_2,\cdots,e_n$. 定义线性映射
+先建立坐标同构. 因 $X$ 是 $n$ 维线性空间, 依据**定义 1.2.1 (Hamel 基与维数)**, 可取 $X$ 的一组基 $e_1,e_2,\cdots,e_n$. 定义线性映射
 
 $$
 T\colon\mathbb{R}^n\to{}X,\quad{}T\left(\left(x_1,x_2,\cdots,x_n\right)\right)=\sum_{i=1}^nx_ie_i.
@@ -180,7 +180,7 @@ $$
 \left\|T\left(u-v\right)\right\|=\left\|\sum_{i=1}^n\left(u_i-v_i\right)e_i\right\|\le\sum_{i=1}^n\left|u_i-v_i\right|\left\|e_i\right\|.
 $$
 
-再由**引理 1.2.3 (柯西-施瓦茨不等式)** 应用于向量 $\left(\left|u_i-v_i\right|\right)$ 与 $\left(\left\|e_i\right\|\right)$, 右端不超过 $\sqrt{\sum_i\left\|e_i\right\|^2}\cdot\left\|u-v\right\|_2$, 故 $T$ 是 $\mathbb{R}^n$ 到 $X$ 的利普希茨映射, 从而连续. 于是复合函数 $f=\left\|\cdot\right\|\circ{}T$ 是 $\mathbb{R}^n$ 上的连续函数. 又因 $\left\{e_i\right\}$ 线性无关, 对一切 $\left(x_i\right)\ne0$ 有 $\sum_ix_ie_i\ne0$, 故在 $S^{n-1}$ 上 $f>0$.
+再由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 应用于向量 $\left(\left|u_i-v_i\right|\right)$ 与 $\left(\left\|e_i\right\|\right)$, 右端不超过 $\sqrt{\sum_i\left\|e_i\right\|^2}\cdot\left\|u-v\right\|_2$, 故 $T$ 是 $\mathbb{R}^n$ 到 $X$ 的 Lipschitz 映射, 从而连续. 于是复合函数 $f=\left\|\cdot\right\|\circ{}T$ 是 $\mathbb{R}^n$ 上的连续函数. 又因 $\left\{e_i\right\}$ 线性无关, 对一切 $\left(x_i\right)\ne0$ 有 $\sum_ix_ie_i\ne0$, 故在 $S^{n-1}$ 上 $f>0$.
 
 然后用紧性取上下确界. 由**例 1.6.1 (有限维空间中相对列紧等价于有界)**, $\mathbb{R}^n$ 中有界集相对列紧, 而 $S^{n-1}$ 是有界闭集, 故 $S^{n-1}$ 是紧集. 依据**推论 1.6.3 (连续函数达到上下确界)**, 连续函数 $f$ 在 $S^{n-1}$ 上同时达到下确界与上确界: 存在 $\left(x_i^0\right),\left(x_i^1\right)\in{}S^{n-1}$ 使
 
@@ -203,7 +203,7 @@ $$
 c_1\sqrt{\sum_{i=1}^n\left|x_i\right|^2}\le\left\|\sum_{i=1}^nx_ie_i\right\|\le{}c_2\sqrt{\sum_{i=1}^n\left|x_i\right|^2}.
 $$
 
-该不等式对 $\left(x_i\right)=0$ 也平凡成立. 故 $X$ 上的范数与 $\mathbb{R}^n$ 上的欧几里得范数互相控制, 即二者在范数意义下等价.
+该不等式对 $\left(x_i\right)=0$ 也平凡成立. 故 $X$ 上的范数与 $\mathbb{R}^n$ 上的 Euclid 范数互相控制, 即二者在范数意义下等价.
 
 $\blacksquare$
 
@@ -322,10 +322,10 @@ $\blacksquare$
 
 ## 1.4-9 ($C_{c}^{\infty}$ 在加权 $L^{p}$ 中稠密)
 
-对 $1\le{}p<\infty$, 定义巴拿赫空间
+对 $1\le{}p<\infty$, 定义 Banach 空间
 
 $$
-L^p\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)=\left\{f\;\text{在}\;\mathbb{R}\;\text{上勒贝格可测}:\left\|f\right\|_p=\left(\int_{\mathbb{R}}\left|f\left(t\right)\right|^p\mathrm{e}^{-t^2}\mathrm{d}t\right)^{1/p}<\infty\right\}.
+L^p\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)=\left\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\left\|f\right\|_p=\left(\int_{\mathbb{R}}\left|f\left(t\right)\right|^p\mathrm{e}^{-t^2}\mathrm{d}t\right)^{1/p}<\infty\right\}.
 $$
 
 证明: $C_c^\infty\left(\mathbb{R}\right)$ 在 $L^p\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中稠密. 判断多项式全体是否为稠密集 (无须证明).
@@ -362,7 +362,7 @@ $$
 
 $\blacksquare$
 
-关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (埃尔米特多项式构成完备正交系)**, 埃尔米特多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备, 因而它在 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
+关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (Hermite 多项式构成完备正交系)**, Hermite 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备, 因而它在 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
 
 $\blacksquare$
 
@@ -378,7 +378,7 @@ $\blacksquare$
 
 ### 解答 1.4-10
 
-(i) $\mathcal{P}$ 在 $C_{2\pi}$ 中稠密. 设 $f\in{}C_{2\pi}$, $\varepsilon>0$. 依据**例 1.4.5 (魏尔斯特拉斯第一逼近定理)**, 多项式全体在 $C\left[0,2\pi\right]$ 中稠密, 故存在多项式 $Q$ 使 $\left\|f-Q\right\|_{C\left[0,2\pi\right]}<\frac{\varepsilon}{4}$. 记 $\delta=Q\left(2\pi\right)-Q\left(0\right)$, 则
+(i) $\mathcal{P}$ 在 $C_{2\pi}$ 中稠密. 设 $f\in{}C_{2\pi}$, $\varepsilon>0$. 依据**例 1.4.5 (Weierstrass 第一逼近定理)**, 多项式全体在 $C\left[0,2\pi\right]$ 中稠密, 故存在多项式 $Q$ 使 $\left\|f-Q\right\|_{C\left[0,2\pi\right]}<\frac{\varepsilon}{4}$. 记 $\delta=Q\left(2\pi\right)-Q\left(0\right)$, 则
 
 $$
 \left|\delta\right|\le\left|Q\left(2\pi\right)-f\left(2\pi\right)\right|+\left|f\left(2\pi\right)-f\left(0\right)\right|+\left|f\left(0\right)-Q\left(0\right)\right|<\frac{\varepsilon}{4}+0+\frac{\varepsilon}{4}=\frac{\varepsilon}{2}.
@@ -424,7 +424,7 @@ $\blacksquare$
 
 ## 1.4-12 ($C_{0}$ 可分而 $C_{b}$ 不可分)
 
-令 $C_b\left(\mathbb{R}\right)$ 为 $\mathbb{R}$ 上有界的连续函数全体构成的巴拿赫空间, 它的范数 $\left\|x\right\|=\sup_{t\in\mathbb{R}}\left|x\left(t\right)\right|$. 令 $C_0\left(\mathbb{R}\right)=\left\{f\in{}C_b\left(\mathbb{R}\right):\lim_{t\to\pm\infty}x\left(t\right)=0\right\}$ 为 $C_b\left(\mathbb{R}\right)$ 的线性子空间. 证明:
+令 $C_b\left(\mathbb{R}\right)$ 为 $\mathbb{R}$ 上有界的连续函数全体构成的 Banach 空间, 它的范数 $\left\|x\right\|=\sup_{t\in\mathbb{R}}\left|x\left(t\right)\right|$. 令 $C_0\left(\mathbb{R}\right)=\left\{f\in{}C_b\left(\mathbb{R}\right):\lim_{t\to\pm\infty}x\left(t\right)=0\right\}$ 为 $C_b\left(\mathbb{R}\right)$ 的线性子空间. 证明:
 
 (i) $C_0\left(\mathbb{R}\right)$ 是可分的.
 
@@ -458,9 +458,9 @@ $\blacksquare$
 
 > $C_b\left(\mathbb{R}\right)$ 相较于 $C_0\left(\mathbb{R}\right)$, 放宽了边界条件, 这导致了 $C_b\left(\mathbb{R}\right)$ 中可以嵌入任意有界的数列, 从而导致其不可分; 反观 $C_0\left(\mathbb{R}\right)$ 中当然嵌入不进去.
 
-## 1.4-13 (希尔伯特空间可分等价于可数正交基)
+## 1.4-13 (Hilbert 空间可分等价于可数正交基)
 
-设 $H$ 是希尔伯特空间, 证明 $H$ 可分等价于 $H$ 存在一组可数的正交基.
+设 $H$ 是 Hilbert 空间, 证明 $H$ 可分等价于 $H$ 存在一组可数的正交基.
 
 ### 解答 1.4-13
 
@@ -480,7 +480,7 @@ $$
 
 $\blacksquare$
 
-再证 $\Rightarrow$ ($H$ 可分蕴含存在可数正交基). 依据**定理 1.3.3 (标准正交系可扩张为标准正交基)**, $H$ 存在一组标准正交基 $\mathcal{E}=\left\{e_\lambda:\lambda\in\Lambda\right\}$. 下面证明 $\mathcal{E}$ 可数. 对 $\lambda\ne\mu\in\Lambda$, 有 $e_\lambda\perp{}e_\mu$ 且 $\left\|e_\lambda\right\|=\left\|e_\mu\right\|=1$, 依据**定理 1.2.2 (毕达哥拉斯定理)**, $\left\|e_\lambda-e_\mu\right\|^2=\left\|e_\lambda\right\|^2+\left\|e_\mu\right\|^2=2$, 故 $\left\|e_\lambda-e_\mu\right\|=\sqrt2$.
+再证 $\Rightarrow$ ($H$ 可分蕴含存在可数正交基). 依据**定理 1.3.3 (标准正交系可扩张为标准正交基)**, $H$ 存在一组标准正交基 $\mathcal{E}=\left\{e_\lambda:\lambda\in\Lambda\right\}$. 下面证明 $\mathcal{E}$ 可数. 对 $\lambda\ne\mu\in\Lambda$, 有 $e_\lambda\perp{}e_\mu$ 且 $\left\|e_\lambda\right\|=\left\|e_\mu\right\|=1$, 依据**定理 1.2.2 (Pythagoras 定理)**, $\left\|e_\lambda-e_\mu\right\|^2=\left\|e_\lambda\right\|^2+\left\|e_\mu\right\|^2=2$, 故 $\left\|e_\lambda-e_\mu\right\|=\sqrt2$.
 
 因 $H$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数稠密子集 $\left\{x_n:n\in\mathbb{N}\right\}$. 对每个 $\lambda\in\Lambda$, 依据**定义 1.4.5 (稠密性)** 与 $\left\{x_n\right\}$ 的稠密性, 可取 $n\left(\lambda\right)\in\mathbb{N}$ 使 $\left\|e_\lambda-x_{n\left(\lambda\right)}\right\|<\frac13$. 现证映射 $\lambda\mapsto{}n\left(\lambda\right)$ 是单射: 若 $\lambda\ne\mu$ 而 $n\left(\lambda\right)=n\left(\mu\right)$, 则依据**定义 1.2.2 (半范数与范数)** (iii),
 
@@ -492,7 +492,7 @@ $$
 
 $\blacksquare$
 
-## 1.4-14 (傅里叶变换的黎曼-勒贝格引理)
+## 1.4-14 (Fourier 变换的 Riemann-Lebesgue 引理)
 
 对 $f\in{}L^1\left(\mathbb{R}\right)$, 证明:
 
@@ -544,7 +544,7 @@ $$
 
 即 $\lim_{h\to0}\left\|\tau_h\varphi-\varphi\right\|_p=0$.
 
-再对一般 $f\in{}L^p\left(\mathbb{R}\right)$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty\left(\mathbb{R}\right)$ 在 $L^p\left(\mathbb{R}\right)$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在 $\varphi\in{}C_c^\infty\left(\mathbb{R}\right)$ 使 $\left\|f-\varphi\right\|_p<\varepsilon$. 依据勒贝格测度平移不变性, $\left\|\tau_h\left(f-\varphi\right)\right\|_p=\left\|f-\varphi\right\|_p$. 再依据闵可夫斯基不等式,
+再对一般 $f\in{}L^p\left(\mathbb{R}\right)$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty\left(\mathbb{R}\right)$ 在 $L^p\left(\mathbb{R}\right)$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在 $\varphi\in{}C_c^\infty\left(\mathbb{R}\right)$ 使 $\left\|f-\varphi\right\|_p<\varepsilon$. 依据 Lebesgue 测度平移不变性, $\left\|\tau_h\left(f-\varphi\right)\right\|_p=\left\|f-\varphi\right\|_p$. 再依据 Minkowski 不等式,
 
 $$
 \left\|\tau_hf-f\right\|_p\le\left\|\tau_hf-\tau_h\varphi\right\|_p+\left\|\tau_h\varphi-\varphi\right\|_p+\left\|\varphi-f\right\|_p=2\left\|f-\varphi\right\|_p+\left\|\tau_h\varphi-\varphi\right\|_p.
@@ -580,15 +580,15 @@ $$
 
 $\blacksquare$
 
-## 1.4-18 (索伯列夫型空间 $H$ 是希尔伯特空间)
+## 1.4-18 (Sobolev 型空间 $H$ 是 Hilbert 空间)
 
-设 $H$ 是直线上勒贝格平方可积, 且导函数也平方可积的绝对连续函数全体. 按通常的线性运算及范数
+设 $H$ 是直线上 Lebesgue 平方可积, 且导函数也平方可积的绝对连续函数全体. 按通常的线性运算及范数
 
 $$
 \left\|f\right\|=\sqrt{\int_{\mathbb{R}}\left|f\left(t\right)\right|^2\mathrm{d}t+\int_{\mathbb{R}}\left|f'\left(t\right)\right|^2\mathrm{d}t},
 $$
 
-$H$ 成为赋范线性空间. 证明: $H$ 是希尔伯特空间.
+$H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
 
 ### 解答 1.4-18
 
@@ -598,9 +598,9 @@ $$
 \left\langle{}f,g\right\rangle=\int_{\mathbb{R}}f\left(t\right)\overline{g\left(t\right)}\mathrm{d}t+\int_{\mathbb{R}}f'\left(t\right)\overline{g'\left(t\right)}\mathrm{d}t.
 $$
 
-由 $f,f'\in{}L^2\left(\mathbb{R}\right)$ 及 $g,g'\in{}L^2\left(\mathbb{R}\right)$, 依据**引理 1.2.3 (柯西-施瓦茨不等式)**, 上式右端两项均有限, 故 $\left\langle{}f,g\right\rangle$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\left\langle{}f,f\right\rangle=0$ 蕴含 $\int\left|f\right|^2=0$ 与 $\int\left|f'\right|^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2\left(\mathbb{R}\right)$ 迫使该常数为零, 即 $f\equiv0$. 又 $\left\langle{}f,f\right\rangle^{1/2}=\left\|f\right\|$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为希尔伯特空间.
+由 $f,f'\in{}L^2\left(\mathbb{R}\right)$ 及 $g,g'\in{}L^2\left(\mathbb{R}\right)$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\left\langle{}f,g\right\rangle$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\left\langle{}f,f\right\rangle=0$ 蕴含 $\int\left|f\right|^2=0$ 与 $\int\left|f'\right|^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2\left(\mathbb{R}\right)$ 迫使该常数为零, 即 $f\equiv0$. 又 $\left\langle{}f,f\right\rangle^{1/2}=\left\|f\right\|$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
 
-再把 $H$ 等距嵌入 $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$. 令乘积空间的范数为 $\left\|\left(u,v\right)\right\|=\sqrt{\left\|u\right\|_2^2+\left\|v\right\|_2^2}$. 依据**例 1.4.13 ($L^{p}\left(E\right)$ 是巴拿赫空间)**, $L^2\left(\mathbb{R}\right)$ 是希尔伯特空间; 依据**习题 1.2 第 13 题 (内积空间的可数直和)** (取 $R_1=R_2=L^2\left(\mathbb{R}\right)$), $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$ 是希尔伯特空间. 作映射
+再把 $H$ 等距嵌入 $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$. 令乘积空间的范数为 $\left\|\left(u,v\right)\right\|=\sqrt{\left\|u\right\|_2^2+\left\|v\right\|_2^2}$. 依据**例 1.4.13 ($L^{p}\left(E\right)$ 是 Banach 空间)**, $L^2\left(\mathbb{R}\right)$ 是 Hilbert 空间; 依据**习题 1.2 第 13 题 (内积空间的可数直和)** (取 $R_1=R_2=L^2\left(\mathbb{R}\right)$), $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$ 是 Hilbert 空间. 作映射
 
 $$
 T\colon{}H\to{}L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right),\quad{}f\mapsto\left(f,f'\right).
@@ -614,7 +614,7 @@ $$
 \int_{\mathbb{R}}f_n\varphi'\mathrm{d}t=-\int_{\mathbb{R}}f'_n\varphi\mathrm{d}t.
 $$
 
-令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (柯西-施瓦茨不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'\mathrm{d}t$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphi\mathrm{d}t$. 故
+令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'\mathrm{d}t$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphi\mathrm{d}t$. 故
 
 $$
 \int_{\mathbb{R}}g\varphi'\mathrm{d}t=-\int_{\mathbb{R}}h\varphi\mathrm{d}t,\quad\forall\varphi\in{}C_c^\infty\left(\mathbb{R}\right).
@@ -622,7 +622,7 @@ $$
 
 依据弱导数定义, $g$ 的弱导数为 $h\in{}L^2$. 依据弱导数绝对连续, $g$ 绝对连续且 $g'=h$ 几乎处处, 故 $g\in{}H$ 且 $\left(g,h\right)=T\left(g\right)\in{}T\left(H\right)$. 因此 $T\left(H\right)$ 是 $L^2\times{}L^2$ 的闭线性子空间.
 
-最后收尾. $L^2\times{}L^2$ 是希尔伯特空间 (完备), $T\left(H\right)$ 是它的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), 完备度量空间的闭子集是完备子空间, 故 $T\left(H\right)$ 完备. 又 $T$ 是保范线性同构: 其单射性由 $T\left(f\right)=0$ 即 $f=f'=0$ 几乎处处推出 $f\equiv0$ (与上面的论证相同), 故 $H$ 与完备空间 $T\left(H\right)$ 等距同构, 从而 $H$ 完备. 依据**定义 1.4.7 (完备性)** (iv), $H$ 是希尔伯特空间.
+最后收尾. $L^2\times{}L^2$ 是 Hilbert 空间 (完备), $T\left(H\right)$ 是它的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), 完备度量空间的闭子集是完备子空间, 故 $T\left(H\right)$ 完备. 又 $T$ 是保范线性同构: 其单射性由 $T\left(f\right)=0$ 即 $f=f'=0$ 几乎处处推出 $f\equiv0$ (与上面的论证相同), 故 $H$ 与完备空间 $T\left(H\right)$ 等距同构, 从而 $H$ 完备. 依据**定义 1.4.7 (完备性)** (iv), $H$ 是 Hilbert 空间.
 
 $\blacksquare$
 
@@ -678,9 +678,9 @@ $\blacksquare$
 
 (ii) $\inf_n\alpha_n<1$ 的情形.
 
-先证 $x^*$ 是 $\varphi$ 的唯一不动点. 因 $\inf_n\alpha_n<1$, 存在正整数 $N$ 使 $\alpha_N<1$, 即 $\varphi^N$ 满足 $d\left(\varphi^Nx,\varphi^Ny\right)\le\alpha_Nd\left(x,y\right)$, 依据**定义 1.5.2 (压缩映射)**, $\varphi^N$ 是压缩映射. 依据**定理 1.5.1 (巴拿赫不动点定理)**, $\varphi^N$ 在完备空间 $X$ 中有唯一不动点 $x^*$, 即 $\varphi^N\left(x^*\right)=x^*$. 由**定理 1.5.2 ($\varphi^{n}$ 压缩蕴含唯一不动点)**, $\varphi$ 有唯一不动点 $x^*$.
+先证 $x^*$ 是 $\varphi$ 的唯一不动点. 因 $\inf_n\alpha_n<1$, 存在正整数 $N$ 使 $\alpha_N<1$, 即 $\varphi^N$ 满足 $d\left(\varphi^Nx,\varphi^Ny\right)\le\alpha_Nd\left(x,y\right)$, 依据**定义 1.5.2 (压缩映射)**, $\varphi^N$ 是压缩映射. 依据**定理 1.5.1 (Banach 不动点定理)**, $\varphi^N$ 在完备空间 $X$ 中有唯一不动点 $x^*$, 即 $\varphi^N\left(x^*\right)=x^*$. 由**定理 1.5.2 ($\varphi^{n}$ 压缩蕴含唯一不动点)**, $\varphi$ 有唯一不动点 $x^*$.
 
-再给出迭代程序与逼近程度. 取迭代程序 $x_{n+1}=\varphi^N\left(x_n\right)$, 即考察子列 $\left\{\varphi^{Nk}\left(x_0\right)\right\}$. 因 $\varphi^N$ 是以 $\alpha_N<1$ 为压缩系数的压缩映射, 且 $X$ 完备, 依据**定理 1.5.1 (巴拿赫不动点定理)** 与**注 1.5.1 (迭代法的误差估计)** 的式 (1.25), 迭代 $\left\{\left(\varphi^N\right)^k\left(x_0\right)\right\}=\left\{\varphi^{Nk}\left(x_0\right)\right\}$ 收敛于 $x^*$, 且
+再给出迭代程序与逼近程度. 取迭代程序 $x_{n+1}=\varphi^N\left(x_n\right)$, 即考察子列 $\left\{\varphi^{Nk}\left(x_0\right)\right\}$. 因 $\varphi^N$ 是以 $\alpha_N<1$ 为压缩系数的压缩映射, 且 $X$ 完备, 依据**定理 1.5.1 (Banach 不动点定理)** 与**注 1.5.1 (迭代法的误差估计)** 的式 (1.25), 迭代 $\left\{\left(\varphi^N\right)^k\left(x_0\right)\right\}=\left\{\varphi^{Nk}\left(x_0\right)\right\}$ 收敛于 $x^*$, 且
 
 $$
 d\left(x^*,\varphi^{Nk}\left(x_0\right)\right)\le\frac{\alpha_N^k}{1-\alpha_N}d\left(\varphi^N\left(x_0\right),x_0\right).
@@ -702,7 +702,7 @@ $$
 
 ### 解答 1.5-4
 
-本题要求写出并证明方程组初值问题解的存在唯一性定理, 其陈述如下: 设 $f_k\left(x,y_1,\cdots,y_n\right)$ ($k=1,\cdots,n$) 在 $\mathbb{R}^{n+1}$ 的某区域上连续, 且关于 $\left(y_1,\cdots,y_n\right)$ 满足利普希茨条件, 即存在常数 $L>0$, 使当 $\left(x,y\right),\left(x,z\right)$ 在该区域中时,
+本题要求写出并证明方程组初值问题解的存在唯一性定理, 其陈述如下: 设 $f_k\left(x,y_1,\cdots,y_n\right)$ ($k=1,\cdots,n$) 在 $\mathbb{R}^{n+1}$ 的某区域上连续, 且关于 $\left(y_1,\cdots,y_n\right)$ 满足 Lipschitz 条件, 即存在常数 $L>0$, 使当 $\left(x,y\right),\left(x,z\right)$ 在该区域中时,
 
 $$
 \sum_{k=1}^n\left|f_k\left(x,y_1,\cdots,y_n\right)-f_k\left(x,z_1,\cdots,z_n\right)\right|\le{}L\sum_{k=1}^n\left|y_k-z_k\right|,
@@ -742,7 +742,7 @@ $$
 \left(Ay\right)_k\left(x\right)=y_k^0+\int_{x_0}^xf_k\left(t,y_1\left(t\right),\cdots,y_n\left(t\right)\right)\mathrm{d}t.
 $$
 
-取 $h<\min\left\{\frac{\lambda}{M},\frac1L\right\}$, 则当 $\left|x-x_0\right|\le{}h$ 时 $\left|\left(Ay\right)_k\left(x\right)-y_k^0\right|\le{}Mh<\lambda$, 且 $\left(Ay\right)_k\left(x_0\right)=y_k^0$, 故 $Ay\in{}C_D$, 即 $A:C_D\to{}C_D$. 对 $y,z\in{}C_D$, 由利普希茨条件,
+取 $h<\min\left\{\frac{\lambda}{M},\frac1L\right\}$, 则当 $\left|x-x_0\right|\le{}h$ 时 $\left|\left(Ay\right)_k\left(x\right)-y_k^0\right|\le{}Mh<\lambda$, 且 $\left(Ay\right)_k\left(x_0\right)=y_k^0$, 故 $Ay\in{}C_D$, 即 $A:C_D\to{}C_D$. 对 $y,z\in{}C_D$, 由 Lipschitz 条件,
 
 $$
 \left\|Ay-Az\right\|=\max_k\max_x\left|\int_{x_0}^x\left(f_k\left(t,y\right)-f_k\left(t,z\right)\right)\mathrm{d}t\right|\le{}Lh\left\|y-z\right\|.
@@ -750,7 +750,7 @@ $$
 
 因 $Lh<1$, 依据**定义 1.5.2 (压缩映射)**, $A$ 是 $C_D$ 上的压缩映射.
 
-最后应用不动点原理. 由**例 1.2.12 ($C\left[a,b\right]$ 是巴拿赫空间)**, $C\left(\left[x_0-h,x_0+h\right],\mathbb{R}^n\right)$ 按最大范数是完备的; 而 $C_D$ 由闭条件 $\left|y_k\left(x\right)-y_k^0\right|\le\lambda$ 与 $y\left(x_0\right)=y_0$ 定义, 是该巴拿赫空间的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), $C_D$ 是完备度量空间. 依据**定理 1.5.1 (巴拿赫不动点定理)**, $A$ 在 $C_D$ 中有唯一不动点 $y$, 即 $Ay=y$. 由上面的转化, 该 $y$ 满足积分方程组, 从而是初值问题的解; 唯一性亦由不动点唯一性得到.
+最后应用不动点原理. 由**例 1.2.12 ($C\left[a,b\right]$ 是 Banach 空间)**, $C\left(\left[x_0-h,x_0+h\right],\mathbb{R}^n\right)$ 按最大范数是完备的; 而 $C_D$ 由闭条件 $\left|y_k\left(x\right)-y_k^0\right|\le\lambda$ 与 $y\left(x_0\right)=y_0$ 定义, 是该 Banach 空间的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), $C_D$ 是完备度量空间. 依据**定理 1.5.1 (Banach 不动点定理)**, $A$ 在 $C_D$ 中有唯一不动点 $y$, 即 $Ay=y$. 由上面的转化, 该 $y$ 满足积分方程组, 从而是初值问题的解; 唯一性亦由不动点唯一性得到.
 
 $\blacksquare$
 
@@ -788,7 +788,7 @@ $$
 
 由 $\rho$ 的选取 $\theta\rho+\alpha{}r<\theta\rho+\left(1-\theta\right)\rho=\rho$, 故 $Tx\in{}B\left(x_0,\rho\right)$. 同时 $B\left(x_0,\rho\right)$ 是完备空间 $X$ 的闭子集 (依据**例 1.4.2 (闭球是闭集)**), 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B\left(x_0,\rho\right)$ 完备.
 
-最后得到不动点. 由上面的估计, $T$ 是完备度量空间 $B\left(x_0,\rho\right)$ 到自身的映射, 且压缩条件 $d\left(Tx,Tx'\right)\le\theta{}d\left(x,x'\right)$ 在其上成立, 依据**定义 1.5.2 (压缩映射)** 与**定理 1.5.1 (巴拿赫不动点定理)**, $T$ 在 $B\left(x_0,\rho\right)$ 内有唯一不动点, 从而在 $O\left(x_0,r\right)$ 内存在不动点. 唯一性还可直接看出: 若 $x',x''\in{}O\left(x_0,r\right)$ 都是不动点且 $x'\ne{}x''$, 则 $d\left(x',x''\right)=d\left(Tx',Tx''\right)<\theta{}d\left(x',x''\right)<{}d\left(x',x''\right)$, 矛盾. 故 $T$ 在 $O\left(x_0,r\right)$ 内不动点唯一.
+最后得到不动点. 由上面的估计, $T$ 是完备度量空间 $B\left(x_0,\rho\right)$ 到自身的映射, 且压缩条件 $d\left(Tx,Tx'\right)\le\theta{}d\left(x,x'\right)$ 在其上成立, 依据**定义 1.5.2 (压缩映射)** 与**定理 1.5.1 (Banach 不动点定理)**, $T$ 在 $B\left(x_0,\rho\right)$ 内有唯一不动点, 从而在 $O\left(x_0,r\right)$ 内存在不动点. 唯一性还可直接看出: 若 $x',x''\in{}O\left(x_0,r\right)$ 都是不动点且 $x'\ne{}x''$, 则 $d\left(x',x''\right)=d\left(Tx',Tx''\right)<\theta{}d\left(x',x''\right)<{}d\left(x',x''\right)$, 矛盾. 故 $T$ 在 $O\left(x_0,r\right)$ 内不动点唯一.
 
 $\blacksquare$
 
@@ -804,13 +804,13 @@ $$
 
 再证 $T$ 在 $B\left(x_0,r\right)$ 上满足压缩条件. 对任意 $x,y\in{}B\left(x_0,r\right)$, 取 $x_m,y_m\in{}O\left(x_0,r\right)$ 使 $x_m\to{}x$, $y_m\to{}y$. 由开球内的严格压缩条件, $d\left(Tx_m,Ty_m\right)<\theta{}d\left(x_m,y_m\right)$. 令 $m\to\infty$, 由 $T$ 连续及距离函数的连续性, 得 $d\left(Tx,Ty\right)\le\theta{}d\left(x,y\right)$. 依据**定义 1.5.2 (压缩映射)**, $T$ 是 $B\left(x_0,r\right)$ 上以 $\theta<1$ 为压缩系数的压缩映射.
 
-最后应用不动点原理. $B\left(x_0,r\right)$ 是完备空间 $X$ 的闭子集 (依据**例 1.4.2 (闭球是闭集)**), 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B\left(x_0,r\right)$ 完备; 由上面的包含关系, $T$ 把它映入自身. 依据**定理 1.5.1 (巴拿赫不动点定理)**, $T$ 在 $B\left(x_0,r\right)$ 内有唯一不动点, 即唯一性成立.
+最后应用不动点原理. $B\left(x_0,r\right)$ 是完备空间 $X$ 的闭子集 (依据**例 1.4.2 (闭球是闭集)**), 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B\left(x_0,r\right)$ 完备; 由上面的包含关系, $T$ 把它映入自身. 依据**定理 1.5.1 (Banach 不动点定理)**, $T$ 在 $B\left(x_0,r\right)$ 内有唯一不动点, 即唯一性成立.
 
 $\blacksquare$
 
 ## 1.5-6 (紧集上严格压缩映射的不动点)
 
-设 $F$ 是 $n$ 维欧几里得空间 $\mathbb{R}^n$ 中的有界闭集, $\varphi$ 是 $F$ 到自身的映射并且满足如下条件: 对于任何 $x,y\in{}F$ ($x\ne{}y$), 有
+设 $F$ 是 $n$ 维 Euclid 空间 $\mathbb{R}^n$ 中的有界闭集, $\varphi$ 是 $F$ 到自身的映射并且满足如下条件: 对于任何 $x,y\in{}F$ ($x\ne{}y$), 有
 
 $$
 d\left(\varphi\left(x\right),\varphi\left(y\right)\right)<{}d\left(x,y\right),\quad{}x\ne{}y.
@@ -842,9 +842,9 @@ $\blacksquare$
 
 > 不闭自然不完备, 因此多次压缩后的点很容易溜出定义域.
 
-## 1.5-7 (牛顿迭代法的局部收敛性)
+## 1.5-7 (Newton 迭代法的局部收敛性)
 
-(牛顿迭代法) 设 $f$ 是定义在 $\left[a,b\right]$ 上的二次连续可微实函数, $\left[a,b\right]$ 中点 $\overline{x}$ 满足 $f\left(\overline{x}\right)=0$, $f'\left(\overline{x}\right)\ne0$. 证明: 存在点 $\overline{x}$ 的一个邻域 $U$, 使得对任意 $x_0\in{}U$, 迭代序列
+(Newton 迭代法) 设 $f$ 是定义在 $\left[a,b\right]$ 上的二次连续可微实函数, $\left[a,b\right]$ 中点 $\overline{x}$ 满足 $f\left(\overline{x}\right)=0$, $f'\left(\overline{x}\right)\ne0$. 证明: 存在点 $\overline{x}$ 的一个邻域 $U$, 使得对任意 $x_0\in{}U$, 迭代序列
 
 $$
 x_{n+1}=x_n-\frac{f\left(x_n\right)}{f'\left(x_n\right)},\quad{}n=0,1,2,\cdots
@@ -854,7 +854,7 @@ $$
 
 ### 解答 1.5-7
 
-先写出牛顿映射及其在根点处的导数. 令 $N\left(x\right)=x-\frac{f\left(x\right)}{f'\left(x\right)}$, 其定义域为使 $f'\left(x\right)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'\left(\overline{x}\right)\ne0$, $N$ 在 $\overline{x}$ 的某邻域内连续可微, 且
+先写出 Newton 映射及其在根点处的导数. 令 $N\left(x\right)=x-\frac{f\left(x\right)}{f'\left(x\right)}$, 其定义域为使 $f'\left(x\right)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'\left(\overline{x}\right)\ne0$, $N$ 在 $\overline{x}$ 的某邻域内连续可微, 且
 
 $$
 N'\left(x\right)=1-\frac{f'\left(x\right)^2-f\left(x\right)f''\left(x\right)}{f'\left(x\right)^2}=\frac{f\left(x\right)f''\left(x\right)}{f'\left(x\right)^2}.
@@ -876,8 +876,8 @@ $$
 \left|N\left(x\right)-\overline{x}\right|=\left|N\left(x\right)-N\left(\overline{x}\right)\right|\le\frac12\left|x-\overline{x}\right|\le\frac{\delta}{2}<\delta,
 $$
 
-故 $N\left(B\right)\subset{}B$. 又 $B$ 是完备度量空间 $\mathbb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (巴拿赫不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N\left(\overline{x}\right)=\overline{x}$, 故该不动点即为 $\overline{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N\left(x_n\right)$ 收敛于 $\overline{x}$.
+故 $N\left(B\right)\subset{}B$. 又 $B$ 是完备度量空间 $\mathbb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (Banach 不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N\left(\overline{x}\right)=\overline{x}$, 故该不动点即为 $\overline{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N\left(x_n\right)$ 收敛于 $\overline{x}$.
 
-故取 $U=B\left(\overline{x},\delta\right)$ ($\overline{x}$ 的邻域), 对任意 $x_0\in{}U$, 牛顿迭代序列 $x_{n+1}=x_n-\frac{f\left(x_n\right)}{f'\left(x_n\right)}$ 收敛于 $\overline{x}$.
+故取 $U=B\left(\overline{x},\delta\right)$ ($\overline{x}$ 的邻域), 对任意 $x_0\in{}U$, Newton 迭代序列 $x_{n+1}=x_n-\frac{f\left(x_n\right)}{f'\left(x_n\right)}$ 收敛于 $\overline{x}$.
 
 $\blacksquare$

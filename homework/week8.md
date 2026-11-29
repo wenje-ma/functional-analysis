@@ -1,8 +1,8 @@
 # week8
 
-> **定义 1.2.1 (哈梅尔基)**
+> **定义 1.2.1 (Hamel 基)**
 > 
-> 线性空间 $X$ 上的一个极大线性无关组称为空间 $X$ 的一组哈梅尔基. 若 $X$ 的某个哈梅尔基中只有有限个元素, 则称 $X$ 是有限维线性空间, 否则称其为无限维线性空间.
+> 线性空间 $X$ 上的一个极大线性无关组称为空间 $X$ 的一组 Hamel 基. 若 $X$ 的某个 Hamel 基中只有有限个元素, 则称 $X$ 是有限维线性空间, 否则称其为无限维线性空间.
 
 > **定理 1.4.2 (有限维赋范线性空间完备)**
 > 
@@ -12,7 +12,7 @@
 > 
 > 设 $T$ 为赋范线性空间 $X$ 到赋范线性空间 $Y$ 的有界算子, 称 $\left\|T\right\|=\sup_{x\neq0}\frac{\left\|Tx\right\|}{\left\|x\right\|}$ 为算子 $T$ 的范数. 对有界线性算子 $T$, 成立 $\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|,\quad\forall{}x\in{}X$.
 
-> **定理 2.3.1 (哈恩-巴拿赫延拓定理)**
+> **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
 > 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\left\|f\right\|=\left\|f_0\right\|$.
 
@@ -28,13 +28,13 @@
 > 
 > 设 $V$ 是线性空间, $M$ 是 $V$ 的一个子集. 如果对于任意的 $x,y\in{}M$, 及数 $\alpha\in\left[0,1\right]$, 有 $\alpha{}x+\left(1-\alpha\right)y\in{}M$, 就称 $M$ 是一个凸集.
 
-> **定义 2.4.2 (闵可夫斯基泛函)**
+> **定义 2.4.2 (Minkowski 泛函)**
 > 
-> 设 $M$ 是线性空间 $V$ 中吸收的凸集. 对于任意的 $x\in{}V$, 定义 $p_M\left(x\right)=\inf\left\{\alpha:\alpha>0,\alpha^{-1}x\in{}M\right\}$, 称 $p_M$ 为 $M$ 的闵可夫斯基泛函.
+> 设 $M$ 是线性空间 $V$ 中吸收的凸集. 对于任意的 $x\in{}V$, 定义 $p_M\left(x\right)=\inf\left\{\alpha:\alpha>0,\alpha^{-1}x\in{}M\right\}$, 称 $p_M$ 为 $M$ 的 Minkowski 泛函.
 
-> **命题 2.4.3 (吸收凸集的闵可夫斯基泛函)**
+> **命题 2.4.3 (吸收凸集的 Minkowski 泛函)**
 > 
-> 设 $M$ 是线性空间 $V$ 中的一个吸收凸子集, 那么 $M$ 的闵可夫斯基泛函 $p_M\left(x\right)$ 是 $V$ 上的一个次线性泛函, 并且 $\left\{x:p_M\left(x\right)<1\right\}\subset{}M\subset\left\{x:p_M\left(x\right)\le1\right\}$. 如果 $M$ 还是均衡的, 那么 $p_M\left(x\right)$ 是 $V$ 上的一个半范数.
+> 设 $M$ 是线性空间 $V$ 中的一个吸收凸子集, 那么 $M$ 的 Minkowski 泛函 $p_M\left(x\right)$ 是 $V$ 上的一个次线性泛函, 并且 $\left\{x:p_M\left(x\right)<1\right\}\subset{}M\subset\left\{x:p_M\left(x\right)\le1\right\}$. 如果 $M$ 还是均衡的, 那么 $p_M\left(x\right)$ 是 $V$ 上的一个半范数.
 
 ## 2.3-1 (有限个给定值的线性泛函与范数估计)
 
@@ -54,7 +54,7 @@ $$
 
 $\blacksquare$
 
-充分性. 记 $L_0=\operatorname{span}\left\{x_1,\cdots,x_k\right\}$, $f_0\left(x_\nu\right)=\alpha_\nu$, $x_\nu\in{L_0}$. 对 $y=\sum_{\nu=1}^{k}t_\nu{}x_\nu\in{L_0}$ 与数 $c$, 由不等式可知 $\left|f_0\left(y\right)\right|\le{}M\left\|y\right\|$ ($\forall{}y\in{L_0}$), 故 $f_0$ 是 $L_0$ 上的有界线性泛函, $\left\|f_0\right\|\le{}M$. 由**定理 2.3.1 (哈恩-巴拿赫延拓定理)**, 存在 $E$ 上的有界线性泛函 $f$, 使 $f|_{L_0}=f_0$ 且 $\left\|f\right\|=\left\|f_0\right\|\le{}M$; 特别地 $f\left(x_\nu\right)=f_0\left(x_\nu\right)=\alpha_\nu$ ($\nu=1,\cdots,k$).
+充分性. 记 $L_0=\operatorname{span}\left\{x_1,\cdots,x_k\right\}$, $f_0\left(x_\nu\right)=\alpha_\nu$, $x_\nu\in{L_0}$. 对 $y=\sum_{\nu=1}^{k}t_\nu{}x_\nu\in{L_0}$ 与数 $c$, 由不等式可知 $\left|f_0\left(y\right)\right|\le{}M\left\|y\right\|$ ($\forall{}y\in{L_0}$), 故 $f_0$ 是 $L_0$ 上的有界线性泛函, $\left\|f_0\right\|\le{}M$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $E$ 上的有界线性泛函 $f$, 使 $f|_{L_0}=f_0$ 且 $\left\|f\right\|=\left\|f_0\right\|\le{}M$; 特别地 $f\left(x_\nu\right)=f_0\left(x_\nu\right)=\alpha_\nu$ ($\nu=1,\cdots,k$).
 
 $\blacksquare$
 
@@ -90,7 +90,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-(iii) 由**定义 1.2.1 (哈梅尔基)**, 线性无关组 $\left\{x_\alpha:\alpha\in\Lambda\right\}$ 可用扩充为 $X$ 的一组哈梅尔基 $\left\{x_\alpha:\alpha\in\Lambda\right\}\cup\left\{y_\gamma:\gamma\in\Gamma\right\}$. 对每个 $\alpha$, 令 $f_\alpha\left(x_\beta\right)=\delta_{\alpha\beta}$ ($\forall\beta\in\Lambda$), $f_\alpha\left(y_\gamma\right)=0$ ($\forall\gamma\in\Gamma$), 再按线性延拓到 $X$, 仍用符号 $f_a$ 表示. 则 $f_\alpha$ 是 $X$ 上的线性泛函, 且 $f_\alpha\left(x_\beta\right)=\delta_{\alpha\beta}$. 设 $c_1,\cdots,c_n$ 与 $\alpha_1,\cdots,\alpha_n$ 使 $\sum_{i=1}^{n}c_if_{\alpha_i}=0$. 与 (i) 中对 $\left\{f_\alpha\right\}$ 的论证相同, 得出 $\left\{f_\alpha\right\}$ 线性无关.
+(iii) 由**定义 1.2.1 (Hamel 基)**, 线性无关组 $\left\{x_\alpha:\alpha\in\Lambda\right\}$ 可用扩充为 $X$ 的一组 Hamel 基 $\left\{x_\alpha:\alpha\in\Lambda\right\}\cup\left\{y_\gamma:\gamma\in\Gamma\right\}$. 对每个 $\alpha$, 令 $f_\alpha\left(x_\beta\right)=\delta_{\alpha\beta}$ ($\forall\beta\in\Lambda$), $f_\alpha\left(y_\gamma\right)=0$ ($\forall\gamma\in\Gamma$), 再按线性延拓到 $X$, 仍用符号 $f_a$ 表示. 则 $f_\alpha$ 是 $X$ 上的线性泛函, 且 $f_\alpha\left(x_\beta\right)=\delta_{\alpha\beta}$. 设 $c_1,\cdots,c_n$ 与 $\alpha_1,\cdots,\alpha_n$ 使 $\sum_{i=1}^{n}c_if_{\alpha_i}=0$. 与 (i) 中对 $\left\{f_\alpha\right\}$ 的论证相同, 得出 $\left\{f_\alpha\right\}$ 线性无关.
 
 $\blacksquare$
 
@@ -134,7 +134,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-(ii) 设 $f_i\in{}X_i^{*}$ ($i=1,2$), $F=f_1+f_2$, 其中 $\left\|f_i\right\|_i$ 表示 $f_i$ 在 $X_i^{*}$ 中的范数. 对任意 $x\in{}X$, 用柯西-施瓦茨不等式,
+(ii) 设 $f_i\in{}X_i^{*}$ ($i=1,2$), $F=f_1+f_2$, 其中 $\left\|f_i\right\|_i$ 表示 $f_i$ 在 $X_i^{*}$ 中的范数. 对任意 $x\in{}X$, 用 Cauchy-Schwarz 不等式,
 
 $$
 \begin{aligned}
@@ -173,7 +173,7 @@ $\blacksquare$
 
 ## 2.3-5 (算子空间的完备性传递给值域)
 
-设 $X,Y$ 是两个赋范线性空间. 证明: 若 $X\neq\left\{0\right\}$, 并且 $\mathfrak{B}\left(X,Y\right)$ 是巴拿赫空间, 则 $Y$ 必是巴拿赫空间.
+设 $X,Y$ 是两个赋范线性空间. 证明: 若 $X\neq\left\{0\right\}$, 并且 $\mathfrak{B}\left(X,Y\right)$ 是 Banach 空间, 则 $Y$ 必是 Banach 空间.
 
 ### 解答 2.3-5
 
@@ -193,7 +193,7 @@ $$
 \left\|y_n-y\right\|:=\left\|y_n-Tx_0\right\|=\left\|T_nx_0-Tx_0\right\|\le\left\|T_n-T\right\|\left\|x_0\right\|\to0,
 $$
 
-即 $\left\{y_n\right\}$ 收敛于 $y\in{}Y$. 因此 $Y$ 中每个基本列都收敛, $Y$ 是巴拿赫空间.
+即 $\left\{y_n\right\}$ 收敛于 $y\in{}Y$. 因此 $Y$ 中每个基本列都收敛, $Y$ 是 Banach 空间.
 
 $\blacksquare$
 
@@ -203,7 +203,7 @@ $\blacksquare$
 
 ### 解答 2.3-6
 
-将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (哈恩-巴拿赫延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\widetilde{T}\in\mathfrak{B}\left(X,l^{\infty}\right)$, 使得 $\widetilde{T}|_L=T$ 且 $\left\|\widetilde{T}\right\|=\left\|T\right\|$.
+将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (Hahn-Banach 延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\widetilde{T}\in\mathfrak{B}\left(X,l^{\infty}\right)$, 使得 $\widetilde{T}|_L=T$ 且 $\left\|\widetilde{T}\right\|=\left\|T\right\|$.
 
 $\blacksquare$
 
@@ -241,15 +241,15 @@ $$
 
 $\blacksquare$
 
-## 2.3-12 (格林函数)
+## 2.3-12 (Green 函数)
 
-令 $\Delta=\frac{\partial^2}{\partial{}x^2}+\frac{\partial^2}{\partial{}y^2}$. 设 $\Omega$ 是平面上的有界开区域, 它的边界 $\partial\Omega$ 是光滑的. 对于带有狄利克雷边界值条件的拉普拉斯方程
+令 $\Delta=\frac{\partial^2}{\partial{}x^2}+\frac{\partial^2}{\partial{}y^2}$. 设 $\Omega$ 是平面上的有界开区域, 它的边界 $\partial\Omega$ 是光滑的. 对于带有 Dirichlet 边界值条件的 Laplace 方程
 
 $$
 \begin{cases}\Delta{}u\left(x\right)=0,&x\in\Omega,\\u|_{\partial\Omega}=f,\end{cases}
 $$
 
-一个重要的解法是寻找 $\overline{\Omega}$ 上的一类格林函数 $G\left(x,y\right)$, 使得
+一个重要的解法是寻找 $\overline{\Omega}$ 上的一类 Green 函数 $G\left(x,y\right)$, 使得
 
 $$
 \int_{\Omega}h\left(x\right)G\left(x,y\right)\mathrm{d}m\left(x\right)=h\left(y\right);\quad{}G\left(x,y\right)=0,\quad\forall{}y\in\partial\Omega.
@@ -273,9 +273,9 @@ $$
 \psi_{\left(a,b\right)}\left(x,y\right)=\ln{}d\left(\left(a,b\right),\left(x,y\right)\right).
 $$
 
-这里 $d\left(\left(a,b\right),\left(x,y\right)\right)=\sqrt{\left(a-x\right)^2+\left(b-y\right)^2}$ 为欧氏空间度量.
+这里 $d\left(\left(a,b\right),\left(x,y\right)\right)=\sqrt{\left(a-x\right)^2+\left(b-y\right)^2}$ 为 Euclid 空间度量.
 
-(iii) 证明: $\psi$ 关于变量 $\left(a,b\right)$ 满足拉普拉斯方程 $\frac{\partial^2\psi}{\partial{}a^2}+\frac{\partial^2\psi}{\partial{}b^2}=0$.
+(iii) 证明: $\psi$ 关于变量 $\left(a,b\right)$ 满足 Laplace 方程 $\frac{\partial^2\psi}{\partial{}a^2}+\frac{\partial^2\psi}{\partial{}b^2}=0$.
 
 (iv) 令 $k_P\left(\left(a,b\right)\right)=\frac{1}{2\pi}l_P\left(\psi_{\left(a,b\right)}\right)$. 证明: $k_P\left(\left(a,b\right)\right)$ 在 $\partial\Omega$ 的补集上是调和函数.
 
@@ -317,7 +317,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-(ii) $B=C\left(\partial\Omega\right)$ 按上确界范数是赋范线性空间, $B_0$ 是它的线性子空间. 由 (i), $l_P$ 是 $B_0$ 上的有界线性泛函. 由**定理 2.3.1 (哈恩-巴拿赫延拓定理)**, 存在 $B$ 上的有界线性泛函 $l_P$ 使 $l_P|_{B_0}$ 等于原来的 $l_P$ 且 $\left\|l_P\right\|=1$, 即 $l_P$ 保范地延拓到整个 $B$ 上.
+(ii) $B=C\left(\partial\Omega\right)$ 按上确界范数是赋范线性空间, $B_0$ 是它的线性子空间. 由 (i), $l_P$ 是 $B_0$ 上的有界线性泛函. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $B$ 上的有界线性泛函 $l_P$ 使 $l_P|_{B_0}$ 等于原来的 $l_P$ 且 $\left\|l_P\right\|=1$, 即 $l_P$ 保范地延拓到整个 $B$ 上.
 
 $\blacksquare$
 
@@ -353,7 +353,7 @@ $$
 
 $\blacksquare$
 
-(v) 设 $\left(a,b\right)\notin\overline{\Omega}$. 则对 $z\in\overline{\Omega}$ 有 $z\neq\left(a,b\right)$, 由 (iii) $\psi_{\left(a,b\right)}$ 在 $\overline{\Omega}$ 上调和. 于是 $\psi_{\left(a,b\right)}|_{\partial\Omega}\in{}B_0$, 且边值为 $\psi_{\left(a,b\right)}|_{\partial\Omega}$ 的狄利克雷问题的解就是 $\psi_{\left(a,b\right)}$ 本身 (由 $B_0$ 上解的唯一性). 故由延拓后的 $l_P$ 在 $B_0$ 上的取值,
+(v) 设 $\left(a,b\right)\notin\overline{\Omega}$. 则对 $z\in\overline{\Omega}$ 有 $z\neq\left(a,b\right)$, 由 (iii) $\psi_{\left(a,b\right)}$ 在 $\overline{\Omega}$ 上调和. 于是 $\psi_{\left(a,b\right)}|_{\partial\Omega}\in{}B_0$, 且边值为 $\psi_{\left(a,b\right)}|_{\partial\Omega}$ 的 Dirichlet 问题的解就是 $\psi_{\left(a,b\right)}$ 本身 (由 $B_0$ 上解的唯一性). 故由延拓后的 $l_P$ 在 $B_0$ 上的取值,
 
 $$
 k_P\left(\left(a,b\right)\right)=\frac{1}{2\pi}l_P\left(\psi_{\left(a,b\right)}\right)=\frac{1}{2\pi}\psi_{\left(a,b\right)}\left(P\right)=\frac{1}{2\pi}\ln{}d\left(P,\left(a,b\right)\right).
@@ -405,7 +405,7 @@ $$
 G\left(P,Q\right)=-\frac{1}{2\pi}\ln{}d\left(P,Q\right)+\frac{1}{2\pi}\ln{}d\left(P,Q\right)=0,\quad\forall{}Q\in\partial\Omega.
 $$
 
-固定 $P\in\Omega$ 与 $\varepsilon>0$ 使闭球 $\overline{B\left(P,\varepsilon\right)}\subset\Omega$, 记 $\Omega_\varepsilon=\Omega\setminus\overline{B\left(P,\varepsilon\right)}$. 在 $\Omega_\varepsilon$ 上 $h$ 与 $G\left(P,\cdot\right)$ 都二阶连续可微且 $\Delta{}h=0$; 又 $G\left(P,\cdot\right)$ 在 $\Omega_\varepsilon$ 上调和 (由 (vii) $k_P$ 在 $\Omega$ 上调和, 而 $-\frac{1}{2\pi}\ln{}d\left(P,\cdot\right)$ 在 $Q\neq{}P$ 处调和). 对 $h$ 与 $G\left(P,\cdot\right)$ 在 $\Omega_\varepsilon$ 上用格林第二公式,
+固定 $P\in\Omega$ 与 $\varepsilon>0$ 使闭球 $\overline{B\left(P,\varepsilon\right)}\subset\Omega$, 记 $\Omega_\varepsilon=\Omega\setminus\overline{B\left(P,\varepsilon\right)}$. 在 $\Omega_\varepsilon$ 上 $h$ 与 $G\left(P,\cdot\right)$ 都二阶连续可微且 $\Delta{}h=0$; 又 $G\left(P,\cdot\right)$ 在 $\Omega_\varepsilon$ 上调和 (由 (vii) $k_P$ 在 $\Omega$ 上调和, 而 $-\frac{1}{2\pi}\ln{}d\left(P,\cdot\right)$ 在 $Q\neq{}P$ 处调和). 对 $h$ 与 $G\left(P,\cdot\right)$ 在 $\Omega_\varepsilon$ 上用 Green 第二公式,
 
 $$
 \int_{\Omega_\varepsilon}\left(h\Delta{}G-G\Delta{}h\right)\mathrm{d}m=\int_{\partial\Omega_\varepsilon}\left(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu}\right)\mathrm{d}s,
@@ -445,7 +445,7 @@ $\blacksquare$
 
 ## 2.4-1 (闭集的凸包与凸集的凸包)
 
-在欧氏空间 $\mathbb{R}^{n}$ 中, 闭集的凸包是否一定是闭集? 凸集的凸包是否一定是凸集?
+在 Euclid 空间 $\mathbb{R}^{n}$ 中, 闭集的凸包是否一定是闭集? 凸集的凸包是否一定是凸集?
 
 ### 解答 2.4-1
 
@@ -477,7 +477,7 @@ $\blacksquare$
 
 ### 解答 2.4-2
 
-按**定义 2.4.2 (闵可夫斯基泛函)**, (i) 设 $x,y$ 属于 $V_c\left(f\right)$, $t\in\left[0,1\right]$. 由 $f$ 的线性, $f\left(tx+\left(1-t\right)y\right)=tf\left(x\right)+\left(1-t\right)f\left(y\right)=tc+\left(1-t\right)c=c$, 故 $tx+\left(1-t\right)y\in{}V_c\left(f\right)$, 即 $V_c\left(f\right)$ 凸; 同法, 把 $=$ 换成不等号时, 由 $tf\left(x\right)+\left(1-t\right)f\left(y\right)$ 的相应不等式仍得结论. 故四个半空间都是凸集.
+按**定义 2.4.2 (Minkowski 泛函)**, (i) 设 $x,y$ 属于 $V_c\left(f\right)$, $t\in\left[0,1\right]$. 由 $f$ 的线性, $f\left(tx+\left(1-t\right)y\right)=tf\left(x\right)+\left(1-t\right)f\left(y\right)=tc+\left(1-t\right)c=c$, 故 $tx+\left(1-t\right)y\in{}V_c\left(f\right)$, 即 $V_c\left(f\right)$ 凸; 同法, 把 $=$ 换成不等号时, 由 $tf\left(x\right)+\left(1-t\right)f\left(y\right)$ 的相应不等式仍得结论. 故四个半空间都是凸集.
 
 $\blacksquare$
 
@@ -503,9 +503,9 @@ $\blacksquare$
 
 $\blacksquare$
 
-## 2.4-3 (吸收闭凸集的闵可夫斯基泛函)
+## 2.4-3 (吸收闭凸集的 Minkowski 泛函)
 
-设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p\left(x\right)$ 是 $M$ 的闵可夫斯基泛函, 那么 $p\left(x\right)$ 是下半连续的, 且有 $M=\left\{x\in{}X:p\left(x\right)\le1\right\}$. 此外, 如果 $M$ 还是有界的, 那么 $p\left(x\right)$ 满足 $p\left(x\right)=0\Leftrightarrow{}x=0$.
+设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p\left(x\right)$ 是 $M$ 的 Minkowski 泛函, 那么 $p\left(x\right)$ 是下半连续的, 且有 $M=\left\{x\in{}X:p\left(x\right)\le1\right\}$. 此外, 如果 $M$ 还是有界的, 那么 $p\left(x\right)$ 满足 $p\left(x\right)=0\Leftrightarrow{}x=0$.
 
 ### 解答 2.4-3
 
@@ -513,7 +513,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-由**命题 2.4.3 (吸收凸集的闵可夫斯基泛函)**, $p$ 是 $V$ 上的次线性泛函, 且
+由**命题 2.4.3 (吸收凸集的 Minkowski 泛函)**, $p$ 是 $V$ 上的次线性泛函, 且
 
 $$
 \left\{x:p\left(x\right)<1\right\}\subset{}M\subset\left\{x:p\left(x\right)\le1\right\}.
@@ -543,9 +543,9 @@ $\blacksquare$
 
 $\blacksquare$
 
-## 2.4-4 (闵可夫斯基泛函与内点, 闭包的关系)
+## 2.4-4 (Minkowski 泛函与内点, 闭包的关系)
 
-设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的真凸子集, $0\in{}M^{\circ}$, $p\left(x\right)$ 是 $M$ 的闵可夫斯基泛函, 证明:
+设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的真凸子集, $0\in{}M^{\circ}$, $p\left(x\right)$ 是 $M$ 的 Minkowski 泛函, 证明:
 
 (i) $x\in{}M^{\circ}\Leftrightarrow{}p\left(x\right)<1$;
 
@@ -553,11 +553,11 @@ $\blacksquare$
 
 ### 解答 2.4-4
 
-(i) 设 $x\in{}M^{\circ}$. 若 $x=0$, 则 $p\left(x\right)=p\left(0\right)=0<1$. 若 $x\neq0$, 则存在 $\rho>0$ 使 $B\left(x,\rho\right)\subset{}M$. 取 $\delta=\frac{\rho}{2\left\|x\right\|}>0$, 则 $\left\|\delta{}x\right\|\le\frac\rho2<\rho$, 故 $\left(1+\delta\right)x=x+\delta{}x\in{}M$, 从而由**命题 2.4.3 (吸收凸集的闵可夫斯基泛函)** 中 $M\subset\left\{x:p\left(x\right)\le1\right\}$ 得 $p\left(\left(1+\delta\right)x\right)\le1$; 由 $p$ 的正齐次性, $\left(1+\delta\right)p\left(x\right)\le1$, 即 $p\left(x\right)\le\frac{1}{1+\delta}<1$.
+(i) 设 $x\in{}M^{\circ}$. 若 $x=0$, 则 $p\left(x\right)=p\left(0\right)=0<1$. 若 $x\neq0$, 则存在 $\rho>0$ 使 $B\left(x,\rho\right)\subset{}M$. 取 $\delta=\frac{\rho}{2\left\|x\right\|}>0$, 则 $\left\|\delta{}x\right\|\le\frac\rho2<\rho$, 故 $\left(1+\delta\right)x=x+\delta{}x\in{}M$, 从而由**命题 2.4.3 (吸收凸集的 Minkowski 泛函)** 中 $M\subset\left\{x:p\left(x\right)\le1\right\}$ 得 $p\left(\left(1+\delta\right)x\right)\le1$; 由 $p$ 的正齐次性, $\left(1+\delta\right)p\left(x\right)\le1$, 即 $p\left(x\right)\le\frac{1}{1+\delta}<1$.
 
 $\blacksquare$
 
-反之设 $p\left(x\right)=\lambda<1$. 取 $\mu$ 使 $\lambda<\mu<1$. 由 $p\left(x/\mu\right)\le\lambda/\mu<1$ 与**命题 2.4.3 (吸收凸集的闵可夫斯基泛函)** 中 $\left\{x:p\left(x\right)<1\right\}\subset{}M$, 得 $x/\mu\in{}M$. 由于 $x$ 放大了还在 $M$ 中, 故 $x\in{}M^{\circ}$.
+反之设 $p\left(x\right)=\lambda<1$. 取 $\mu$ 使 $\lambda<\mu<1$. 由 $p\left(x/\mu\right)\le\lambda/\mu<1$ 与**命题 2.4.3 (吸收凸集的 Minkowski 泛函)** 中 $\left\{x:p\left(x\right)<1\right\}\subset{}M$, 得 $x/\mu\in{}M$. 由于 $x$ 放大了还在 $M$ 中, 故 $x\in{}M^{\circ}$.
 
 $\blacksquare$
 

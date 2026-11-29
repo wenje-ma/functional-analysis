@@ -8,9 +8,9 @@
 > 
 > 设 $\left(X,d\right)$ 是度量空间, $\left\{x_n\right\}_{n=1}^\infty$ 是 $X$ 中点列, $x_0\in{}X$, 若 $\lim_{n\to\infty}d\left(x_n,x_0\right)=0$, 则称点列 $\left\{x_n\right\}$ 按照度量 $d$ 收敛于 $x_0$, 记为 $\lim_{n\to\infty}x_n=x_0$.
 
-> **例 1.1.2 ($n$ 维欧几里得空间)**
+> **例 1.1.2 ($n$ 维 Euclid 空间)**
 > 
-> 在 $n$ 个有序实数组 $x=\left(x_1,x_2,\cdots,x_n\right)$ 全体组成的集合 $X$ 中, 定义 $d\left(x,y\right)=\sqrt{\sum_{i=1}^{n}\left(x_i-y_i\right)^2}$, 则 $\left(X,d\right)$ 是度量空间, 称为 $n$ 维欧几里得空间, 通常记为 $\mathbb{R}^n$.
+> 在 $n$ 个有序实数组 $x=\left(x_1,x_2,\cdots,x_n\right)$ 全体组成的集合 $X$ 中, 定义 $d\left(x,y\right)=\sqrt{\sum_{i=1}^{n}\left(x_i-y_i\right)^2}$, 则 $\left(X,d\right)$ 是度量空间, 称为 $n$ 维 Euclid 空间, 通常记为 $\mathbb{R}^n$.
 
 > **例 1.1.10 (一致收敛与度量收敛)**
 > 
@@ -18,9 +18,9 @@
 
 > **例 1.1.12 (可测函数等价类空间)**
 > 
-> 对于有限区间 $\left[a,b\right]$, 记 $\mathfrak{G}=\left\{\left[a,b\right]\;\text{上几乎处处有限的勒贝格可测函数}\right\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d\left(f,g\right)=\int_{\left[a,b\right]}\frac{\left|f\left(t\right)-g\left(t\right)\right|}{1+\left|f\left(t\right)-g\left(t\right)\right|}\,\mathrm{d}m\left(t\right)$, 这是一个度量, 且 $d\left(f,g\right)=0$ 当且仅当 $f\overset{m}=g$.
+> 对于有限区间 $\left[a,b\right]$, 记 $\mathfrak{G}=\left\{\left[a,b\right]\;\text{上几乎处处有限的~Lebesgue~可测函数}\right\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d\left(f,g\right)=\int_{\left[a,b\right]}\frac{\left|f\left(t\right)-g\left(t\right)\right|}{1+\left|f\left(t\right)-g\left(t\right)\right|}\,\mathrm{d}m\left(t\right)$, 这是一个度量, 且 $d\left(f,g\right)=0$ 当且仅当 $f\overset{m}=g$.
 
-> **引理 1.2.3 (柯西-施瓦茨不等式)**
+> **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
 > 设 $x,y\in{}H$ ($H$ 为内积空间), 则 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$, 特别地当 $\left\|x\right\|=\left\|y\right\|=1$ 时 $\left|\left\langle{}x,y\right\rangle\right|\le1$.
 
@@ -178,7 +178,7 @@ $\blacksquare$
 
 ## 1.1-5 ($L^p$ 伪度量与商空间)
 
-对 $0<{}p<1$, 记 $\mathcal{L}^p\left[0,1\right]$ 是区间 $\left[a,b\right]$ 上勒贝格可测且 $p$ 次可积的函数全体. 令
+对 $0<{}p<1$, 记 $\mathcal{L}^p\left[0,1\right]$ 是区间 $\left[a,b\right]$ 上 Lebesgue 可测且 $p$ 次可积的函数全体. 令
 
 $$
 d\left(f,g\right)=\int_0^1\left|f\left(t\right)-g\left(t\right)\right|^p\,\mathrm{d}t.
@@ -238,17 +238,17 @@ $\blacksquare$
 
 ## 1.1-7 (单位球面上的测地度量)
 
-在三维欧几里得空间 $\mathbb{R}^3$ 中, 考虑单位球面
+在三维 Euclid 空间 $\mathbb{R}^3$ 中, 考虑单位球面
 
 $$
 S^2=\left\{x\in\mathbb{R}^3:\,x=\left(x_1,x_2,x_3\right),x_1^2+x_2^2+x_3^2=1\right\}.
 $$
 
-对于 $x,y\in{}S^2$, 规定 $d\left(x,y\right)$ 为过 $x,y$ 两点的大圆上以 $x,y$ 为端点的劣弧的弧长, 它在三维欧几里得空间的正交变换下是保持不变的.
+对于 $x,y\in{}S^2$, 规定 $d\left(x,y\right)$ 为过 $x,y$ 两点的大圆上以 $x,y$ 为端点的劣弧的弧长, 它在三维 Euclid 空间的正交变换下是保持不变的.
 
 (i) 对于 $x_1^2+x_2^2=1$, 计算 $d\left(\left(1,0,0\right),\left(x_1,x_2,0\right)\right)$.
 
-(ii) 如果用 $\rho\left(x,y\right)$ 表示欧几里得距离, 证明:
+(ii) 如果用 $\rho\left(x,y\right)$ 表示 Euclid 距离, 证明:
 
 $$
 \rho\left(x,y\right)\le{}d\left(x,y\right)\le\frac{\pi}{2}\rho\left(x,y\right).
@@ -258,7 +258,7 @@ $$
 
 ### 解答 1.1-7
 
-其中 $\rho\left(x,y\right)=\left\|x-y\right\|$ 即**例 1.1.2 ($n$ 维欧几里得空间)** 中的欧几里得距离.
+其中 $\rho\left(x,y\right)=\left\|x-y\right\|$ 即**例 1.1.2 ($n$ 维 Euclid 空间)** 中的 Euclid 距离.
 
 (i) 计算 $d\left(\left(1,0,0\right),\left(x_1,x_2,0\right)\right)$. 设 $\theta$ 为两点在赤道大圆上的中心角. 两点都是单位向量且都在赤道平面 $x_3=0$ 上, 由单位向量内积与夹角,
 
@@ -318,7 +318,7 @@ $$
 \cos\gamma=x\cdot{}z=\cos\alpha\cos\beta+\sin\alpha\sin\beta\,\left(u\cdot{}v\right).
 $$
 
-由**引理 1.2.3 (柯西-施瓦茨不等式)** 及 $\left\|u\right\|=\left\|v\right\|=1$, $\left|u\cdot{}v\right|\le1$, 故 $u\cdot{}v\ge-1$, 代入上式得
+由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 及 $\left\|u\right\|=\left\|v\right\|=1$, $\left|u\cdot{}v\right|\le1$, 故 $u\cdot{}v\ge-1$, 代入上式得
 
 $$
 \cos\gamma\ge\cos\alpha\cos\beta-\sin\alpha\sin\beta=\cos\left(\alpha+\beta\right).
@@ -330,4 +330,4 @@ $$
 
 $\blacksquare$
 
-> 证明技巧: 将 $x,z$ 沿 $y$ 正交分解为平行于 $y$ 与垂直于 $y$ 两部分, 垂直分量的内积由柯西-施瓦茨不等式控制在 $\ge-1$, 由此放缩 $\cos\gamma\ge\cos\left(\alpha+\beta\right)$, 再用 $\cos$ 的严格单调性得到三角不等式. 
+> 证明技巧: 将 $x,z$ 沿 $y$ 正交分解为平行于 $y$ 与垂直于 $y$ 两部分, 垂直分量的内积由 Cauchy-Schwarz 不等式控制在 $\ge-1$, 由此放缩 $\cos\gamma\ge\cos\left(\alpha+\beta\right)$, 再用 $\cos$ 的严格单调性得到三角不等式. 

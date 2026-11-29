@@ -8,7 +8,7 @@
 > 
 > 设 $X$ 是度量空间, 则: (i) 基本点列是有界的; (ii) 若 $X$ 完备, 则点列收敛当且仅当它是基本点列; (iii) 完备度量空间的闭子集是完备的.
 
-> **定理 1.5.1 (巴拿赫不动点定理)**
+> **定理 1.5.1 (Banach 不动点定理)**
 > 
 > 设 $X$ 是完备的度量空间, $T:X\to{}X$ 是压缩映射, 则 $T$ 在 $X$ 中存在唯一的不动点 $x$; 且对任意的 $x_0\in{}X$, 迭代序列 $x_n=T^{n}x_0$ 收敛于 $x$, 误差估计 $d\left(x_n,x\right)\le\frac{\theta^{n}}{1-\theta}d\left(x_0,Tx_0\right)$.
 
@@ -28,7 +28,7 @@
 > 
 > 设 $A$ 是度量空间 $X$ 的子集, $\varepsilon>0$. 若存在 $X$ 的有限子集 $\left\{x_1,\dots,x_N\right\}$, 使得 $A\subset\bigcup_{i=1}^{N}U\left(x_i,\varepsilon\right)$, 则称 $\left\{x_1,\dots,x_N\right\}$ 是 $A$ 的一个 $\varepsilon$-网. 若对每个 $\varepsilon>0$, $A$ 都有有限的 $\varepsilon$-网, 则称 $A$ 是完全有界集.
 
-> **定理 1.6.3 (豪斯多夫定理)**
+> **定理 1.6.3 (Hausdorff 定理)**
 > 
 > 设 $X$ 是完备的度量空间, $A\subset{}X$, 则 $A$ 是相对列紧集当且仅当 $A$ 是完全有界集.
 
@@ -40,17 +40,17 @@
 > 
 > 设 $A$ 是 $\mathbb{R}^n$ 中的有界集, 则 $A$ 是完全有界集.
 
-> **定理 1.6.5 (阿泽拉-阿斯卡里定理)**
+> **定理 1.6.5 (Arzelà-Ascoli 定理)**
 > 
 > 设 $A\subset{}C\left[a,b\right]$, 则 $A$ 是相对列紧集当且仅当 $A$ 是有界的且等度连续的.
 
-> **定理 1.6.7 (科尔莫戈罗夫-里斯-弗雷歇定理)**
+> **定理 1.6.7 (Kolmogorov-Riesz-Fréchet 定理)**
 > 
 > 设 $A\subset{}L^{p}\left(\mathbb{R}\right)$, $1\le{}p<\infty$. 则 $A$ 是完全有界集当且仅当下列三条件同时成立: (i) $A$ 是有界集; (ii) (等度 $L^{p}$-胎紧) 对每个 $\varepsilon>0$, 存在 $M>0$, 使得 $\int_{\left\{\left|x\right|>M\right\}}\left|f\left(x\right)\right|^{p}\,\mathrm{d}m<\varepsilon^{p}$, $\forall{}f\in{}A$; (iii) (等度 $L^{p}$-范数连续) 对每个 $\varepsilon>0$, 存在 $\delta>0$, 使得 $\left\|f\left(x+h\right)-f\left(x\right)\right\|_{p}\le\varepsilon$, $\forall{}f\in{}A$, $\forall\left|h\right|<\delta$.
 
 > **定理 1.6.9 (紧度量空间上的性质)**
 > 
-> 设 $X$ 是紧的度量空间, 则: (i) $X$ 上的连续函数是一致连续的; (ii) $C\left(X\right)$ 按范数 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 构成巴拿赫空间; (iii) (阿泽拉-阿斯卡里定理) $A\subset{}C\left(X\right)$ 是相对列紧集当且仅当 $A$ 是有界的且等度连续的.
+> 设 $X$ 是紧的度量空间, 则: (i) $X$ 上的连续函数是一致连续的; (ii) $C\left(X\right)$ 按范数 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 构成 Banach 空间; (iii) (Arzelà-Ascoli 定理) $A\subset{}C\left(X\right)$ 是相对列紧集当且仅当 $A$ 是有界的且等度连续的.
 
 ## 1.5-8 (隐函数存在定理)
 
@@ -60,13 +60,13 @@ $$
 F\left(x_0,y_0\right)=0,\quad\det\left(\frac{\partial{}F}{\partial{}y}\right)\left(x_0,y_0\right)\neq0,
 $$
 
-其中 $\frac{\partial{}F}{\partial{}y}$ 是 $F$ 关于 $y$ 的雅可比矩阵. 对于 $r>0$, 令 $C\left(B\left(x_0,r\right),\mathbb{R}^{m}\right)$ 表示定义在闭球 $B\left(x_0,r\right)$ 上, 取值在 $\mathbb{R}^{m}$ 中的向量值连续函数空间, 它按范数
+其中 $\frac{\partial{}F}{\partial{}y}$ 是 $F$ 关于 $y$ 的 Jacobi 矩阵. 对于 $r>0$, 令 $C\left(B\left(x_0,r\right),\mathbb{R}^{m}\right)$ 表示定义在闭球 $B\left(x_0,r\right)$ 上, 取值在 $\mathbb{R}^{m}$ 中的向量值连续函数空间, 它按范数
 
 $$
 \left\|\varphi\right\|=\max_{x\in{}B\left(x_0,r\right),1\le{}i\le{}m}\left|\varphi_i\left(x\right)\right|,\quad\varphi=\left(\varphi_1,\dots,\varphi_m\right),
 $$
 
-构成了一个巴拿赫空间. 证明:
+构成了一个 Banach 空间. 证明:
 
 (i) 存在 $r>0$ 与 $\delta>0$, 使得在 $C\left(B\left(x_0,r\right),\mathbb{R}^{m}\right)$ 的子集
 
@@ -124,7 +124,7 @@ $$
 
 $\blacksquare$
 
-(ii) 由闭集的交与连续映射原像, $E$ 关于条件 $\varphi\left(x_0\right)=y_0$, $\left|\varphi\left(x\right)-y_0\right|\le\delta$ ($\forall{}x$) 是闭集, 故 $E$ 是巴拿赫空间 $C\left(B\left(x_0,r\right),\mathbb{R}^{m}\right)$ 的闭子集, 由**引理 1.4.1 (基本点列与完备性)(iii)**, $E$ 是完备的. 由**定理 1.5.1 (巴拿赫不动点定理)**, $T$ 在 $E$ 中存在唯一的不动点 $\varphi$, 即 $T\varphi=\varphi$. 于是对一切 $x\in{}B\left(x_0,r\right)$,
+(ii) 由闭集的交与连续映射原像, $E$ 关于条件 $\varphi\left(x_0\right)=y_0$, $\left|\varphi\left(x\right)-y_0\right|\le\delta$ ($\forall{}x$) 是闭集, 故 $E$ 是 Banach 空间 $C\left(B\left(x_0,r\right),\mathbb{R}^{m}\right)$ 的闭子集, 由**引理 1.4.1 (基本点列与完备性)(iii)**, $E$ 是完备的. 由**定理 1.5.1 (Banach 不动点定理)**, $T$ 在 $E$ 中存在唯一的不动点 $\varphi$, 即 $T\varphi=\varphi$. 于是对一切 $x\in{}B\left(x_0,r\right)$,
 
 $$
 \varphi\left(x\right)-A^{-1}F\left(x,\varphi\left(x\right)\right)=\varphi\left(x\right)\,\Rightarrow\,A^{-1}F\left(x,\varphi\left(x\right)\right)=0\,\Rightarrow\,F\left(x,\varphi\left(x\right)\right)=0.
@@ -142,7 +142,7 @@ $\blacksquare$
 
 ### 解答 1.6-1
 
-先证第一句. 用反证法, 假设 $\bigcap_\lambda{}F_\lambda=\emptyset$. 由德摩根律, $\left\{A\setminus{}F_\lambda\right\}$ 是 $A$ 的开覆盖: 每个 $A\setminus{}F_\lambda$ 都是开集 (因 $F_\lambda$ 是闭集), 且 $\bigcup_\lambda\left(A\setminus{}F_\lambda\right)=A\setminus\bigcap_\lambda{}F_\lambda=A$. 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, 紧的度量空间 $A$ 的每个开覆盖都有有限子覆盖, 故存在有限个指标 $\lambda_1,\dots,\lambda_n$ 使
+先证第一句. 用反证法, 假设 $\bigcap_\lambda{}F_\lambda=\emptyset$. 由 De Morgan 律, $\left\{A\setminus{}F_\lambda\right\}$ 是 $A$ 的开覆盖: 每个 $A\setminus{}F_\lambda$ 都是开集 (因 $F_\lambda$ 是闭集), 且 $\bigcup_\lambda\left(A\setminus{}F_\lambda\right)=A\setminus\bigcap_\lambda{}F_\lambda=A$. 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, 紧的度量空间 $A$ 的每个开覆盖都有有限子覆盖, 故存在有限个指标 $\lambda_1,\dots,\lambda_n$ 使
 
 $$
 A=\bigcup_{i=1}^{n}\left(A\setminus{}F_{\lambda_i}\right)=A\setminus\bigcap_{i=1}^{n}F_{\lambda_i},
@@ -192,9 +192,9 @@ $$
 
 $\blacksquare$
 
-## 1.6-6 (赫尔德空间 $C_\alpha$ 中完全有界集的充分条件)
+## 1.6-6 (Hölder 空间 $C_\alpha$ 中完全有界集的充分条件)
 
-设 $0<\alpha\le1$. $C_\alpha\left[a,b\right]$ 是由在 $\left[a,b\right]$ 上满足赫尔德条件 $\left|f\left(x\right)-f\left(x'\right)\right|\le{}M_f\left|x-x'\right|^{\alpha}$, 并且 $f\left(a\right)=0$ 的函数组成的线性空间, 其范数定义为
+设 $0<\alpha\le1$. $C_\alpha\left[a,b\right]$ 是由在 $\left[a,b\right]$ 上满足 Hölder 条件 $\left|f\left(x\right)-f\left(x'\right)\right|\le{}M_f\left|x-x'\right|^{\alpha}$, 并且 $f\left(a\right)=0$ 的函数组成的线性空间, 其范数定义为
 
 $$
 \left\|f\right\|=\sup_{x,x'\in\left[a,b\right],x\neq{}x'}\frac{\left|f\left(x\right)-f\left(x'\right)\right|}{\left|x-x'\right|^{\alpha}}.
@@ -216,7 +216,7 @@ $$
 
 则 $A$ 是完全有界集.
 
-先由 (i) 推出 $A$ 在 $C\left[a,b\right]$ 中一致有界且等度连续. 事实上, 对 $f\in{}A$ 与 $x\in\left[a,b\right]$, 由 $f\left(a\right)=0$ 得 $\left|f\left(x\right)\right|=\left|f\left(x\right)-f\left(a\right)\right|\le\left\|f\right\|\left|x-a\right|^{\alpha}\le{}M\left(b-a\right)^{\alpha}$, 故 $A$ 在 $C\left[a,b\right]$ 中一致有界; 且 $\left|f\left(x\right)-f\left(x'\right)\right|\le\left\|f\right\|\left|x-x'\right|^{\alpha}\le{}M\left|x-x'\right|^{\alpha}$, 故 $A$ 在 $C\left[a,b\right]$ 中等度连续. 由**定理 1.6.5 (阿泽拉-阿斯卡里定理)**, $A$ 在 $C\left[a,b\right]$ 中相对列紧. 由**定理 1.6.3 (豪斯多夫定理)**, 因 $C\left[a,b\right]$ 完备, 故其是完全有界的.
+先由 (i) 推出 $A$ 在 $C\left[a,b\right]$ 中一致有界且等度连续. 事实上, 对 $f\in{}A$ 与 $x\in\left[a,b\right]$, 由 $f\left(a\right)=0$ 得 $\left|f\left(x\right)\right|=\left|f\left(x\right)-f\left(a\right)\right|\le\left\|f\right\|\left|x-a\right|^{\alpha}\le{}M\left(b-a\right)^{\alpha}$, 故 $A$ 在 $C\left[a,b\right]$ 中一致有界; 且 $\left|f\left(x\right)-f\left(x'\right)\right|\le\left\|f\right\|\left|x-x'\right|^{\alpha}\le{}M\left|x-x'\right|^{\alpha}$, 故 $A$ 在 $C\left[a,b\right]$ 中等度连续. 由**定理 1.6.5 (Arzelà-Ascoli 定理)**, $A$ 在 $C\left[a,b\right]$ 中相对列紧. 由**定理 1.6.3 (Hausdorff 定理)**, 因 $C\left[a,b\right]$ 完备, 故其是完全有界的.
 
 下面用 $\varepsilon$-网直接证明 $A$ 在 $C_\alpha\left[a,b\right]$ 中完全有界. 给定 $\varepsilon>0$, 由条件 (ii) 取 $\delta>0$ 使
 
@@ -260,9 +260,9 @@ $$
 
 $\blacksquare$
 
-## 1.6-7 (科尔莫戈罗夫-里斯-弗雷歇定理的必要性)
+## 1.6-7 (Kolmogorov-Riesz-Fréchet 定理的必要性)
 
-证明**定理 1.6.7 (科尔莫戈罗夫-里斯-弗雷歇定理)** 中的必要性, 即若 $A\subset{}L^{p}\left(\mathbb{R}\right)$ ($1\le{}p<\infty$) 是完全有界集, 则:
+证明**定理 1.6.7 (Kolmogorov-Riesz-Fréchet 定理)** 中的必要性, 即若 $A\subset{}L^{p}\left(\mathbb{R}\right)$ ($1\le{}p<\infty$) 是完全有界集, 则:
 
 (i) $A$ 是有界集;
 
@@ -272,7 +272,7 @@ $\blacksquare$
 
 ### 解答 1.6-7
 
-先证 (i). 由**定理 1.6.3 (豪斯多夫定理)**, $L^{p}\left(\mathbb{R}\right)$ 完备且 $A$ 完全有界, 故 $A$ 相对列紧; 由**推论 1.6.1 (相对列紧集可分且有界)**, 相对列紧集是有界的, 故 $A$ 有界.
+先证 (i). 由**定理 1.6.3 (Hausdorff 定理)**, $L^{p}\left(\mathbb{R}\right)$ 完备且 $A$ 完全有界, 故 $A$ 相对列紧; 由**推论 1.6.1 (相对列紧集可分且有界)**, 相对列紧集是有界的, 故 $A$ 有界.
 
 $\blacksquare$
 
@@ -282,7 +282,7 @@ $$
 \left(\int_{\left\{\left|x\right|>M\right\}}\left|f_i\left(x\right)\right|^{p}\,\mathrm{d}m\right)^{1/p}<\frac{\varepsilon}{2}.
 $$
 
-对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|_{p}<\frac{\varepsilon}{2}$. 由闵可夫斯基不等式,
+对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|_{p}<\frac{\varepsilon}{2}$. 由 Minkowski 不等式,
 
 $$
 \left(\int_{\left\{\left|x\right|>M\right\}}\left|f\left(x\right)\right|^{p}\,\mathrm{d}m\right)^{1/p}\le\left(\int_{\left\{\left|x\right|>M\right\}}\left|f\left(x\right)-f_i\left(x\right)\right|^{p}\,\mathrm{d}m\right)^{1/p}+\left(\int_{\left\{\left|x\right|>M\right\}}\left|f_i\left(x\right)\right|^{p}\,\mathrm{d}m\right)^{1/p}\le\left\|f-f_i\right\|_{p}+\frac{\varepsilon}{2}<\varepsilon.
@@ -292,7 +292,7 @@ $$
 
 $\blacksquare$
 
-最后证 (iii). 对给定的 $\varepsilon>0$, 由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, $A$ 有有限的 $\frac{\varepsilon}{3}$-网 $\left\{f_1,\dots,f_N\right\}\subset{}A$. 由**习题 1.4-15 (平均连续性)**, 每个 $f_i$ 满足 $\left\|f_i\left(x+h\right)-f_i\left(x\right)\right\|_{p}\to0$ ($h\to0$), 故存在 $\delta>0$ 使 $\left|h\right|<\delta$ 时对一切 $i$ 有 $\left\|f_i\left(x+h\right)-f_i\left(x\right)\right\|_{p}<\frac{\varepsilon}{3}$. 对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|_{p}<\frac{\varepsilon}{3}$; 由$L^{p}$ 范数的平移不变性和闵可夫斯基不等式,
+最后证 (iii). 对给定的 $\varepsilon>0$, 由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, $A$ 有有限的 $\frac{\varepsilon}{3}$-网 $\left\{f_1,\dots,f_N\right\}\subset{}A$. 由**习题 1.4-15 (平均连续性)**, 每个 $f_i$ 满足 $\left\|f_i\left(x+h\right)-f_i\left(x\right)\right\|_{p}\to0$ ($h\to0$), 故存在 $\delta>0$ 使 $\left|h\right|<\delta$ 时对一切 $i$ 有 $\left\|f_i\left(x+h\right)-f_i\left(x\right)\right\|_{p}<\frac{\varepsilon}{3}$. 对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|_{p}<\frac{\varepsilon}{3}$; 由$L^{p}$ 范数的平移不变性和 Minkowski 不等式,
 
 $$
 \left\|f\left(x+h\right)-f\left(x\right)\right\|_{p}\le\left\|f\left(x+h\right)-f_i\left(x+h\right)\right\|_{p}+\left\|f_i\left(x+h\right)-f_i\left(x\right)\right\|_{p}+\left\|f_i\left(x\right)-f\left(x\right)\right\|_{p}<\frac{\varepsilon}{3}+\frac{\varepsilon}{3}+\frac{\varepsilon}{3}=\varepsilon
@@ -310,11 +310,11 @@ $$
 C_0\left(\mathbb{R}\right)=\left\{f:\,f\;\text{在}\;\mathbb{R}\;\text{上连续且}\;\lim_{\left|x\right|\to\infty}f\left(x\right)=0\right\}
 $$
 
-按范数 $\left\|f\right\|=\sup_{x\in\mathbb{R}}\left|f\left(x\right)\right|$ 构成巴拿赫空间. 证明 $A\subset{}C_0\left(\mathbb{R}\right)$ 是相对列紧集的充要条件是 $A$ 有界, 等度连续, 且对任意 $\varepsilon>0$ 存在 $N>0$, 使得 $\left|f\left(x\right)\right|\le\varepsilon$ ($\forall\left|x\right|>N$, $f\in{}A$).
+按范数 $\left\|f\right\|=\sup_{x\in\mathbb{R}}\left|f\left(x\right)\right|$ 构成 Banach 空间. 证明 $A\subset{}C_0\left(\mathbb{R}\right)$ 是相对列紧集的充要条件是 $A$ 有界, 等度连续, 且对任意 $\varepsilon>0$ 存在 $N>0$, 使得 $\left|f\left(x\right)\right|\le\varepsilon$ ($\forall\left|x\right|>N$, $f\in{}A$).
 
 ### 解答 1.6-8
 
-先证必要性. 设 $A\subset{}C_0\left(\mathbb{R}\right)$ 相对列紧. 由**定理 1.6.3 (豪斯多夫定理)** ($C_0\left(\mathbb{R}\right)$ 完备), $A$ 完全有界, 故由**推论 1.6.1 (相对列紧集可分且有界)**, $A$ 有界.
+先证必要性. 设 $A\subset{}C_0\left(\mathbb{R}\right)$ 相对列紧. 由**定理 1.6.3 (Hausdorff 定理)** ($C_0\left(\mathbb{R}\right)$ 完备), $A$ 完全有界, 故由**推论 1.6.1 (相对列紧集可分且有界)**, $A$ 有界.
 
 由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, 对 $\varepsilon>0$, $A$ 有有限的 $\frac{\varepsilon}{2}$-网 $\left\{f_1,\dots,f_N\right\}\subset{}A$. 每个 $f_i\in{}C_0\left(\mathbb{R}\right)$ 连续且 $\lim_{\left|x\right|\to\infty}f_i\left(x\right)=0$, 故存在 $M_i>0$ 使 $\left|f_i\left(x\right)\right|<\frac{\varepsilon}{2}$ 当 $\left|x\right|>M_i$. 令 $M=\max_iM_i$, 则 $\left|f_i\left(x\right)\right|<\frac{\varepsilon}{2}$ 对 $\left|x\right|>M$ 及一切 $i$ 成立. 对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|<\frac{\varepsilon}{2}$, 于是当 $\left|x\right|>M$ 时
 
@@ -334,9 +334,9 @@ $$
 
 $\blacksquare$
 
-再证充分性. 设 $A$ 有界, 等度连续, 且对任意 $\varepsilon>0$ 存在 $N$ 使 $\left|f\left(x\right)\right|\le\varepsilon$ 对 $\left|x\right|>N$, $f\in{}A$. 证明 $A$ 完全有界, 再由**定理 1.6.3 (豪斯多夫定理)** ($C_0\left(\mathbb{R}\right)$ 完备) 得 $A$ 相对列紧.
+再证充分性. 设 $A$ 有界, 等度连续, 且对任意 $\varepsilon>0$ 存在 $N$ 使 $\left|f\left(x\right)\right|\le\varepsilon$ 对 $\left|x\right|>N$, $f\in{}A$. 证明 $A$ 完全有界, 再由**定理 1.6.3 (Hausdorff 定理)** ($C_0\left(\mathbb{R}\right)$ 完备) 得 $A$ 相对列紧.
 
-给定 $\varepsilon>0$, 由假设取 $N>0$ 使 $\left|f\left(x\right)\right|\le\frac{\varepsilon}{3}$ 对 $\left|x\right|>N$, $f\in{}A$. 在紧区间 $\left[-N,N\right]$ 上, $A$ 作为 $C\left[-N,N\right]$ 的子集有界且等度连续, 由**定理 1.6.5 (阿泽拉-阿斯卡里定理)**, $A|_{\left[-N,N\right]}$ 在 $C\left[-N,N\right]$ 中相对列紧, 从而是完全有界的, 故存在有限个函数 $g_1,\dots,g_K$ 使: 对每个 $f\in{}A|_{\left[-N,N\right]}$, 存在 $k$ 满足
+给定 $\varepsilon>0$, 由假设取 $N>0$ 使 $\left|f\left(x\right)\right|\le\frac{\varepsilon}{3}$ 对 $\left|x\right|>N$, $f\in{}A$. 在紧区间 $\left[-N,N\right]$ 上, $A$ 作为 $C\left[-N,N\right]$ 的子集有界且等度连续, 由**定理 1.6.5 (Arzelà-Ascoli 定理)**, $A|_{\left[-N,N\right]}$ 在 $C\left[-N,N\right]$ 中相对列紧, 从而是完全有界的, 故存在有限个函数 $g_1,\dots,g_K$ 使: 对每个 $f\in{}A|_{\left[-N,N\right]}$, 存在 $k$ 满足
 
 $$
 \max_{\left|x\right|\le{}N}\left|f\left(x\right)-g_k\left(x\right)\right|<\frac{\varepsilon}{3}.
@@ -348,11 +348,11 @@ $\blacksquare$
 
 ## 1.6-9 (相对列紧集的凸包仍相对列紧)
 
-设 $X$ 是巴拿赫空间, $A$ 是 $X$ 中的相对列紧集, 证明它的凸包 $\operatorname{co}\left(A\right)$ 也是相对列紧集.
+设 $X$ 是 Banach 空间, $A$ 是 $X$ 中的相对列紧集, 证明它的凸包 $\operatorname{co}\left(A\right)$ 也是相对列紧集.
 
 ### 解答 1.6-9
 
-因 $X$ 完备且 $A$ 相对列紧, 由**定理 1.6.3 (豪斯多夫定理)**, $A$ 完全有界. 故对 $\varepsilon>0$, $A$ 有有限的 $\varepsilon$-网 $\left\{a_1,\dots,a_N\right\}\subset{}A$.
+因 $X$ 完备且 $A$ 相对列紧, 由**定理 1.6.3 (Hausdorff 定理)**, $A$ 完全有界. 故对 $\varepsilon>0$, $A$ 有有限的 $\varepsilon$-网 $\left\{a_1,\dots,a_N\right\}\subset{}A$.
 
 下证 $\operatorname{co}\left(A\right)\subset\operatorname{co}\left\{a_1,\dots,a_N\right\}+B\left(0,\varepsilon\right)$. 由凸包, 任取 $z\in\operatorname{co}\left(A\right)$, 则存在 $x_1,\dots,x_m\in{}A$ 与非负实数 $\lambda_1,\dots,\lambda_m$ ($\sum_{j=1}^{m}\lambda_j=1$) 使 $z=\sum_{j=1}^{m}\lambda_jx_j$. 对每个 $j$, 由 $\left\{a_1,\dots,a_N\right\}$ 是 $A$ 的 $\varepsilon$-网, 存在 $i_j\in\left\{1,\dots,N\right\}$ 使 $\left\|x_j-a_{i_j}\right\|<\varepsilon$. 于是
 
@@ -368,13 +368,13 @@ $$
 
 故 $z\in\operatorname{co}\left\{a_1,\dots,a_N\right\}+B\left(0,\varepsilon\right)$.
 
-记 $K=\operatorname{co}\left\{a_1,\dots,a_N\right\}=\left\{\sum_{i=1}^{N}\lambda_ia_i:\lambda_i\ge0,\sum_{i=1}^{N}\lambda_i=1\right\}$. 由单 (纯) 形, 它是 $\mathbb{R}^{N}$ 中的单形 $\Delta_{N-1}=\left\{\lambda_i\ge0,\sum\lambda_i=1\right\}$ 在连续映射 $\left(\lambda_1,\dots,\lambda_N\right)\mapsto\sum\lambda_ia_i$ 下的像, 故 $K$ 是紧集, 由**例 1.6.3 ($\mathbb{R}^n$ 中有界集完全有界)** 知 $K$ 完全有界, 故对 $\varepsilon>0$, $K$ 有有限的 $\varepsilon$-网 $\left\{y_1,\dots,y_M\right\}\subset{}K$. 于是对任意 $z\in\operatorname{co}\left(A\right)$, 存在 $u\in{}K$ 使 $\left\|z-u\right\|<\varepsilon$, 且存在 $l$ 使 $\left\|u-y_l\right\|<\varepsilon$, 故 $\left\|z-y_l\right\|<2\varepsilon$. 所以 $\left\{y_1,\dots,y_M\right\}$ 是 $\operatorname{co}\left(A\right)$ 的有限 $2\varepsilon$-网. 由 $\varepsilon$ 的任意性, $\operatorname{co}\left(A\right)$ 完全有界, 再由**定理 1.6.3 (豪斯多夫定理)** ($X$ 完备) 得 $\operatorname{co}\left(A\right)$ 相对列紧.
+记 $K=\operatorname{co}\left\{a_1,\dots,a_N\right\}=\left\{\sum_{i=1}^{N}\lambda_ia_i:\lambda_i\ge0,\sum_{i=1}^{N}\lambda_i=1\right\}$. 由单 (纯) 形, 它是 $\mathbb{R}^{N}$ 中的单形 $\Delta_{N-1}=\left\{\lambda_i\ge0,\sum\lambda_i=1\right\}$ 在连续映射 $\left(\lambda_1,\dots,\lambda_N\right)\mapsto\sum\lambda_ia_i$ 下的像, 故 $K$ 是紧集, 由**例 1.6.3 ($\mathbb{R}^n$ 中有界集完全有界)** 知 $K$ 完全有界, 故对 $\varepsilon>0$, $K$ 有有限的 $\varepsilon$-网 $\left\{y_1,\dots,y_M\right\}\subset{}K$. 于是对任意 $z\in\operatorname{co}\left(A\right)$, 存在 $u\in{}K$ 使 $\left\|z-u\right\|<\varepsilon$, 且存在 $l$ 使 $\left\|u-y_l\right\|<\varepsilon$, 故 $\left\|z-y_l\right\|<2\varepsilon$. 所以 $\left\{y_1,\dots,y_M\right\}$ 是 $\operatorname{co}\left(A\right)$ 的有限 $2\varepsilon$-网. 由 $\varepsilon$ 的任意性, $\operatorname{co}\left(A\right)$ 完全有界, 再由**定理 1.6.3 (Hausdorff 定理)** ($X$ 完备) 得 $\operatorname{co}\left(A\right)$ 相对列紧.
 
 $\blacksquare$
 
-## 1.6-10 (格罗滕迪克定理)
+## 1.6-10 (Grothendieck 定理)
 
-设 $X$ 是巴拿赫空间, $K$ 是 $X$ 中的相对列紧集. 证明存在 $X$ 中的点列 $\left\{x_n\right\}$, 使得 $\lim_{n\to\infty}x_n=0$, 且
+设 $X$ 是 Banach 空间, $K$ 是 $X$ 中的相对列紧集. 证明存在 $X$ 中的点列 $\left\{x_n\right\}$, 使得 $\lim_{n\to\infty}x_n=0$, 且
 
 $$
 K\subset\left\{\sum_{n=1}^{\infty}a_nx_n:\,\sum_{n=1}^{\infty}\left|a_n\right|\le1\right\}.
@@ -382,7 +382,7 @@ $$
 
 ### 解答 1.6-10
 
-因 $K$ 相对列紧, 由**定理 1.6.3 (豪斯多夫定理)** ($X$ 完备) $K$ 完全有界, 故由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, 对每个 $n$, $K$ 有有限的 $\frac{1}{n}$-网, 记作 $\left\{y_{n,1},\dots,y_{n,m_n}\right\}\subset{}K$. 令
+因 $K$ 相对列紧, 由**定理 1.6.3 (Hausdorff 定理)** ($X$ 完备) $K$ 完全有界, 故由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, 对每个 $n$, $K$ 有有限的 $\frac{1}{n}$-网, 记作 $\left\{y_{n,1},\dots,y_{n,m_n}\right\}\subset{}K$. 令
 
 $$
 B=\bigcup_{n=1}^{\infty}\left\{y_{n,1},\dots,y_{n,m_n}\right\},
@@ -448,7 +448,7 @@ $$
 \left|F_g\left(f\right)-F_g\left(h\right)\right|=\left|\int_a^{b}\left(f-h\right)g\,\mathrm{d}m\right|\le\int_a^{b}\left|f-h\right|\left|g\right|\,\mathrm{d}m\le\left\|g\right\|_{\infty}\int_a^{b}\left|f-h\right|\,\mathrm{d}m=\left\|g\right\|_{\infty}\left\|f-h\right\|_1.
 $$
 
-由于 $\left\|g\right\|_\infty$ 与 $f$, $h$ 无关, 故认为是常数. 即 $F_g$ 是 $B_1$ 上的利普希茨映射, 从而是连续的.
+由于 $\left\|g\right\|_\infty$ 与 $f$, $h$ 无关, 故认为是常数. 即 $F_g$ 是 $B_1$ 上的 Lipschitz 映射, 从而是连续的.
 
 $\blacksquare$
 
@@ -494,7 +494,7 @@ $\blacksquare$
 
 (i) $X$ 上的连续函数是一致连续的;
 
-(ii) $C\left(X\right)$ 按范数 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 构成巴拿赫空间;
+(ii) $C\left(X\right)$ 按范数 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 构成 Banach 空间;
 
 (iii) $A\subset{}C\left(X\right)$ 是相对列紧集当且仅当 $A$ 是有界的且等度连续的.
 
@@ -504,21 +504,21 @@ $\blacksquare$
 
 $\blacksquare$
 
-再证 (ii). 由**推论 1.6.3 (连续函数达到上下确界)**, 连续函数在紧空间上达到上确界, 故 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 良定义, 且由范数公理, 它满足范数公理 (非负性, 齐次性, 三角不等式), 故 $C\left(X\right)$ 是赋范线性空间. 证其完备: 设 $\left\{f_n\right\}\subset{}C\left(X\right)$ 是柯西列, 则对每个 $x\in{}X$, $\left|f_n\left(x\right)-f_m\left(x\right)\right|\le\left\|f_n-f_m\right\|\to0$, 故 $\left\{f_n\left(x\right)\right\}$ 是 $\mathbb{R}$ 中的柯西列, 由实数系完备而收敛, 记 $f\left(x\right)=\lim_nf_n\left(x\right)$. 对 $\varepsilon>0$, 取 $N$ 使 $\left\|f_n-f_m\right\|<\varepsilon$ ($n,m\ge{}N$), 则对一切 $x$ 与 $m\ge{}N$, $\left|f_n\left(x\right)-f_m\left(x\right)\right|<\varepsilon$, 令 $m\to\infty$ 得 $\left|f_n\left(x\right)-f\left(x\right)\right|\le\varepsilon$ ($\forall{}x$), 故 $\left\|f_n-f\right\|\le\varepsilon$, 即 $f_n\to{}f$ 于 $C\left(X\right)$ 范数. 又由一致收敛极限保持连续性: 对 $\varepsilon>0$ 取 $n$ 使 $\left\|f_n-f\right\|<\frac{\varepsilon}{3}$, 由 $f_n$ 连续取 $\delta$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f_n\left(x\right)-f_n\left(y\right)\right|<\frac{\varepsilon}{3}$, 则 $\left|f\left(x\right)-f\left(y\right)\right|\le\left|f\left(x\right)-f_n\left(x\right)\right|+\left|f_n\left(x\right)-f_n\left(y\right)\right|+\left|f_n\left(y\right)-f\left(y\right)\right|<\varepsilon$, 故 $f$ 连续, $f\in{}C\left(X\right)$. 于是柯西列收敛, $C\left(X\right)$ 完备, 是巴拿赫空间, (ii) 得证.
+再证 (ii). 由**推论 1.6.3 (连续函数达到上下确界)**, 连续函数在紧空间上达到上确界, 故 $\left\|f\right\|=\max_{x\in{}X}\left|f\left(x\right)\right|$ 良定义, 且由范数公理, 它满足范数公理 (非负性, 齐次性, 三角不等式), 故 $C\left(X\right)$ 是赋范线性空间. 证其完备: 设 $\left\{f_n\right\}\subset{}C\left(X\right)$ 是 Cauchy 列, 则对每个 $x\in{}X$, $\left|f_n\left(x\right)-f_m\left(x\right)\right|\le\left\|f_n-f_m\right\|\to0$, 故 $\left\{f_n\left(x\right)\right\}$ 是 $\mathbb{R}$ 中的 Cauchy 列, 由实数系完备而收敛, 记 $f\left(x\right)=\lim_nf_n\left(x\right)$. 对 $\varepsilon>0$, 取 $N$ 使 $\left\|f_n-f_m\right\|<\varepsilon$ ($n,m\ge{}N$), 则对一切 $x$ 与 $m\ge{}N$, $\left|f_n\left(x\right)-f_m\left(x\right)\right|<\varepsilon$, 令 $m\to\infty$ 得 $\left|f_n\left(x\right)-f\left(x\right)\right|\le\varepsilon$ ($\forall{}x$), 故 $\left\|f_n-f\right\|\le\varepsilon$, 即 $f_n\to{}f$ 于 $C\left(X\right)$ 范数. 又由一致收敛极限保持连续性: 对 $\varepsilon>0$ 取 $n$ 使 $\left\|f_n-f\right\|<\frac{\varepsilon}{3}$, 由 $f_n$ 连续取 $\delta$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f_n\left(x\right)-f_n\left(y\right)\right|<\frac{\varepsilon}{3}$, 则 $\left|f\left(x\right)-f\left(y\right)\right|\le\left|f\left(x\right)-f_n\left(x\right)\right|+\left|f_n\left(x\right)-f_n\left(y\right)\right|+\left|f_n\left(y\right)-f\left(y\right)\right|<\varepsilon$, 故 $f$ 连续, $f\in{}C\left(X\right)$. 于是 Cauchy 列收敛, $C\left(X\right)$ 完备, 是 Banach 空间, (ii) 得证.
 
 $\blacksquare$
 
-最后证 (iii). 先证充分性: 设 $A$ 有界且等度连续, 证明 $A$ 相对列紧. 因 $X$ 紧, 由紧度量空间的性质, $X$ 完备且完全有界; 由 (ii), $C\left(X\right)$ 完备. 故由**定理 1.6.3 (豪斯多夫定理)**, 只须证 $A$ 完全有界. 给定 $\varepsilon>0$, 由 $A$ 等度连续, 存在 $\delta>0$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f\left(x\right)-f\left(y\right)\right|<\frac{\varepsilon}{3}$ ($\forall{}f\in{}A$). 因 $X$ 完全有界, $X$ 有有限的 $\delta$-网 $\left\{x_1,\dots,x_N\right\}\subset{}X$. 考虑求值映射 $\Phi:A\to\mathbb{R}^{N}$, $\Phi\left(f\right)=\left(f\left(x_1\right),\dots,f\left(x_N\right)\right)$. 因 $A$ 有界, $\Phi\left(A\right)$ 在 $\mathbb{R}^{N}$ 中有界, 由**例 1.6.3 ($\mathbb{R}^n$ 中有界集完全有界)** 它完全有界, 故有有限的 $\frac{\varepsilon}{3}$-网, 即存在有限个 $f_1,\dots,f_K\in{}A$ 使: 对每个 $f\in{}A$ 存在 $i$ 满足 $\max_j\left|f\left(x_j\right)-f_i\left(x_j\right)\right|<\frac{\varepsilon}{3}$. 对任意 $x\in{}X$, $x$ 落在某个 $x_j$ 的 $\delta$-邻域内, 故 $d\left(x,x_j\right)<\delta$, 由等度连续性 $\left|f\left(x\right)-f\left(x_j\right)\right|<\frac{\varepsilon}{3}$, $\left|f_i\left(x\right)-f_i\left(x_j\right)\right|<\frac{\varepsilon}{3}$, 于是
+最后证 (iii). 先证充分性: 设 $A$ 有界且等度连续, 证明 $A$ 相对列紧. 因 $X$ 紧, 由紧度量空间的性质, $X$ 完备且完全有界; 由 (ii), $C\left(X\right)$ 完备. 故由**定理 1.6.3 (Hausdorff 定理)**, 只须证 $A$ 完全有界. 给定 $\varepsilon>0$, 由 $A$ 等度连续, 存在 $\delta>0$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f\left(x\right)-f\left(y\right)\right|<\frac{\varepsilon}{3}$ ($\forall{}f\in{}A$). 因 $X$ 完全有界, $X$ 有有限的 $\delta$-网 $\left\{x_1,\dots,x_N\right\}\subset{}X$. 考虑求值映射 $\Phi:A\to\mathbb{R}^{N}$, $\Phi\left(f\right)=\left(f\left(x_1\right),\dots,f\left(x_N\right)\right)$. 因 $A$ 有界, $\Phi\left(A\right)$ 在 $\mathbb{R}^{N}$ 中有界, 由**例 1.6.3 ($\mathbb{R}^n$ 中有界集完全有界)** 它完全有界, 故有有限的 $\frac{\varepsilon}{3}$-网, 即存在有限个 $f_1,\dots,f_K\in{}A$ 使: 对每个 $f\in{}A$ 存在 $i$ 满足 $\max_j\left|f\left(x_j\right)-f_i\left(x_j\right)\right|<\frac{\varepsilon}{3}$. 对任意 $x\in{}X$, $x$ 落在某个 $x_j$ 的 $\delta$-邻域内, 故 $d\left(x,x_j\right)<\delta$, 由等度连续性 $\left|f\left(x\right)-f\left(x_j\right)\right|<\frac{\varepsilon}{3}$, $\left|f_i\left(x\right)-f_i\left(x_j\right)\right|<\frac{\varepsilon}{3}$, 于是
 
 $$
 \left|f\left(x\right)-f_i\left(x\right)\right|\le\left|f\left(x\right)-f\left(x_j\right)\right|+\left|f\left(x_j\right)-f_i\left(x_j\right)\right|+\left|f_i\left(x_j\right)-f_i\left(x\right)\right|<\varepsilon.
 $$
 
-对 $x$ 取上确界得 $\left\|f-f_i\right\|<\varepsilon$, 故 $\left\{f_1,\dots,f_K\right\}$ 是 $A$ 的有限 $\varepsilon$-网. 故 $A$ 完全有界, 由**定理 1.6.3 (豪斯多夫定理)** 得 $A$ 相对列紧.
+对 $x$ 取上确界得 $\left\|f-f_i\right\|<\varepsilon$, 故 $\left\{f_1,\dots,f_K\right\}$ 是 $A$ 的有限 $\varepsilon$-网. 故 $A$ 完全有界, 由**定理 1.6.3 (Hausdorff 定理)** 得 $A$ 相对列紧.
 
 $\blacksquare$
 
-再证必要性: 设 $A$ 相对列紧. 由**定理 1.6.3 (豪斯多夫定理)** ($C\left(X\right)$ 完备), $A$ 完全有界, 由**推论 1.6.1 (相对列紧集可分且有界)** 得 $A$ 有界. 证等度连续: 对 $\varepsilon>0$, 由 $A$ 完全有界, $A$ 有有限的 $\frac{\varepsilon}{3}$-网 $\left\{f_1,\dots,f_N\right\}$. 由 (i), 每个 $f_i$ 一致连续, 故存在 $\delta>0$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f_i\left(x\right)-f_i\left(y\right)\right|<\frac{\varepsilon}{3}$ ($\forall{}i$). 对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|<\frac{\varepsilon}{3}$, 故 $d\left(x,y\right)<\delta$ 时
+再证必要性: 设 $A$ 相对列紧. 由**定理 1.6.3 (Hausdorff 定理)** ($C\left(X\right)$ 完备), $A$ 完全有界, 由**推论 1.6.1 (相对列紧集可分且有界)** 得 $A$ 有界. 证等度连续: 对 $\varepsilon>0$, 由 $A$ 完全有界, $A$ 有有限的 $\frac{\varepsilon}{3}$-网 $\left\{f_1,\dots,f_N\right\}$. 由 (i), 每个 $f_i$ 一致连续, 故存在 $\delta>0$ 使 $d\left(x,y\right)<\delta$ 蕴含 $\left|f_i\left(x\right)-f_i\left(y\right)\right|<\frac{\varepsilon}{3}$ ($\forall{}i$). 对任意 $f\in{}A$, 存在 $i$ 使 $\left\|f-f_i\right\|<\frac{\varepsilon}{3}$, 故 $d\left(x,y\right)<\delta$ 时
 
 $$
 \left|f\left(x\right)-f\left(y\right)\right|\le\left|f\left(x\right)-f_i\left(x\right)\right|+\left|f_i\left(x\right)-f_i\left(y\right)\right|+\left|f_i\left(y\right)-f\left(y\right)\right|<\varepsilon.
@@ -538,7 +538,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-## 1.6-17 (迪尼定理)
+## 1.6-17 (Dini 定理)
 
 设 $X$ 是紧的度量空间, $\left\{f_k\right\}$ 是 $X$ 上递增的实值连续函数列, 即 $f_k\left(x\right)\le{}f_{k+1}\left(x\right)$ ($\forall{}x\in{}X$, $k=1,2,\dots$). 若 $\left\{f_k\right\}$ 逐点收敛于连续函数 $f$, 则 $f_krightarrows{f}$ (即一致收敛于 $f$).
 

@@ -1,12 +1,12 @@
 # week7
 
-> **引理 1.2.3 (柯西-施瓦茨不等式)**
+> **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
 > 对内积空间中任意 $x,y$, 成立 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是希尔伯特空间 $H$ 中的标准正交系, 下列命题等价:
+> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价:
 >
 > (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$;
 >
@@ -14,17 +14,17 @@
 >
 > (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$;
 >
-> (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, 帕塞瓦尔等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立.
+> (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立.
 > 
 > 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **推论 1.3.3 (正交补与稠密性)**
 > 
-> 设 $H$ 是希尔伯特空间, $M$ 是 $H$ 的线性子空间, 那么 $\overline{M}=\left(M^\perp\right)^\perp$. 特别地, $M^\perp=\left\{0\right\}$ 的充要条件是 $M$ 在 $H$ 中稠密.
+> 设 $H$ 是 Hilbert 空间, $M$ 是 $H$ 的线性子空间, 那么 $\overline{M}=\left(M^\perp\right)^\perp$. 特别地, $M^\perp=\left\{0\right\}$ 的充要条件是 $M$ 在 $H$ 中稠密.
 
-> **例 1.3.9 (埃尔米特多项式构成完备正交系)**
+> **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
-> 令 $H_n\left(t\right)=\left(-1\right)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为埃尔米特多项式, 则 $\psi_n\left(t\right)=\left(2^nn!\sqrt\pi\right)^{-1/2}\mathrm{e}^{-t^2/2}H_n\left(t\right)$ 组成 $L^2\left(\mathbb{R},\mathrm{e}^{-x^2}\mathrm{d}m\left(x\right)\right)$ 中的完备标准正交系.
+> 令 $H_n\left(t\right)=\left(-1\right)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为 Hermite 多项式, 则 $\psi_n\left(t\right)=\left(2^nn!\sqrt\pi\right)^{-1/2}\mathrm{e}^{-t^2/2}H_n\left(t\right)$ 组成 $L^2\left(\mathbb{R},\mathrm{e}^{-x^2}\mathrm{d}m\left(x\right)\right)$ 中的完备标准正交系.
 
 > **注 1.4.1 ($L^{p}$ 中的稠密子集)**
 > 
@@ -38,17 +38,17 @@
 
 > **定义 1.4.7 (完备性)**
 > 
-> (i) 若 $\left\{x_n\right\}$ 满足: 对任意 $\varepsilon>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d\left(x_n,x_m\right)<\varepsilon$, 则称 $\left\{x_n\right\}$ 是基本点列 (柯西点列);
+> (i) 若 $\left\{x_n\right\}$ 满足: 对任意 $\varepsilon>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d\left(x_n,x_m\right)<\varepsilon$, 则称 $\left\{x_n\right\}$ 是基本点列 (Cauchy 点列);
 > 
 > (ii) 若每个基本点列都收敛, 则称 $X$ 完备;
 > 
-> (iii) 完备赋范线性空间称为巴拿赫空间;
+> (iii) 完备赋范线性空间称为 Banach 空间;
 > 
-> (iv) 完备内积空间称为希尔伯特空间.
+> (iv) 完备内积空间称为 Hilbert 空间.
 
-> **例 1.4.13 ($L^{p}\left(E\right)$ 是巴拿赫空间)**
+> **例 1.4.13 ($L^{p}\left(E\right)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 $\mathbb{R}^n$ 的勒贝格可测集, 则 $L^p\left(E\right)$ ($1\le{}p<\infty$) 是巴拿赫空间; 特别地, $L^2\left(E\right)$ 是希尔伯特空间.
+> 设 $E$ 是 $\mathbb{R}^n$ 的 Lebesgue 可测集, 则 $L^p\left(E\right)$ ($1\le{}p<\infty$) 是 Banach 空间; 特别地, $L^2\left(E\right)$ 是 Hilbert 空间.
 
 > **定理 2.1.1 (线性算子有界与连续的等价条件)**
 > 
@@ -70,9 +70,9 @@
 > 
 > 设 $T$ 为赋范线性空间 $X$ 到赋范线性空间 $Y$ 的有界算子, 称 $\left\|T\right\|=\sup_{x\neq0}\frac{\left\|Tx\right\|}{\left\|x\right\|}$ 为算子 $T$ 的范数. 对有界线性算子 $T$, 成立 $\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|,\quad\forall{}x\in{}X$.
 
-> **例 2.1.6 (傅里叶变换)**
+> **例 2.1.6 (Fourier 变换)**
 > 
-> 对 $f\in{}L^1\left(\mathbb{R}\right)$, 定义它的傅里叶变换 $\mathcal{F}\left(f\right)$ (或记作 $\widehat{f}$) 为 $\mathcal{F}\left(f\right)\left(t\right)=\int_{\mathbb{R}}f\left(x\right)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1\left(\mathbb{R}\right)$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\left|t\right|\to\infty$ 时 $\widehat{f}\left(t\right)\to0$; 因此 $\mathcal{F}:f\mapsto\widehat{f}$ 是 $L^1\left(\mathbb{R}\right)$ 到 $c_0\left(\mathbb{R}\right)$ 的线性算子.
+> 对 $f\in{}L^1\left(\mathbb{R}\right)$, 定义它的 Fourier 变换 $\mathcal{F}\left(f\right)$ (或记作 $\widehat{f}$) 为 $\mathcal{F}\left(f\right)\left(t\right)=\int_{\mathbb{R}}f\left(x\right)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1\left(\mathbb{R}\right)$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\left|t\right|\to\infty$ 时 $\widehat{f}\left(t\right)\to0$; 因此 $\mathcal{F}:f\mapsto\widehat{f}$ 是 $L^1\left(\mathbb{R}\right)$ 到 $c_0\left(\mathbb{R}\right)$ 的线性算子.
 
 > **例 2.1.8 (有限维赋范空间上的线性算子连续)**
 > 
@@ -84,7 +84,7 @@
 
 > **例 2.2.1 (线性泛函的核 (iv))**
 > 
-> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q\left[a,b\right]$, 令 $F_\varphi\left(\psi\right)=\int_{\left[a,b\right]}\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t$, 由赫尔德不等式, $F_\varphi$ 为 $L^p\left[0,1\right]$ 上的有界线性泛函, 且 $\left\|F_\varphi\right\|=\left\|\varphi\right\|_q$. 它的核 $\ker{}F_\varphi=\left\{\psi\in{}L^p\left[0,1\right]:\,\int_0^1\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t=0\right\}$.
+> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q\left[a,b\right]$, 令 $F_\varphi\left(\psi\right)=\int_{\left[a,b\right]}\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p\left[0,1\right]$ 上的有界线性泛函, 且 $\left\|F_\varphi\right\|=\left\|\varphi\right\|_q$. 它的核 $\ker{}F_\varphi=\left\{\psi\in{}L^p\left[0,1\right]:\,\int_0^1\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t=0\right\}$.
 
 > **定义 2.2.2 (保范算子与同构)**
 > 
@@ -96,9 +96,9 @@
 >
 > (iii) 若空间 $X,Y$ 之间存在一个从 $X$ 到 $Y$ 上的 (保范) 同构映射, 就称 $X$ 和 $Y$ 同构, 记为 $X\cong{}Y$.
 
-> **定理 2.2.2 (里斯表示定理)**
+> **定理 2.2.2 (Riesz 表示定理)**
 > 
-> 设 $H$ 是希尔伯特空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F\left(x\right)=\left\langle{}x,y\right\rangle,\quad\forall{}x\in{}H$, 并且 $\left\|F\right\|=\left\|y\right\|$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F\left(x\right)=\left\langle{}x,y\right\rangle,\quad\forall{}x\in{}H$, 并且 $\left\|F\right\|=\left\|y\right\|$.
 
 > **例 2.2.2 (算子导出的共轭双线性泛函)**
 > 
@@ -110,13 +110,13 @@
 >
 > (i) 如果对于任何 $x,y,z\in{}H$ 及 $\alpha,\beta\in\mathbb{C}$, 都成立 $\varphi\left(\alpha{}x+\beta{}y,z\right)=\alpha\varphi\left(x,z\right)+\beta\varphi\left(y,z\right)$, $\varphi\left(z,\alpha{}x+\beta{}y\right)=\overline\alpha\varphi\left(z,x\right)+\overline\beta\varphi\left(z,y\right)$, 那么称 $\varphi\left(\cdot,\cdot\right)$ 是 $H$ 上的共轭双线性泛函.
 >
-> (ii) 如果对于任何 $x,y\in{}H$ 成立 $\varphi\left(x,y\right)=\overline{\varphi\left(y,x\right)}$, 那么称 $\varphi\left(x,y\right)$ 是 $H$ 上的埃尔米特泛函.
+> (ii) 如果对于任何 $x,y\in{}H$ 成立 $\varphi\left(x,y\right)=\overline{\varphi\left(y,x\right)}$, 那么称 $\varphi\left(x,y\right)$ 是 $H$ 上的 Hermite 泛函.
 >
 > (iii) 对共轭双线性泛函 $\varphi$, 如果有正常数 $c$ 使得 $\left|\varphi\left(x,y\right)\right|\le{}c\left\|x\right\|\left\|y\right\|$, $\forall{}x,y\in{}H$, 那么称 $\varphi$ 是 $H$ 上有界的共轭双线性泛函, $\left\|\varphi\right\|=\sup_{\left\|x\right\|=\left\|y\right\|=1}\left|\varphi\left(x,y\right)\right|$ 称为泛函 $\varphi$ 的范数.
 
-> **定理 2.2.6 (埃尔米特泛函的有界性)**
+> **定理 2.2.6 (Hermite 泛函的有界性)**
 > 
-> 设 $\varphi\left(\cdot,\cdot\right)$ 是复希尔伯特空间 $H$ 上的共轭双线性埃尔米特泛函, 且存在常数 $c$ 使得 $\left|\varphi\left(x,x\right)\right|\le{}c\left\|x\right\|^2,\quad\forall{}x\in{}H$, 那么 $\varphi$ 是有界的, 且 $\left\|\varphi\right\|\le{}c$.
+> 设 $\varphi\left(\cdot,\cdot\right)$ 是复 Hilbert 空间 $H$ 上的共轭双线性 Hermite 泛函, 且存在常数 $c$ 使得 $\left|\varphi\left(x,x\right)\right|\le{}c\left\|x\right\|^2,\quad\forall{}x\in{}H$, 那么 $\varphi$ 是有界的, 且 $\left\|\varphi\right\|\le{}c$.
 
 ## 2.1-1 (零空间闭并不蕴含算子有界)
 
@@ -134,7 +134,7 @@ $\blacksquare$
 
 ## 2.1-2 (稠密子空间上算子范数的双变量表示)
 
-设 $E$ 是希尔伯特空间 $H$ 的一个稠密的线性子空间, $T\in\mathfrak{B}\left(H\right)$. 证明:
+设 $E$ 是 Hilbert 空间 $H$ 的一个稠密的线性子空间, $T\in\mathfrak{B}\left(H\right)$. 证明:
 
 $$
 \left\|T\right\|=\sup\left\{\left|\left\langle{}Tx,y\right\rangle\right|:\,x,y\in{}E,\left\|x\right\|=\left\|y\right\|=1\right\}.
@@ -144,7 +144,7 @@ $$
 
 记右端为 $S$.
 
-先证 $S\le\left\|T\right\|$. 任取 $x,y\in{}E$ 且 $\left\|x\right\|=\left\|y\right\|=1$. 由**引理 1.2.3 (柯西-施瓦茨不等式)** 与**定义 2.1.2 (算子范数)**,
+先证 $S\le\left\|T\right\|$. 任取 $x,y\in{}E$ 且 $\left\|x\right\|=\left\|y\right\|=1$. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 与**定义 2.1.2 (算子范数)**,
 
 $$
 \left|\left\langle{}Tx,y\right\rangle\right|\le\left\|Tx\right\|\left\|y\right\|=\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|\le\left\|T\right\|.
@@ -206,7 +206,7 @@ $\blacksquare$
 
 (2) 范数为 $\left\|x\right\|=\left(\sum_i\left|x_i\right|^2\right)^{\frac12}$ 时.
 
-上界: 对每个 $j$, 把 $\left(t_{ji}\right)_{i=1}^n$ 与 $\left(x_i\right)_{i=1}^n$ 都看作 $\mathbb{C}^n$ 中的向量, 由**引理 1.2.3 (柯西-施瓦茨不等式)**,
+上界: 对每个 $j$, 把 $\left(t_{ji}\right)_{i=1}^n$ 与 $\left(x_i\right)_{i=1}^n$ 都看作 $\mathbb{C}^n$ 中的向量, 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**,
 
 $$
 \left|\left(Tx\right)_j\right|^2=\left|\sum_{i=1}^{n}t_{ji}x_i\right|^2\le\left(\sum_{i=1}^{n}\left|t_{ji}\right|^2\right)\left(\sum_{i=1}^{n}\left|x_i\right|^2\right).
@@ -260,7 +260,7 @@ $$
 C=\sum_{\mu=1}^{\infty}\left(\sum_{\nu=1}^{\infty}\left|t_{\mu\nu}\right|^q\right)^{\frac{p}q}<\infty.
 $$
 
-$T$ 的线性性由矩阵乘法的线性性直接得到. 再证 $T$ 有界. 记 $c_\mu=\left(\sum_{\nu}\left|t_{\mu\nu}\right|^q\right)^{\frac1q}$, 由上面的赫尔德不等式
+$T$ 的线性性由矩阵乘法的线性性直接得到. 再证 $T$ 有界. 记 $c_\mu=\left(\sum_{\nu}\left|t_{\mu\nu}\right|^q\right)^{\frac1q}$, 由上面的 Hölder 不等式
 
 $$
 \left|y_\mu\right|=\left|\sum_{nu}t_{\mu\nu}x_\nu\right|\le\left(\sum_\nu\left|t_{\nu\mu}\right|^q\right)^{1/q}\left(\sum_\nu\left|x_\nu\right|^p\right)^{1/p}=c_\mu\left\|x\right\|_p.
@@ -378,11 +378,11 @@ $\blacksquare$
 
 ## 2.1-7 (一致有界算子列在稠密子空间上收敛则可延拓)
 
-令 $X$ 是赋范线性空间, $L$ 是 $X$ 的稠密线性子空间, $Y$ 是巴拿赫空间. 设 $\left\{T_n\right\}$ 是 $\mathfrak{B}\left(X,Y\right)$ 中的一致有界算子列: 即存在 $M>0$ 使得 $\left\|T_n\right\|\le{}M$. 且对每个 $x\in{}L$, $T_nx$ 都在 $Y$ 中收敛. 那么, 存在 $T\in\mathfrak{B}\left(X,Y\right)$, 使得对 $x\in{}X$, 都有 $\lim_{n\to\infty}\left\|T_nx-Tx\right\|=0$.
+令 $X$ 是赋范线性空间, $L$ 是 $X$ 的稠密线性子空间, $Y$ 是 Banach 空间. 设 $\left\{T_n\right\}$ 是 $\mathfrak{B}\left(X,Y\right)$ 中的一致有界算子列: 即存在 $M>0$ 使得 $\left\|T_n\right\|\le{}M$. 且对每个 $x\in{}L$, $T_nx$ 都在 $Y$ 中收敛. 那么, 存在 $T\in\mathfrak{B}\left(X,Y\right)$, 使得对 $x\in{}X$, 都有 $\lim_{n\to\infty}\left\|T_nx-Tx\right\|=0$.
 
 ### 解答 2.1-7
 
-由 $L$ 在 $X$ 中稠密 (**定义 1.4.5 (稠密性)**), $\left\{T_nx\right\}$ 对每个 $x\in{}X$ 都是 $Y$ 中的基本点列. 由 $Y$ 是巴拿赫空间 (**定义 1.4.7 (完备性)**), $\left\{T_nx\right\}$ 收敛; 定义
+由 $L$ 在 $X$ 中稠密 (**定义 1.4.5 (稠密性)**), $\left\{T_nx\right\}$ 对每个 $x\in{}X$ 都是 $Y$ 中的基本点列. 由 $Y$ 是 Banach 空间 (**定义 1.4.7 (完备性)**), $\left\{T_nx\right\}$ 收敛; 定义
 
 $$
 Tx=\lim_{n\to\infty}T_nx,\quad{}x\in{}X.
@@ -402,9 +402,9 @@ $$
 
 $\blacksquare$
 
-## 2.1-8 (阶梯函数的傅里叶变换与 $L^{2}$ 上的等距延拓)
+## 2.1-8 (阶梯函数的 Fourier 变换与 $L^{2}$ 上的等距延拓)
 
-令 $A$ 为 $L^2\left(\mathbb{R}\right)$ 中阶梯函数全体. 对 $f\in{}L^1\left(\mathbb{R}\right)$, 定义它的傅里叶变换 $T\left(f\right)$ (或记作 $\widehat{f}$) 为 $T\left(f\right)\left(t\right)=\int_{\mathbb{R}}f\left(x\right)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1\left(\mathbb{R}\right)$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\left|t\right|\to\infty$ 时 $\widehat{f}\left(t\right)\to0$; 因此 $T:f\mapsto\widehat{f}$ 是 $L^1\left(\mathbb{R}\right)$ 到 $c_0\left(\mathbb{R}\right)$ 的线性算子.
+令 $A$ 为 $L^2\left(\mathbb{R}\right)$ 中阶梯函数全体. 对 $f\in{}L^1\left(\mathbb{R}\right)$, 定义它的 Fourier 变换 $T\left(f\right)$ (或记作 $\widehat{f}$) 为 $T\left(f\right)\left(t\right)=\int_{\mathbb{R}}f\left(x\right)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1\left(\mathbb{R}\right)$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\left|t\right|\to\infty$ 时 $\widehat{f}\left(t\right)\to0$; 因此 $T:f\mapsto\widehat{f}$ 是 $L^1\left(\mathbb{R}\right)$ 到 $c_0\left(\mathbb{R}\right)$ 的线性算子.
 
 (i) 证明: 存在有界线性算子 $T:L^2\left(\mathbb{R}\right)\to{}L^2\left(\mathbb{R}\right)$, 使得 $T$ 是等距的: 即 $\left\|Tf\right\|=\left\|f\right\|$, 且对于 $f\in{}A$ 有 $T\left(f\right)=\widehat{f}$.
 
@@ -434,7 +434,7 @@ $$
 
 $\blacksquare$
 
-把 $f\mapsto\widehat{f}$ 延拓到 $L^2\left(\mathbb{R}\right)$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=2$), 阶梯函数全体在 $L^2\left(\mathbb{R}\right)$ 中稠密. 任取 $f\in{}L^2\left(\mathbb{R}\right)$, 由**例 1.4.13 ($L^{p}\left(E\right)$ 是巴拿赫空间)**, $L^2\left(\mathbb{R}\right)$ 完备, 故它收敛. 定义
+把 $f\mapsto\widehat{f}$ 延拓到 $L^2\left(\mathbb{R}\right)$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=2$), 阶梯函数全体在 $L^2\left(\mathbb{R}\right)$ 中稠密. 任取 $f\in{}L^2\left(\mathbb{R}\right)$, 由**例 1.4.13 ($L^{p}\left(E\right)$ 是 Banach 空间)**, $L^2\left(\mathbb{R}\right)$ 完备, 故它收敛. 定义
 
 $$
 Tf=\lim_{n\to\infty}\widehat{f}_n\quad\text{于~}L^2\left(\mathbb{R}\right).
@@ -456,13 +456,13 @@ $\blacksquare$
 
 ## 2.2-1 ($L^{q}$ 诱导的有界线性泛函的范数)
 
-设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q\left[a,b\right]$, 令 $F_\varphi\left(\psi\right)=\int_{\left[a,b\right]}\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t$, 由赫尔德不等式, $F_\varphi$ 为 $L^p\left[0,1\right]$ 上的有界线性泛函. 证明 $\left\|F_\varphi\right\|=\left\|\varphi\right\|_q$.
+设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q\left[a,b\right]$, 令 $F_\varphi\left(\psi\right)=\int_{\left[a,b\right]}\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p\left[0,1\right]$ 上的有界线性泛函. 证明 $\left\|F_\varphi\right\|=\left\|\varphi\right\|_q$.
 
 ### 解答 2.2-1
 
 记 $F=F_\varphi$, 即 $F\left(\psi\right)=\int_a^b\psi\left(t\right)\overline{\varphi\left(t\right)}\,\mathrm{d}t$.
 
-情形 $1<{}q<\infty$ (此时 $p=\frac{q}{q-1}$): 上界: 对任意 $\psi\in{}L^p\left[a,b\right]$, 由赫尔德不等式,
+情形 $1<{}q<\infty$ (此时 $p=\frac{q}{q-1}$): 上界: 对任意 $\psi\in{}L^p\left[a,b\right]$, 由 Hölder 不等式,
 
 $$
 \left|F\left(\psi\right)\right|\le\int_a^b\left|\psi\left(t\right)\right|\left|\varphi\left(t\right)\right|\mathrm{d}t\le\left\|\psi\right\|_p\left\|\varphi\right\|_q,
@@ -608,23 +608,23 @@ $\blacksquare$
 
 ## 2.2-7 (多项式在加权 $L^{2}$ 空间中稠密)
 
-令 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 为希尔伯特空间:
+令 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 为 Hilbert 空间:
 
 $$
-L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)\overset{\text{def}}{=}\left\{f\;\text{在}\;\mathbb{R}\;\text{上勒贝格可测}:\,\left\|f\right\|_2=\left(\int_{\mathbb{R}}\left|f\left(t\right)\right|^2\mathrm{e}^{-t^2}\mathrm{d}t\right)^{\frac12}<+\infty\right\}.
+L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)\overset{\text{def}}{=}\left\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\,\left\|f\right\|_2=\left(\int_{\mathbb{R}}\left|f\left(t\right)\right|^2\mathrm{e}^{-t^2}\mathrm{d}t\right)^{\frac12}<+\infty\right\}.
 $$
 
 证明: 多项式全体在 $L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$ 中稠密.
 
 ### 解答 2.2-7
 
-记 $H=L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$, $P$ 为多项式全体. **推论 1.3.3 (正交补与稠密性)**, 只需证明对任意 $f\in{}H$, 若 $f\perp{}P$ 则 $f=0$. 由**例 1.3.9 (埃尔米特多项式构成完备正交系)**, $\left\{\psi_n\right\}$ 关于勒贝格测度标准正交, 且是完备的. 由**定理 1.3.2 (标准正交基的等价条件)(iii)**, $f\perp{}P$ 推出 $f=0$ 于 $H$.
+记 $H=L^2\left(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t\right)$, $P$ 为多项式全体. **推论 1.3.3 (正交补与稠密性)**, 只需证明对任意 $f\in{}H$, 若 $f\perp{}P$ 则 $f=0$. 由**例 1.3.9 (Hermite 多项式构成完备正交系)**, $\left\{\psi_n\right\}$ 关于 Lebesgue 测度标准正交, 且是完备的. 由**定理 1.3.2 (标准正交基的等价条件)(iii)**, $f\perp{}P$ 推出 $f=0$ 于 $H$.
 
 $\blacksquare$
 
 ## 2.2-9 (共轭双线性泛函有界 $\Leftrightarrow$ 二元连续)
 
-证明: 希尔伯特空间 $H$ 上共轭双线性泛函 $\varphi\left(\cdot,\cdot\right)$ 有界的充要条件是 $\varphi$ 是 $H$ 上二元连续函数 (即当 $x_n\to0$, $y_n\to0$ 时, $\varphi\left(x_n,y_n\right)\to0$).
+证明: Hilbert 空间 $H$ 上共轭双线性泛函 $\varphi\left(\cdot,\cdot\right)$ 有界的充要条件是 $\varphi$ 是 $H$ 上二元连续函数 (即当 $x_n\to0$, $y_n\to0$ 时, $\varphi\left(x_n,y_n\right)\to0$).
 
 ### 解答 2.2-9
 
@@ -662,7 +662,7 @@ $\blacksquare$
 
 ## 2.2-10 (实空间上仅控制对角项不足以得到有界性)
 
-设 $\varphi\left(\cdot,\cdot\right)$ 是实希尔伯特空间 $H$ 上的共轭双线性泛函. 如果
+设 $\varphi\left(\cdot,\cdot\right)$ 是实 Hilbert 空间 $H$ 上的共轭双线性泛函. 如果
 
 $$
 \sup_{\left\|x\right\|=1}\left|\varphi\left(x,x\right)\right|<\infty,
@@ -672,7 +672,7 @@ $$
 
 ### 解答 2.2-10
 
-不一定有界. 不妨设 $H$ 无限维 (否则由**例 2.1.8 (有限维赋范空间上的线性算子连续)**, $H$ 上的线性泛函都连续, 从而一切双线性泛函都有界), 取 $H$ 的一组哈梅尔基, 并把基向量单位化, 记为 $\mathfrak{B}$; 从中取出一列互不相同的向量 $b_1,b_2,\cdots$.
+不一定有界. 不妨设 $H$ 无限维 (否则由**例 2.1.8 (有限维赋范空间上的线性算子连续)**, $H$ 上的线性泛函都连续, 从而一切双线性泛函都有界), 取 $H$ 的一组 Hamel 基, 并把基向量单位化, 记为 $\mathfrak{B}$; 从中取出一列互不相同的向量 $b_1,b_2,\cdots$.
 
 定义 $f\left(b_n\right)=n$, 再令 $\varphi\left(x,y\right)=f\left(x\right)-f\left(y\right)$, 则题设条件成立. 由 $f$ 线性, $\varphi$ 对第一个变元线性, 且对第二个变元也是线性的 (实空间中共轭线性即线性), 故 $\varphi\left(x,y\right)=f\left(x\right)-f\left(y\right)$ 是双线性泛函; 且
 
@@ -696,11 +696,11 @@ $$
 
 $\blacksquare$
 
-> 实际上, 依据**定理 2.2.6 (埃尔米特泛函的有界性)**, 只有加上对称性 $\varphi\left(x,y\right)=\varphi\left(y,x\right)$ 后, 通过极化恒等式推出非对角线项可由对角线项控制, 此时才能推出有界性.
+> 实际上, 依据**定理 2.2.6 (Hermite 泛函的有界性)**, 只有加上对称性 $\varphi\left(x,y\right)=\varphi\left(y,x\right)$ 后, 通过极化恒等式推出非对角线项可由对角线项控制, 此时才能推出有界性.
 
-## 2.2-12 (拉克斯-米尔格拉姆定理)
+## 2.2-12 (拉克斯-米尔 Gram 定理)
 
-设 $\varphi\left(x,y\right)$ 是希尔伯特空间 $H$ 上的一个共轭双线性泛函, 且满足下面两个条件:
+设 $\varphi\left(x,y\right)$ 是 Hilbert 空间 $H$ 上的一个共轭双线性泛函, 且满足下面两个条件:
 
 (1) 连续性: 存在 $M>0$, 使得 $\left|\varphi\left(x,y\right)\right|\le{}M\left\|x\right\|\left\|y\right\|$, $\forall{}x,y\in{}H$;
 
@@ -710,7 +710,7 @@ $\blacksquare$
 
 ### 解答 2.2-12
 
-先定义算子 $C:H\to{}H$. 固定 $y\in{}H$, 映射 $x\mapsto\varphi\left(x,y\right)$ 是 $H$ 上的线性泛函 (由**定义 2.2.3 (共轭双线性泛函)(i)**, $\varphi$ 对第一个变元线性), 且由条件 (1) 有 $\left|\varphi\left(x,y\right)\right|\le\left(M\left\|y\right\|\right)\left\|x\right\|$, 故它连续. 由**定理 2.2.2 (里斯表示定理)**, 存在唯一的 $v\in{}H$ 使
+先定义算子 $C:H\to{}H$. 固定 $y\in{}H$, 映射 $x\mapsto\varphi\left(x,y\right)$ 是 $H$ 上的线性泛函 (由**定义 2.2.3 (共轭双线性泛函)(i)**, $\varphi$ 对第一个变元线性), 且由条件 (1) 有 $\left|\varphi\left(x,y\right)\right|\le\left(M\left\|y\right\|\right)\left\|x\right\|$, 故它连续. 由**定理 2.2.2 (Riesz 表示定理)**, 存在唯一的 $v\in{}H$ 使
 
 $$
 \varphi\left(x,y\right)=\left\langle{}x,v\right\rangle,\quad\forall{}x\in{}H.
@@ -744,7 +744,7 @@ $$
 \left\|y_n-y_m\right\|\le\frac1c\left\|C\left(y_n-y_m\right)\right\|=\frac1c\left\|Cy_n-Cy_m\right\|\to0\quad\left(n,m\to\infty\right),
 $$
 
-故 $\left\{y_n\right\}$ 是柯西列, $H$ 是希尔伯特空间故极限存在. $C$ 连续故 $C\left(H\right)$ 的极限也存在, 即 $z\in{}C\left(H\right)$, $C\left(H\right)$ 是闭集.
+故 $\left\{y_n\right\}$ 是 Cauchy 列, $H$ 是 Hilbert 空间故极限存在. $C$ 连续故 $C\left(H\right)$ 的极限也存在, 即 $z\in{}C\left(H\right)$, $C\left(H\right)$ 是闭集.
 
 $\blacksquare$
 
