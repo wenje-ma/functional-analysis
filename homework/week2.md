@@ -14,15 +14,15 @@
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\left\langle{}x,y\right\rangle\in\mathbb{K}$, 满足: (i) 共轭对称性 $\left\langle{}x,y\right\rangle=\overline{\left\langle{}y,x\right\rangle}$; (ii) 对第一变元的线性性 $\left\langle\alpha{}x+\beta{}y,z\right\rangle=\alpha\left\langle{}x,z\right\rangle+\beta\left\langle{}y,z\right\rangle$; (iii) 正定性 $\left\langle{}x,x\right\rangle\ge0$ 且 $\left\langle{}x,x\right\rangle=0$ 当且仅当 $x=0$, 则称 $\left\langle\cdot,\cdot\right\rangle$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\left\lang{}x,y\right\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\left\lang{}x,y\right\rang=\overline{\left\lang{}y,x\right\rang}$; (ii) 对第一变元的线性性 $\left\lang\alpha{}x+\beta{}y,z\right\rang=\alpha\left\lang{}x,z\right\rang+\beta\left\lang{}y,z\right\rang$; (iii) 正定性 $\left\lang{}x,x\right\rang\ge0$ 且 $\left\lang{}x,x\right\rang=0$ 当且仅当 $x=0$, 则称 $\left\lang\cdot,\cdot\right\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$.
+> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $\left|\left\lang{}x,y\right\rang\right|^2\le\left\lang{}x,x\right\rang\left\lang{}y,y\right\rang$.
 
 > **引理 1.2.4 (内积的连续性)**
 > 
-> 设 $H$ 是内积空间, 则内积关于两个变元是连续的: 当 $x_n\to{}x$, $y_n\to{}y$ 时, 有 $\left\langle{}x_n,y_n\right\rangle\to\left\langle{}x,y\right\rangle$.
+> 设 $H$ 是内积空间, 则内积关于两个变元是连续的: 当 $x_n\to{}x$, $y_n\to{}y$ 时, 有 $\left\lang{}x_n,y_n\right\rang\to\left\lang{}x,y\right\rang$.
 
 > **例 1.2.8 ($L^p\left(E\right)$ 是 Banach 空间)**
 > 
@@ -34,15 +34,15 @@
 
 > **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\left\{\left\langle{}x,e_\lambda\right\rangle:\lambda\in\Lambda\right\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2\le\left\|x\right\|^2$.
+> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\left\{\left\lang{}x,e_\lambda\right\rang:\lambda\in\Lambda\right\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}\left|\left\lang{}x,e_\lambda\right\rang\right|^2\le\left\|x\right\|^2$.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\lang{}x,e_\lambda\right\rang\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **例 1.3.3 (三角多项式标准正交系)**
 > 
-> 在实 (或复) 周期函数空间 $L^2\left[0,2\pi\right]$ 中, 规定内积 $\left\langle{}f,g\right\rangle=\frac{1}{2\pi}\int_0^{2\pi}f\left(x\right)\overline{g\left(x\right)}\,\mathrm{d}x$, 则 $\left\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\right\}$ 组成 $L^2\left[0,2\pi\right]$ 的标准正交系.
+> 在实 (或复) 周期函数空间 $L^2\left[0,2\pi\right]$ 中, 规定内积 $\left\lang{}f,g\right\rang=\frac{1}{2\pi}\int_0^{2\pi}f\left(x\right)\overline{g\left(x\right)}\,\mathrm{d}x$, 则 $\left\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\right\}$ 组成 $L^2\left[0,2\pi\right]$ 的标准正交系.
 
 > **例 1.3.7 ($e^{inx}$ 构成标准正交基)**
 > 
@@ -198,14 +198,14 @@ $\blacksquare$
 
 ## 1.2-10 (标准正交向量组线性无关)
 
-设 $H$ 是内积空间. 如果 $x_1,x_2,\cdots,x_n$ 是 $H$ 中的向量, 它们满足条件 $\left\langle{}x_i,x_j\right\rangle=\delta_{ij}$, 证明: $x_1,x_2,\cdots,x_n$ 是一组线性无关的向量.
+设 $H$ 是内积空间. 如果 $x_1,x_2,\cdots,x_n$ 是 $H$ 中的向量, 它们满足条件 $\left\lang{}x_i,x_j\right\rang=\delta_{ij}$, 证明: $x_1,x_2,\cdots,x_n$ 是一组线性无关的向量.
 
 ### 解答 1.2-10
 
 设 $\sum_{i=1}^nc_ix_i=0$, 其中 $c_i\in\mathbb{K}$. 对任意固定的 $j\in\left\{1,2,\cdots,n\right\}$, 两边与 $x_j$ 取内积. 由**定义 1.2.3 (内积空间)** (ii) 内积对第一变元的线性性,
 
 $$
-0=\left\langle\sum_{i=1}^nc_ix_i,x_j\right\rangle=\sum_{i=1}^nc_i\left\langle{}x_i,x_j\right\rangle=\sum_{i=1}^nc_i\delta_{ij}=c_j.
+0=\left\lang\sum_{i=1}^nc_ix_i,x_j\right\rang=\sum_{i=1}^nc_i\left\lang{}x_i,x_j\right\rang=\sum_{i=1}^nc_i\delta_{ij}=c_j.
 $$
 
 因 $j$ 任意, 故 $\sum_{i=1}^nc_ix_i=0$ 蕴含一切 $c_j=0$. 由线性无关组的定义, $x_1,x_2,\cdots,x_n$ 是一组线性无关的向量.
@@ -230,17 +230,17 @@ $\blacksquare$
 
 由正交补的定义, 以下记 $x\perp{}A$ 为 $x$ 与 $A$ 中每个元素正交, 并记 $A^\perp=\left\{x\in{}H:x\perp{}A\right\}$.
 
-(i) 先证充分性: 若 $x=0$, 则对任意 $y\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\left\langle0,y\right\rangle=0$, 故 $x\perp{}H$. 再证必要性: 若 $x\perp{}H$, 特别地 $x\perp{}x$, 即 $\left\langle{}x,x\right\rangle=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $x\perp{}H$ 当且仅当 $x=0$.
+(i) 先证充分性: 若 $x=0$, 则对任意 $y\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\left\lang0,y\right\rang=0$, 故 $x\perp{}H$. 再证必要性: 若 $x\perp{}H$, 特别地 $x\perp{}x$, 即 $\left\lang{}x,x\right\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $x\perp{}H$ 当且仅当 $x=0$.
 
 $\blacksquare$
 
 (ii) 先证 $A^\perp$ 是线性子空间: 设 $x_1,x_2\in{}A^\perp$, $\alpha,\beta\in\mathbb{K}$. 对任意 $y\in{}A$, 由内积对第一变元的线性性,
 
 $$
-\left\langle\alpha{}x_1+\beta{}x_2,y\right\rangle=\alpha\left\langle{}x_1,y\right\rangle+\beta\left\langle{}x_2,y\right\rangle=\alpha\cdot0+\beta\cdot0=0,
+\left\lang\alpha{}x_1+\beta{}x_2,y\right\rang=\alpha\left\lang{}x_1,y\right\rang+\beta\left\lang{}x_2,y\right\rang=\alpha\cdot0+\beta\cdot0=0,
 $$
 
-故 $\alpha{}x_1+\beta{}x_2\in{}A^\perp$, 即 $A^\perp$ 对线性组合封闭. 再证 $A^\perp$ 是闭的: 设 $x_n\in{}A^\perp$ 且 $x_n\to{}x$ (按内积诱导的范数). 对任意 $y\in{}A$, 由**引理 1.2.4 (内积的连续性)**, $\left\langle{}x,y\right\rangle=\lim_{n\to\infty}\left\langle{}x_n,y\right\rangle=0$, 故 $x\in{}A^\perp$. 故 $A^\perp$ 是闭的线性子空间.
+故 $\alpha{}x_1+\beta{}x_2\in{}A^\perp$, 即 $A^\perp$ 对线性组合封闭. 再证 $A^\perp$ 是闭的: 设 $x_n\in{}A^\perp$ 且 $x_n\to{}x$ (按内积诱导的范数). 对任意 $y\in{}A$, 由**引理 1.2.4 (内积的连续性)**, $\left\lang{}x,y\right\rang=\lim_{n\to\infty}\left\lang{}x_n,y\right\rang=0$, 故 $x\in{}A^\perp$. 故 $A^\perp$ 是闭的线性子空间.
 
 $\blacksquare$
 
@@ -248,14 +248,14 @@ $\blacksquare$
 
 $\blacksquare$
 
-(iv) 设 $x\in{}M\cap{}M^\perp$. 则 $x\in{}M$ 且 $x\perp{}M$, 特别地 $x\perp{}x$, 即 $\left\langle{}x,x\right\rangle=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $M\cap{}M^\perp=\left\{0\right\}$.
+(iv) 设 $x\in{}M\cap{}M^\perp$. 则 $x\in{}M$ 且 $x\perp{}M$, 特别地 $x\perp{}x$, 即 $\left\lang{}x,x\right\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $M\cap{}M^\perp=\left\{0\right\}$.
 
 $\blacksquare$
 
-(v) 由题设 $L=\operatorname{span}\left(M\cup{}N\right)$ 是 $M\cup{}N$ 中元素的有限线性组合全体. 对任意 $z\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\left\langle{}z,\cdot\right\rangle$ 在有限线性组合上为零当且仅当它在每个基元上为零, 故
+(v) 由题设 $L=\operatorname{span}\left(M\cup{}N\right)$ 是 $M\cup{}N$ 中元素的有限线性组合全体. 对任意 $z\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\left\lang{}z,\cdot\right\rang$ 在有限线性组合上为零当且仅当它在每个基元上为零, 故
 
 $$
-z\in{}L^\perp\Leftrightarrow\left\langle{}z,w\right\rangle=0\quad\left(\forall{}w\in{}L\right)\Leftrightarrow\left\langle{}z,m\right\rangle=0\,\left(\forall{}m\in{}M\right)\;\text{且}\;\left\langle{}z,n\right\rangle=0\,\left(\forall{}n\in{}N\right)\Leftrightarrow{}z\in{}M^\perp\;\text{且}\;z\in{}N^\perp\Leftrightarrow{}z\in{}M^\perp\cap{}N^\perp.
+z\in{}L^\perp\Leftrightarrow\left\lang{}z,w\right\rang=0\quad\left(\forall{}w\in{}L\right)\Leftrightarrow\left\lang{}z,m\right\rang=0\,\left(\forall{}m\in{}M\right)\;\text{且}\;\left\lang{}z,n\right\rang=0\,\left(\forall{}n\in{}N\right)\Leftrightarrow{}z\in{}M^\perp\;\text{且}\;z\in{}N^\perp\Leftrightarrow{}z\in{}M^\perp\cap{}N^\perp.
 $$
 
 故 $L^\perp=M^\perp\cap{}N^\perp$.
@@ -267,7 +267,7 @@ $\blacksquare$
 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 的标准正交基. 证明: 对任何 $x,y\in{}H$,
 
 $$
-\left\langle{}x,y\right\rangle=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle\overline{\left\langle{}y,e_\lambda\right\rangle}.
+\left\lang{}x,y\right\rang=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang\overline{\left\lang{}y,e_\lambda\right\rang}.
 $$
 
 ### 解答 1.3-1
@@ -275,19 +275,19 @@ $$
 由**定理 1.3.2 (标准正交基的等价条件)** (i), 对任何 $x,y\in{}H$ 有 Fourier 展开
 
 $$
-x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda,\quad{}y=\sum_{\mu\in\Lambda}\left\langle{}y,e_\mu\right\rangle{}e_\mu.
+x=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang{}e_\lambda,\quad{}y=\sum_{\mu\in\Lambda}\left\lang{}y,e_\mu\right\rang{}e_\mu.
 $$
 
 由**引理 1.2.4 (内积的连续性)**, 内积可换入级数. 再由**定义 1.2.3 (内积空间)** (ii) 对第一变元的线性性与 (i) 共轭对称性,
 
 $$
-\left\langle{}x,y\right\rangle=\left\langle\sum_{\lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda,\sum_{\mu}\left\langle{}y,e_\mu\right\rangle{}e_\mu\right\rangle=\sum_{\lambda,\mu}\left\langle{}x,e_\lambda\right\rangle\overline{\left\langle{}y,e_\mu\right\rangle}\left\langle{}e_\lambda,e_\mu\right\rangle.
+\left\lang{}x,y\right\rang=\left\lang\sum_{\lambda}\left\lang{}x,e_\lambda\right\rang{}e_\lambda,\sum_{\mu}\left\lang{}y,e_\mu\right\rang{}e_\mu\right\rang=\sum_{\lambda,\mu}\left\lang{}x,e_\lambda\right\rang\overline{\left\lang{}y,e_\mu\right\rang}\left\lang{}e_\lambda,e_\mu\right\rang.
 $$
 
-由 $\mathfrak{F}$ 是标准正交系 (**定义 1.3.1 (正交系与标准正交系)**), $\left\langle{}e_\lambda,e_\mu\right\rangle=\delta_{\lambda\mu}$, 故上式中仅 $\lambda=\mu$ 的项保留, 得
+由 $\mathfrak{F}$ 是标准正交系 (**定义 1.3.1 (正交系与标准正交系)**), $\left\lang{}e_\lambda,e_\mu\right\rang=\delta_{\lambda\mu}$, 故上式中仅 $\lambda=\mu$ 的项保留, 得
 
 $$
-\left\langle{}x,y\right\rangle=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle\overline{\left\langle{}y,e_\lambda\right\rangle}.
+\left\lang{}x,y\right\rang=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang\overline{\left\lang{}y,e_\lambda\right\rang}.
 $$
 
 $\blacksquare$
@@ -297,7 +297,7 @@ $\blacksquare$
 令 $L^2\left(\left[0,2\pi\right]\times\left[0,2\pi\right]\right)$ 上的内积为
 
 $$
-\left\langle{}f,g\right\rangle=\iint_{\left[0,2\pi\right]\times\left[0,2\pi\right]}f\left(x,y\right)\overline{g\left(x,y\right)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
+\left\lang{}f,g\right\rang=\iint_{\left[0,2\pi\right]\times\left[0,2\pi\right]}f\left(x,y\right)\overline{g\left(x,y\right)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
 $$
 
 证明: $\left\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\right\}$ 构成 $L^2\left(\left[0,2\pi\right]\times\left[0,2\pi\right]\right)$ 的一组标准正交基.
@@ -307,7 +307,7 @@ $$
 先证标准正交性. 对任意 $m,n,m',n'\in\mathbb{Z}$, 被积函数在乘积测度下绝对可积, 由 Fubini 定理,
 
 $$
-\left\langle{}e^{imx}e^{iny},e^{im'x}e^{in'y}\right\rangle=\frac{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i\left(m-m'\right)x}e^{i\left(n-n'\right)y}\,\mathrm{d}x\mathrm{d}y=\left(\frac{1}{2\pi}\int_0^{2\pi}e^{i\left(m-m'\right)x}\,\mathrm{d}x\right)\left(\frac{1}{2\pi}\int_0^{2\pi}e^{i\left(n-n'\right)y}\,\mathrm{d}y\right).
+\left\lang{}e^{imx}e^{iny},e^{im'x}e^{in'y}\right\rang=\frac{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i\left(m-m'\right)x}e^{i\left(n-n'\right)y}\,\mathrm{d}x\mathrm{d}y=\left(\frac{1}{2\pi}\int_0^{2\pi}e^{i\left(m-m'\right)x}\,\mathrm{d}x\right)\left(\frac{1}{2\pi}\int_0^{2\pi}e^{i\left(n-n'\right)y}\,\mathrm{d}y\right).
 $$
 
 由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\left\{e^{ikx}\right\}_{k\in\mathbb{Z}}$ 是 $L^2\left[0,2\pi\right]$ 的标准正交系, 即 $\frac{1}{2\pi}\int_0^{2\pi}e^{ikx}\,\mathrm{d}x=\delta_{k0}$. 故上式 $=\delta_{mm'}\delta_{nn'}$. 由**定义 1.3.1 (正交系与标准正交系)**, $\left\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\right\}$ 是 $L^2\left(\left[0,2\pi\right]\times\left[0,2\pi\right]\right)$ 的标准正交系.
@@ -315,7 +315,7 @@ $$
 再证完全性. 设 $f\in{}L^2\left(\left[0,2\pi\right]\times\left[0,2\pi\right]\right)$ 且 $f\perp{}e^{imx}e^{iny}$ 对一切 $m,n\in\mathbb{Z}$ 成立. 由 Fubini 定理,
 
 $$
-0=\left\langle{}f,e^{imx}e^{iny}\right\rangle=\frac{1}{2\pi}\int_0^{2\pi}\left(\frac{1}{2\pi}\int_0^{2\pi}f\left(x,y\right)e^{-imx}\,\mathrm{d}x\right)e^{-iny}\,\mathrm{d}y.
+0=\left\lang{}f,e^{imx}e^{iny}\right\rang=\frac{1}{2\pi}\int_0^{2\pi}\left(\frac{1}{2\pi}\int_0^{2\pi}f\left(x,y\right)e^{-imx}\,\mathrm{d}x\right)e^{-iny}\,\mathrm{d}y.
 $$
 
 记 $c_m\left(y\right)=\frac{1}{2\pi}\int_0^{2\pi}f\left(x,y\right)e^{-imx}\,\mathrm{d}x$, 即 $f\left(\cdot,y\right)$ 关于 $\left\{e^{imx}\right\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\left|c_m\left(y\right)\right|^2\le\frac{1}{2\pi}\int_0^{2\pi}\left|f\left(x,y\right)\right|^2\,\mathrm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
@@ -334,7 +334,7 @@ $\blacksquare$
 
 ### 解答 1.3-5
 
-(i) Legendre 多项式 $P_n$ 是 $L^2\left[-1,1\right]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\left\{g_k\right\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\left\langle{}h_i,h_j\right\rangle=0$, 且 $\left\|h_i\right\|=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\left\{h_n:n=0,1,\cdots,N\right\}$ 是 $L^2\left[-1,1\right]$ 中的标准正交系.
+(i) Legendre 多项式 $P_n$ 是 $L^2\left[-1,1\right]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\left\{g_k\right\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\left\lang{}h_i,h_j\right\rang=0$, 且 $\left\|h_i\right\|=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\left\{h_n:n=0,1,\cdots,N\right\}$ 是 $L^2\left[-1,1\right]$ 中的标准正交系.
 
 $\blacksquare$
 
@@ -359,7 +359,7 @@ $$
 证明: $H$ 按通常函数的线性运算以及内积
 
 $$
-\left\langle{}f,g\right\rangle=\int_{\mathbb{R}}f\left(t\right)\overline{g\left(t\right)}\omega\left(t\right)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
+\left\lang{}f,g\right\rang=\int_{\mathbb{R}}f\left(t\right)\overline{g\left(t\right)}\omega\left(t\right)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
 $$
 
 成为 Hilbert 空间.
@@ -379,18 +379,18 @@ $$
 内积的三条公理由**定义 1.2.3 (内积空间)** 逐条验证. (i) 共轭对称性:
 
 $$
-\left\langle{}f,g\right\rangle=\int_{\mathbb{R}}f\overline{g}\,\omega=\overline{\int_{\mathbb{R}}g\overline{f}\,\omega}=\overline{\left\langle{}g,f\right\rangle}.
+\left\lang{}f,g\right\rang=\int_{\mathbb{R}}f\overline{g}\,\omega=\overline{\int_{\mathbb{R}}g\overline{f}\,\omega}=\overline{\left\lang{}g,f\right\rang}.
 $$
 
 $\blacksquare$
 
-(ii) 对第一变元的线性性: 由积分的线性性, $\left\langle\alpha{}f+\beta{}g,h\right\rangle=\alpha\left\langle{}f,h\right\rangle+\beta\left\langle{}g,h\right\rangle$. (iii) 正定性: $\left\langle{}f,f\right\rangle=\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t\ge0$, 且
+(ii) 对第一变元的线性性: 由积分的线性性, $\left\lang\alpha{}f+\beta{}g,h\right\rang=\alpha\left\lang{}f,h\right\rang+\beta\left\lang{}g,h\right\rang$. (iii) 正定性: $\left\lang{}f,f\right\rang=\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t\ge0$, 且
 
 $$
-\left\langle{}f,f\right\rangle=0\Leftrightarrow\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t=0\Leftrightarrow\left|f\right|^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
+\left\lang{}f,f\right\rang=0\Leftrightarrow\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t=0\Leftrightarrow\left|f\right|^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
 $$
 
-其中倒数第二个等价用 Lebesgue 积分的性质. 故 $\left\langle\cdot,\cdot\right\rangle$ 是 $H$ 上的内积.
+其中倒数第二个等价用 Lebesgue 积分的性质. 故 $\left\lang\cdot,\cdot\right\rang$ 是 $H$ 上的内积.
 
 最后验证完备性. 设 $\left\{f_n\right\}$ 是 $H$ 中的基本点列, 即 $\left\|f_n-f_m\right\|_H^2=\int_{\mathbb{R}}\left|f_n-f_m\right|^2\omega\,\mathrm{d}t\to0$. 定义映射 $T:H\to{}L^2\left(\mathbb{R}\right)$, $Tf=f\sqrt{\omega}$. 则
 
@@ -410,20 +410,20 @@ $\blacksquare$
 
 ## 1.3-8 (标准正交系重排后 Fourier 级数极限不变)
 
-设 $\mathfrak{F}=\left\{e_1,e_2,\cdots,e_n,\cdots\right\}$ 是 Hilbert 空间 $\left(H,\left\langle\cdot,\cdot\right\rangle\right)$ 的一组标准正交系, 将 $\mathfrak{F}$ 重排成另一个序列 $\left\{e_1',e_2',\cdots,e_n',\cdots\right\}$. 证明: 对于 $x\in{}H$,
+设 $\mathfrak{F}=\left\{e_1,e_2,\cdots,e_n,\cdots\right\}$ 是 Hilbert 空间 $\left(H,\left\lang\cdot,\cdot\right\rang\right)$ 的一组标准正交系, 将 $\mathfrak{F}$ 重排成另一个序列 $\left\{e_1',e_2',\cdots,e_n',\cdots\right\}$. 证明: 对于 $x\in{}H$,
 
 $$
-\lim_{n\to\infty}\sum_{k=1}^n\left\langle{}x,e_k\right\rangle{}e_k=\lim_{n\to\infty}\sum_{k=1}^n\left\langle{}x,e_k'\right\rangle{}e_k'.
+\lim_{n\to\infty}\sum_{k=1}^n\left\lang{}x,e_k\right\rang{}e_k=\lim_{n\to\infty}\sum_{k=1}^n\left\lang{}x,e_k'\right\rang{}e_k'.
 $$
 
 ### 解答 1.3-8
 
-记 $S_n=\sum_{k=1}^n\left\langle{}x,e_k\right\rangle{}e_k$, $S_n'=\sum_{k=1}^n\left\langle{}x,e_k'\right\rangle{}e_k'$.
+记 $S_n=\sum_{k=1}^n\left\lang{}x,e_k\right\rang{}e_k$, $S_n'=\sum_{k=1}^n\left\lang{}x,e_k'\right\rang{}e_k'$.
 
-先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}\left|\left\langle{}x,e_k\right\rangle\right|^2\le\left\|x\right\|^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
+先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}\left|\left\lang{}x,e_k\right\rang\right|^2\le\left\|x\right\|^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
 
 $$
-\left\|S_n-S_m\right\|^2=\left\|\sum_{k=m+1}^n\left\langle{}x,e_k\right\rangle{}e_k\right\|^2=\sum_{k=m+1}^n\left|\left\langle{}x,e_k\right\rangle\right|^2\to0\quad\left(m,n\to\infty\right).
+\left\|S_n-S_m\right\|^2=\left\|\sum_{k=m+1}^n\left\lang{}x,e_k\right\rang{}e_k\right\|^2=\sum_{k=m+1}^n\left|\left\lang{}x,e_k\right\rang\right|^2\to0\quad\left(m,n\to\infty\right).
 $$
 
 故 $\left\{S_n\right\}$ 是 $H$ 中的基本点列. 由 Hilbert 空间的定义 ($H$ 完备), $S_n$ 收敛, 记 $S=\lim_{n\to\infty}S_n$; 同理 $S_n'$ 收敛, 记 $S'=\lim_{n\to\infty}S_n'$.
@@ -431,16 +431,16 @@ $$
 再证 $S=S'$. 对任意固定的 $j$, 由**引理 1.2.4 (内积的连续性)** 与标准正交性,
 
 $$
-\left\langle{}S,e_j\right\rangle=\lim_{n\to\infty}\sum_{k=1}^n\left\langle{}x,e_k\right\rangle\left\langle{}e_k,e_j\right\rangle=\left\langle{}x,e_j\right\rangle.
+\left\lang{}S,e_j\right\rang=\lim_{n\to\infty}\sum_{k=1}^n\left\lang{}x,e_k\right\rang\left\lang{}e_k,e_j\right\rang=\left\lang{}x,e_j\right\rang.
 $$
 
 同理, 因 $\left\{e_k'\right\}$ 是 $\left\{e_k\right\}$ 的重排, 序列 $\left\{e_k'\right\}$ 中恰有一项等于 $e_j$, 其余各项均与 $e_j$ 正交, 故
 
 $$
-\left\langle{}S',e_j\right\rangle=\lim_{n\to\infty}\sum_{k=1}^n\left\langle{}x,e_k'\right\rangle\left\langle{}e_k',e_j\right\rangle=\left\langle{}x,e_j\right\rangle.
+\left\lang{}S',e_j\right\rang=\lim_{n\to\infty}\sum_{k=1}^n\left\lang{}x,e_k'\right\rang\left\lang{}e_k',e_j\right\rang=\left\lang{}x,e_j\right\rang.
 $$
 
-两式相减得 $\left\langle{}S-S',e_j\right\rangle=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\left\langle{}S-S',z\right\rangle=0$ 对一切 $z\in\overline{\operatorname{span}\left\{e_k\right\}}$ 成立. 而每个 $S_n\in\operatorname{span}\left\{e_k\right\}$, 故 $S\in\overline{\operatorname{span}\left\{e_k\right\}}$; 同理 $S'\in\overline{\operatorname{span}\left\{e_k\right\}}$. 于是 $S-S'\in\overline{\operatorname{span}\left\{e_k\right\}}$, 特别地 $\left\langle{}S-S',S-S'\right\rangle=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
+两式相减得 $\left\lang{}S-S',e_j\right\rang=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\left\lang{}S-S',z\right\rang=0$ 对一切 $z\in\overline{\operatorname{span}\left\{e_k\right\}}$ 成立. 而每个 $S_n\in\operatorname{span}\left\{e_k\right\}$, 故 $S\in\overline{\operatorname{span}\left\{e_k\right\}}$; 同理 $S'\in\overline{\operatorname{span}\left\{e_k\right\}}$. 于是 $S-S'\in\overline{\operatorname{span}\left\{e_k\right\}}$, 特别地 $\left\lang{}S-S',S-S'\right\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
 
 $\blacksquare$
 
@@ -466,24 +466,24 @@ $$
 x=c_0f_0+\sum_{k=1}^{N}\left(c_k\cos{}kx+d_k\sin{}kx\right).
 $$
 
-对 $k\ge1$, 由 $x\perp\mathcal{E}$ 与 $\mathcal{E}$ 中元素分别与 $\cos{}kx,\sin{}kx$ 只相差常数倍, 故 $x\perp\cos{}kx$ 且 $x\perp\sin{}kx$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\left\langle\cos{}kx,\cos{}kx\right\rangle=\frac12$, 且 $f_0$ 展开式中 $\cos{}kx$ 的系数为 $\frac{1}{k}$, 故 $\left\langle{}f_0,\cos{}kx\right\rangle=\frac{1}{k}\cdot\frac{1}{2}=\frac{1}{2k}$. 于是
+对 $k\ge1$, 由 $x\perp\mathcal{E}$ 与 $\mathcal{E}$ 中元素分别与 $\cos{}kx,\sin{}kx$ 只相差常数倍, 故 $x\perp\cos{}kx$ 且 $x\perp\sin{}kx$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\left\lang\cos{}kx,\cos{}kx\right\rang=\frac12$, 且 $f_0$ 展开式中 $\cos{}kx$ 的系数为 $\frac{1}{k}$, 故 $\left\lang{}f_0,\cos{}kx\right\rang=\frac{1}{k}\cdot\frac{1}{2}=\frac{1}{2k}$. 于是
 
 $$
-0=\left\langle{}x,\cos{}kx\right\rangle=c_0\left\langle{}f_0,\cos{}kx\right\rangle+c_k\left\langle\cos{}kx,\cos{}kx\right\rangle=\frac{c_0}{2k}+\frac{c_k}{2},
+0=\left\lang{}x,\cos{}kx\right\rang=c_0\left\lang{}f_0,\cos{}kx\right\rang+c_k\left\lang\cos{}kx,\cos{}kx\right\rang=\frac{c_0}{2k}+\frac{c_k}{2},
 $$
 
-即 $c_k=-\frac{c_0}{k}$. 同理, $0=\left\langle{}x,\sin{}kx\right\rangle$ 给出 $d_k=-\frac{c_0}{k}$. 由于 $x$ 是有限线性组合, 当 $k>N$ 时 $c_k=d_k=0$, 代入 $c_k=-c_0/k$ 得 $c_0=0$, 从而一切 $c_k=d_k=0$, 即 $x=0$. 由**定理 1.3.2 (标准正交基的等价条件)** (iii), $\mathcal{E}$ 在 $H$ 中完全.
+即 $c_k=-\frac{c_0}{k}$. 同理, $0=\left\lang{}x,\sin{}kx\right\rang$ 给出 $d_k=-\frac{c_0}{k}$. 由于 $x$ 是有限线性组合, 当 $k>N$ 时 $c_k=d_k=0$, 代入 $c_k=-c_0/k$ 得 $c_0=0$, 从而一切 $c_k=d_k=0$, 即 $x=0$. 由**定理 1.3.2 (标准正交基的等价条件)** (iii), $\mathcal{E}$ 在 $H$ 中完全.
 
-最后证 $\mathcal{E}$ 不完备. 取 $x=f_0\in{}H$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\left\langle1,1\right\rangle=1$, $\left\langle\cos{}nx,\cos{}nx\right\rangle=\left\langle\sin{}nx,\sin{}nx\right\rangle=\frac12$, 且不同项互相正交, 故
-
-$$
-\left\|f_0\right\|^2=\left\langle1,1\right\rangle+\sum_{n=1}^{\infty}\frac{1}{n^2}\left(\left\langle\cos{}nx,\cos{}nx\right\rangle+\left\langle\sin{}nx,\sin{}nx\right\rangle\right)=1+\sum_{n=1}^{\infty}\frac{1}{n^2}.
-$$
-
-由巴塞尔问题, $\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$, 故 $\left\|f_0\right\|^2=1+\frac{\pi^2}{6}$. 另一方面, $\left\langle{}f_0,\sqrt2\cos{}nx\right\rangle=\frac{1}{n}\left\langle\cos{}nx,\sqrt2\cos{}nx\right\rangle=\frac{\sqrt2}{2n}=\frac{1}{\sqrt2\,n}$, 同理 $\left\langle{}f_0,\sqrt2\sin{}nx\right\rangle=\frac{1}{\sqrt2\,n}$, 故
+最后证 $\mathcal{E}$ 不完备. 取 $x=f_0\in{}H$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\left\lang1,1\right\rang=1$, $\left\lang\cos{}nx,\cos{}nx\right\rang=\left\lang\sin{}nx,\sin{}nx\right\rang=\frac12$, 且不同项互相正交, 故
 
 $$
-\sum_{e\in\mathcal{E}}\left|\left\langle{}f_0,e\right\rangle\right|^2=\sum_{n=1}^{\infty}\left(\frac{1}{2n^2}+\frac{1}{2n^2}\right)=\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}<1+\frac{\pi^2}{6}=\left\|f_0\right\|^2.
+\left\|f_0\right\|^2=\left\lang1,1\right\rang+\sum_{n=1}^{\infty}\frac{1}{n^2}\left(\left\lang\cos{}nx,\cos{}nx\right\rang+\left\lang\sin{}nx,\sin{}nx\right\rang\right)=1+\sum_{n=1}^{\infty}\frac{1}{n^2}.
+$$
+
+由巴塞尔问题, $\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$, 故 $\left\|f_0\right\|^2=1+\frac{\pi^2}{6}$. 另一方面, $\left\lang{}f_0,\sqrt2\cos{}nx\right\rang=\frac{1}{n}\left\lang\cos{}nx,\sqrt2\cos{}nx\right\rang=\frac{\sqrt2}{2n}=\frac{1}{\sqrt2\,n}$, 同理 $\left\lang{}f_0,\sqrt2\sin{}nx\right\rang=\frac{1}{\sqrt2\,n}$, 故
+
+$$
+\sum_{e\in\mathcal{E}}\left|\left\lang{}f_0,e\right\rang\right|^2=\sum_{n=1}^{\infty}\left(\frac{1}{2n^2}+\frac{1}{2n^2}\right)=\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}<1+\frac{\pi^2}{6}=\left\|f_0\right\|^2.
 $$
 
 即 Parseval 等式不成立. 由**定理 1.3.2 (标准正交基的等价条件)** (iv), $\mathcal{E}$ 不完备.

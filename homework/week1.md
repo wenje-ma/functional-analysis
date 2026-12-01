@@ -22,7 +22,7 @@
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 设 $x,y\in{}H$ ($H$ 为内积空间), 则 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$, 特别地当 $\left\|x\right\|=\left\|y\right\|=1$ 时 $\left|\left\langle{}x,y\right\rangle\right|\le1$.
+> 设 $x,y\in{}H$ ($H$ 为内积空间), 则 $\left|\left\lang{}x,y\right\rang\right|^2\le\left\lang{}x,x\right\rang\left\lang{}y,y\right\rang$, 特别地当 $\left\|x\right\|=\left\|y\right\|=1$ 时 $\left|\left\lang{}x,y\right\rang\right|\le1$.
 
 ## 1.1-2 (两个导出的度量及其收敛性一致)
 

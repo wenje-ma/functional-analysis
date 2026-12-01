@@ -2,7 +2,7 @@
 
 > **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2\le\left\|x\right\|^2$.
+> 设 $\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}\left|\left\lang{}x,e_\lambda\right\rang\right|^2\le\left\|x\right\|^2$.
 
 > **注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**
 > 
@@ -34,7 +34,7 @@
 
 > **定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**
 > 
-> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F\left(x\right)=\left\langle{}x,y\right\rangle$ 对一切 $x\in{}H$ 成立, 且 $\left\|F\right\|=\left\|y\right\|$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F\left(x\right)=\left\lang{}x,y\right\rang$ 对一切 $x\in{}H$ 成立, 且 $\left\|F\right\|=\left\|y\right\|$.
 
 > **定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)**
 > 
@@ -241,7 +241,7 @@ $$
 由**定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)** (取 $p=1$), $\left(l^1\right)^*=l^\infty$, 即 $l^\infty$ 是 $l^1$ 的对偶, 其上弱*收敛就是与一切 $\eta\in{}l^1$ 配对后收敛. 对 $\eta=\left(\eta_k\right)\in{}l^1$,
 
 $$
-\left|\left\langle{}x_n-x,\eta\right\rangle\right|=\left|\sum_{k=n+1}^\infty{}x_k\eta_k\right|\le\left\|x\right\|_\infty\sum_{k=n+1}^\infty\left|\eta_k\right|\to0,
+\left|\left\lang{}x_n-x,\eta\right\rang\right|=\left|\sum_{k=n+1}^\infty{}x_k\eta_k\right|\le\left\|x\right\|_\infty\sum_{k=n+1}^\infty\left|\eta_k\right|\to0,
 $$
 
 最后一步因为 $\sum_k\left|\eta_k\right|$ 收敛, 其余项趋于 $0$. 按**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n$ 弱*收敛于 $x$.
@@ -325,10 +325,10 @@ $\blacksquare$
 再设 $\dim{}H=\infty$. 取 $H$ 中线性无关点列, 经 Gram-Schmidt 正交化得标准正交列 $\left\{e_n\right\}$. 由**定理 1.3.1 (Bessel 不等式)**, 对任意 $y\in{}H$,
 
 $$
-\sum_{n=1}^\infty\left|\left\langle{}e_n,y\right\rangle\right|^2\le\left\|y\right\|^2,
+\sum_{n=1}^\infty\left|\left\lang{}e_n,y\right\rang\right|^2\le\left\|y\right\|^2,
 $$
 
-故 $\left\langle{}e_n,y\right\rangle\to0$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\left\langle\cdot,y\right\rangle$, 故 $f\left(e_n\right)\to0=f\left(0\right)$, 即 $e_n\rightharpoonup0$. 但 $\left\|e_n\right\|=1$, 故 $\left\{e_n\right\}$ 不依范数收敛于 $0$.
+故 $\left\lang{}e_n,y\right\rang\to0$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\left\lang\cdot,y\right\rang$, 故 $f\left(e_n\right)\to0=f\left(0\right)$, 即 $e_n\rightharpoonup0$. 但 $\left\|e_n\right\|=1$, 故 $\left\{e_n\right\}$ 不依范数收敛于 $0$.
 
 若两种拓扑一致, 则依弱拓扑收敛的点列必依范数拓扑收敛到同一极限; $\left\{e_n\right\}$ 给出矛盾. 故两种拓扑不一致.
 
@@ -374,10 +374,10 @@ $$
 
 $\blacksquare$
 
-充分性. 设 $x_n\rightharpoonup{x}$ 且 $\left\|x_n\right\|\to\left\|x\right\|$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $y\mapsto\left\langle{}y,x\right\rangle$ 是 $X$ 上的连续线性泛函, 故 $\left\langle{}x_n,x\right\rangle\to\left\langle{}x,x\right\rangle=\left\|x\right\|^2$. 于是
+充分性. 设 $x_n\rightharpoonup{x}$ 且 $\left\|x_n\right\|\to\left\|x\right\|$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $y\mapsto\left\lang{}y,x\right\rang$ 是 $X$ 上的连续线性泛函, 故 $\left\lang{}x_n,x\right\rang\to\left\lang{}x,x\right\rang=\left\|x\right\|^2$. 于是
 
 $$
-\left\|x_n-x\right\|^2=\left\|x_n\right\|^2-2\operatorname{Re}\left\langle{}x_n,x\right\rangle+\left\|x\right\|^2\to\left\|x\right\|^2-2\left\|x\right\|^2+\left\|x\right\|^2=0.
+\left\|x_n-x\right\|^2=\left\|x_n\right\|^2-2\operatorname{Re}\left\lang{}x_n,x\right\rang+\left\|x\right\|^2\to\left\|x\right\|^2-2\left\|x\right\|^2+\left\|x\right\|^2=0.
 $$
 
 故 $x_n$ 按范数收敛于 $x$.

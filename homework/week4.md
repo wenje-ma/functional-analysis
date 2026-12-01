@@ -10,7 +10,7 @@
 
 > **习题 1.2-13 (内积空间的可数直和)**
 > 
-> 设 $R_n$ 都是内积空间, $R=\left\{\left\{x_n\right\}:x_n\in{}R_n,\sum_n\left\|x_n\right\|^2<\infty\right\}$ 按 $\left\langle\left\{x_n\right\},\left\{y_n\right\}\right\rangle=\sum_n\left\langle{}x_n,y_n\right\rangle$ 成为内积空间; 若每个 $R_n$ 是 Hilbert 空间, 则 $R$ 也是 Hilbert 空间.
+> 设 $R_n$ 都是内积空间, $R=\left\{\left\{x_n\right\}:x_n\in{}R_n,\sum_n\left\|x_n\right\|^2<\infty\right\}$ 按 $\left\lang\left\{x_n\right\},\left\{y_n\right\}\right\rang=\sum_n\left\lang{}x_n,y_n\right\rang$ 成为内积空间; 若每个 $R_n$ 是 Hilbert 空间, 则 $R$ 也是 Hilbert 空间.
 
 > **定义 1.2.1 (Hamel 基与维数)**
 > 
@@ -26,11 +26,11 @@
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\left\langle{}x,y\right\rangle\in\mathbb{K}$, 满足: (i) 共轭对称性 $\left\langle{}x,y\right\rangle=\overline{\left\langle{}y,x\right\rangle}$; (ii) 对第一变元的线性性 $\left\langle\alpha{}x+\beta{}y,z\right\rangle=\alpha\left\langle{}x,z\right\rangle+\beta\left\langle{}y,z\right\rangle$; (iii) 正定性 $\left\langle{}x,x\right\rangle\ge0$ 且 $\left\langle{}x,x\right\rangle=0$ 当且仅当 $x=0$, 则称 $\left\langle\cdot,\cdot\right\rangle$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\left\lang{}x,y\right\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\left\lang{}x,y\right\rang=\overline{\left\lang{}y,x\right\rang}$; (ii) 对第一变元的线性性 $\left\lang\alpha{}x+\beta{}y,z\right\rang=\alpha\left\lang{}x,z\right\rang+\beta\left\lang{}y,z\right\rang$; (iii) 正定性 $\left\lang{}x,x\right\rang\ge0$ 且 $\left\lang{}x,x\right\rang=0$ 当且仅当 $x=0$, 则称 $\left\lang\cdot,\cdot\right\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 对内积空间中任意 $x,y$, 成立 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$.
+> 对内积空间中任意 $x,y$, 成立 $\left|\left\lang{}x,y\right\rang\right|^2\le\left\lang{}x,x\right\rang\left\lang{}y,y\right\rang$.
 
 > **例 1.2.12 ($C\left[a,b\right]$ 是 Banach 空间)**
 > 
@@ -38,7 +38,7 @@
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\lang{}x,e_\lambda\right\rang\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **定理 1.3.3 (标准正交系可扩张为标准正交基)**
 > 
@@ -595,10 +595,10 @@ $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
 先验证 $H$ 是内积空间. 对 $f,g\in{}H$, 定义
 
 $$
-\left\langle{}f,g\right\rangle=\int_{\mathbb{R}}f\left(t\right)\overline{g\left(t\right)}\mathrm{d}t+\int_{\mathbb{R}}f'\left(t\right)\overline{g'\left(t\right)}\mathrm{d}t.
+\left\lang{}f,g\right\rang=\int_{\mathbb{R}}f\left(t\right)\overline{g\left(t\right)}\mathrm{d}t+\int_{\mathbb{R}}f'\left(t\right)\overline{g'\left(t\right)}\mathrm{d}t.
 $$
 
-由 $f,f'\in{}L^2\left(\mathbb{R}\right)$ 及 $g,g'\in{}L^2\left(\mathbb{R}\right)$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\left\langle{}f,g\right\rangle$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\left\langle{}f,f\right\rangle=0$ 蕴含 $\int\left|f\right|^2=0$ 与 $\int\left|f'\right|^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2\left(\mathbb{R}\right)$ 迫使该常数为零, 即 $f\equiv0$. 又 $\left\langle{}f,f\right\rangle^{1/2}=\left\|f\right\|$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
+由 $f,f'\in{}L^2\left(\mathbb{R}\right)$ 及 $g,g'\in{}L^2\left(\mathbb{R}\right)$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\left\lang{}f,g\right\rang$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\left\lang{}f,f\right\rang=0$ 蕴含 $\int\left|f\right|^2=0$ 与 $\int\left|f'\right|^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2\left(\mathbb{R}\right)$ 迫使该常数为零, 即 $f\equiv0$. 又 $\left\lang{}f,f\right\rang^{1/2}=\left\|f\right\|$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
 
 再把 $H$ 等距嵌入 $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$. 令乘积空间的范数为 $\left\|\left(u,v\right)\right\|=\sqrt{\left\|u\right\|_2^2+\left\|v\right\|_2^2}$. 依据**例 1.4.13 ($L^{p}\left(E\right)$ 是 Banach 空间)**, $L^2\left(\mathbb{R}\right)$ 是 Hilbert 空间; 依据**习题 1.2 第 13 题 (内积空间的可数直和)** (取 $R_1=R_2=L^2\left(\mathbb{R}\right)$), $L^2\left(\mathbb{R}\right)\times{}L^2\left(\mathbb{R}\right)$ 是 Hilbert 空间. 作映射
 

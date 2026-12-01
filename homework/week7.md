@@ -2,19 +2,19 @@
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 对内积空间中任意 $x,y$, 成立 $\left|\left\langle{}x,y\right\rangle\right|^2\le\left\langle{}x,x\right\rangle\left\langle{}y,y\right\rangle$.
+> 对内积空间中任意 $x,y$, 成立 $\left|\left\lang{}x,y\right\rang\right|^2\le\left\lang{}x,x\right\rang\left\lang{}y,y\right\rang$.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
 > 设 $\mathfrak{F}=\left\{e_\lambda:\lambda\in\Lambda\right\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价:
 >
-> (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\langle{}x,e_\lambda\right\rangle{}e_\lambda$;
+> (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\left\lang{}x,e_\lambda\right\rang{}e_\lambda$;
 >
 > (ii) $\overline{\operatorname{span}\left\{e_\lambda:\lambda\in\Lambda\right\}}=H$;
 >
 > (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$;
 >
-> (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\langle{}x,e_\lambda\right\rangle\right|^2$ 成立.
+> (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\left\lang{}x,e_\lambda\right\rang\right|^2$ 成立.
 > 
 > 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
@@ -98,7 +98,7 @@
 
 > **定理 2.2.2 (Riesz 表示定理)**
 > 
-> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F\left(x\right)=\left\langle{}x,y\right\rangle,\quad\forall{}x\in{}H$, 并且 $\left\|F\right\|=\left\|y\right\|$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F\left(x\right)=\left\lang{}x,y\right\rang,\quad\forall{}x\in{}H$, 并且 $\left\|F\right\|=\left\|y\right\|$.
 
 > **例 2.2.2 (算子导出的共轭双线性泛函)**
 > 
@@ -137,7 +137,7 @@ $\blacksquare$
 设 $E$ 是 Hilbert 空间 $H$ 的一个稠密的线性子空间, $T\in\mathfrak{B}\left(H\right)$. 证明:
 
 $$
-\left\|T\right\|=\sup\left\{\left|\left\langle{}Tx,y\right\rangle\right|:\,x,y\in{}E,\left\|x\right\|=\left\|y\right\|=1\right\}.
+\left\|T\right\|=\sup\left\{\left|\left\lang{}Tx,y\right\rang\right|:\,x,y\in{}E,\left\|x\right\|=\left\|y\right\|=1\right\}.
 $$
 
 ### 解答 2.1-2
@@ -147,20 +147,20 @@ $$
 先证 $S\le\left\|T\right\|$. 任取 $x,y\in{}E$ 且 $\left\|x\right\|=\left\|y\right\|=1$. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 与**定义 2.1.2 (算子范数)**,
 
 $$
-\left|\left\langle{}Tx,y\right\rangle\right|\le\left\|Tx\right\|\left\|y\right\|=\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|\le\left\|T\right\|.
+\left|\left\lang{}Tx,y\right\rang\right|\le\left\|Tx\right\|\left\|y\right\|=\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|\le\left\|T\right\|.
 $$
 
 对这样的 $x,y$ 取上确界即得 $S\le\left\|T\right\|$.
 
 $\blacksquare$
 
-再证 $S\ge\left\|T\right\|$. 任给 $\varepsilon>0$. 由**例 2.2.2 (算子导出的共轭双线性泛函)**, $\left\|T\right\|=\sup_{\left\|x\right\|=\left\|y\right\|=1}\left|\left\langle{}Tx,y\right\rangle\right|$, 故存在 $x_0,y_0\in{}H$ 满足 $\left\|x_0\right\|=\left\|y_0\right\|=1$ 且
+再证 $S\ge\left\|T\right\|$. 任给 $\varepsilon>0$. 由**例 2.2.2 (算子导出的共轭双线性泛函)**, $\left\|T\right\|=\sup_{\left\|x\right\|=\left\|y\right\|=1}\left|\left\lang{}Tx,y\right\rang\right|$, 故存在 $x_0,y_0\in{}H$ 满足 $\left\|x_0\right\|=\left\|y_0\right\|=1$ 且
 
 $$
-\left|\left\langle{}Tx_0,y_0\right\rangle\right|>\left\|T\right\|-\varepsilon.\tag{2.1-2-1}
+\left|\left\lang{}Tx_0,y_0\right\rang\right|>\left\|T\right\|-\varepsilon.\tag{2.1-2-1}
 $$
 
-由 $E$ 在 $H$ 中稠密, 依据**定义 1.4.5 (稠密性)**, 存在 $\left\{x_n\right\},\left\{y_n\right\}\subset{}E$ 使 $\left\|x_n-x_0\right\|\to0$, $\left\|y_n-y_0\right\|\to0$. 令 $\widetilde{x}_n=x_n/\left\|x_n\right\|$, $\widetilde{y}_n=y_n/\left\|y_n\right\|$; 则 $\widetilde{x}_n,\widetilde{y}_n\in{}E$, $\left\|\widetilde{x}_n\right\|=\left\|\widetilde{y}_n\right\|=1$, 得 $\left\langle{}T\widetilde{x}_n,\widetilde{y}_n\right\rangle\to\left\langle{}Tx_0,y_0\right\rangle$. 结合 (2.1-2-1), 当 $n$ 充分大时 $\left|\left\langle{}T\widetilde{x}_n,\widetilde{y}_n\right\rangle\right|>\left\|T\right\|-\varepsilon$. 因 $\widetilde{x}_n,\widetilde{y}_n$ 是 $E$ 中的单位向量, 故左侧取上确界有 $S\ge\left\|T\right\|-\varepsilon$; 令 $\varepsilon\to0$ 得 $S\ge\left\|T\right\|$.
+由 $E$ 在 $H$ 中稠密, 依据**定义 1.4.5 (稠密性)**, 存在 $\left\{x_n\right\},\left\{y_n\right\}\subset{}E$ 使 $\left\|x_n-x_0\right\|\to0$, $\left\|y_n-y_0\right\|\to0$. 令 $\widetilde{x}_n=x_n/\left\|x_n\right\|$, $\widetilde{y}_n=y_n/\left\|y_n\right\|$; 则 $\widetilde{x}_n,\widetilde{y}_n\in{}E$, $\left\|\widetilde{x}_n\right\|=\left\|\widetilde{y}_n\right\|=1$, 得 $\left\lang{}T\widetilde{x}_n,\widetilde{y}_n\right\rang\to\left\lang{}Tx_0,y_0\right\rang$. 结合 (2.1-2-1), 当 $n$ 充分大时 $\left|\left\lang{}T\widetilde{x}_n,\widetilde{y}_n\right\rang\right|>\left\|T\right\|-\varepsilon$. 因 $\widetilde{x}_n,\widetilde{y}_n$ 是 $E$ 中的单位向量, 故左侧取上确界有 $S\ge\left\|T\right\|-\varepsilon$; 令 $\varepsilon\to0$ 得 $S\ge\left\|T\right\|$.
 
 $\blacksquare$
 
@@ -713,7 +713,7 @@ $\blacksquare$
 先定义算子 $C:H\to{}H$. 固定 $y\in{}H$, 映射 $x\mapsto\varphi\left(x,y\right)$ 是 $H$ 上的线性泛函 (由**定义 2.2.3 (共轭双线性泛函)(i)**, $\varphi$ 对第一个变元线性), 且由条件 (1) 有 $\left|\varphi\left(x,y\right)\right|\le\left(M\left\|y\right\|\right)\left\|x\right\|$, 故它连续. 由**定理 2.2.2 (Riesz 表示定理)**, 存在唯一的 $v\in{}H$ 使
 
 $$
-\varphi\left(x,y\right)=\left\langle{}x,v\right\rangle,\quad\forall{}x\in{}H.
+\varphi\left(x,y\right)=\left\lang{}x,v\right\rang,\quad\forall{}x\in{}H.
 $$
 
 令 $Cy=v$; 由 $v$ 的唯一性, $C$ 是 $H$ 到自身的映射, 且 $\left\|Cy\right\|=\sup_{\left\|x\right\|=1}\left|\varphi\left(x,y\right)\right|$, 从而
@@ -731,7 +731,7 @@ $\blacksquare$
 接着证 $C$ 的下界估计. 对 $y\in{}H$, 条件 (2) 与 (1) 前的表示式给出
 
 $$
-c\left\|y\right\|^2\le\left|\varphi\left(y,y\right)\right|=\left|\left\langle{}y,Cy\right\rangle\right|\le\left\|y\right\|\left\|Cy\right\|,
+c\left\|y\right\|^2\le\left|\varphi\left(y,y\right)\right|=\left|\left\lang{}y,Cy\right\rang\right|\le\left\|y\right\|\left\|Cy\right\|,
 $$
 
 故当 $y\neq0$ 时 $\left\|Cy\right\|\ge{}c\left\|y\right\|$ (对 $y=0$ 显然成立).
@@ -748,7 +748,7 @@ $$
 
 $\blacksquare$
 
-再证 $C$ 的值域在 $H$ 中稠密. 设 $z\perp{}C\left(H\right)$, 即 $\left\langle{}z,Cy\right\rangle=0$ 对一切 $y$ 成立, 则 $\varphi\left(z,y\right)=0$ 对一切 $y$ 成立. 取 $y=z$ 并用条件 (2):
+再证 $C$ 的值域在 $H$ 中稠密. 设 $z\perp{}C\left(H\right)$, 即 $\left\lang{}z,Cy\right\rang=0$ 对一切 $y$ 成立, 则 $\varphi\left(z,y\right)=0$ 对一切 $y$ 成立. 取 $y=z$ 并用条件 (2):
 
 $$
 c\left\|z\right\|^2\le\left|\varphi\left(z,z\right)\right|=0,
@@ -761,7 +761,7 @@ $\blacksquare$
 最后证 $C$ 是满射. 由上面两段, $C\left(H\right)$ 既闭又稠密, 故 $C\left(H\right)=H$, 即对任意 $f\in{}H^*$, 存在唯一的 $y_f\in{}H$ 使 $Cy_f=v$; 于是对一切 $x\in{}H$,
 
 $$
-\varphi\left(x,y_f\right)=\left\langle{}x,Cy_f\right\rangle=\left\langle{}x,v\right\rangle=f\left(x\right).
+\varphi\left(x,y_f\right)=\left\lang{}x,Cy_f\right\rang=\left\lang{}x,v\right\rang=f\left(x\right).
 $$
 
 $\blacksquare$
