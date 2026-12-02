@@ -14,15 +14,15 @@
 
 > **例 1.1.10 (一致收敛与度量收敛)**
 > 
-> 由例 1.1.6 的讨论可知, $C[a,b]$ 中点列按度量 $d(f,g)=\max_{x\in[a,b]}\left|f(x)-g(x)\right|$ 收敛等价于区间 $[a,b]$ 上的函数列一致收敛.
+> 由例 1.1.6 的讨论可知, $C[a,b]$ 中点列按度量 $d(f,g)=\max_{x\in[a,b]}\lvert{}f(x)-g(x)\rvert$ 收敛等价于区间 $[a,b]$ 上的函数列一致收敛.
 
 > **例 1.1.12 (可测函数等价类空间)**
 > 
-> 对于有限区间 $[a,b]$, 记 $\mathfrak{G}=\{[a,b]\;\text{上几乎处处有限的~Lebesgue~可测函数}\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d(f,g)=\int_{[a,b]}\frac{\left|f(t)-g(t)\right|}{1+\left|f(t)-g(t)\right|}\,\mathrm{d}m(t)$, 这是一个度量, 且 $d(f,g)=0$ 当且仅当 $f\overset{m}=g$.
+> 对于有限区间 $[a,b]$, 记 $\mathfrak{G}=\{[a,b]\;\text{上几乎处处有限的~Lebesgue~可测函数}\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d(f,g)=\int_{[a,b]}\frac{\lvert{}f(t)-g(t)\rvert}{1+\lvert{}f(t)-g(t)\rvert}\,\mathrm{d}m(t)$, 这是一个度量, 且 $d(f,g)=0$ 当且仅当 $f\overset{m}=g$.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 设 $x,y\in{}H$ ($H$ 为内积空间), 则 $\left|\lang{}x,y\rang\right|^2\le\lang{}x,x\rang\lang{}y,y\rang$, 特别地当 $\left\|x\right\|=\left\|y\right\|=1$ 时 $\left|\lang{}x,y\rang\right|\le1$.
+> 设 $x,y\in{}H$ ($H$ 为内积空间), 则 $\lvert\lang{}x,y\rang\rvert^2\le\lang{}x,x\rang\lang{}y,y\rang$, 特别地当 $\lVert{}x\rVert=\lVert{}y\rVert=1$ 时 $\lvert\lang{}x,y\rang\rvert\le1$.
 
 ## 1.1-2 (两个导出的度量及其收敛性一致)
 
@@ -36,7 +36,7 @@ $$
 
 ### 解答 1.1-2
 
-记 $\varphi(t)=\frac{t}{1+t}$, $\psi(t)=\ln(1+t)$ ($t\ge0$). 由函数 $\varphi,\psi$ 的单调与凹性, $\varphi,\psi$ 在 $[0,\infty)$ 上严格递增, $\varphi(0)=\psi(0)=0$, 且二者都是严格凹函数. 由凹函数过原点的次可加性, $\varphi$ 与 $\psi$ 都满足 $f(a+b)\le{}f(a)+f(b)$ ($a,b\ge0$).
+记 $\varphi(t)=\frac{t}{1+t}$, $\psi(t)=\ln(1+t)$ ($t\ge0$). 由函数 $\varphi,\psi$ 的单调与凹性, $\varphi,\psi$ 在 $\left[0,\infty\right)$ 上严格递增, $\varphi(0)=\psi(0)=0$, 且二者都是严格凹函数. 由凹函数过原点的次可加性, $\varphi$ 与 $\psi$ 都满足 $f(a+b)\le{}f(a)+f(b)$ ($a,b\ge0$).
 
 验证 $d'$ 是 $X$ 上的度量. 依据**定义 1.1.1 (度量空间)**, 逐条验证 (i)(ii)(iii).
 
@@ -97,7 +97,7 @@ $\blacksquare$
 设 $X$ 是 $[0,1]$ 上多项式全体. 对于 $P,Q\in{}X$, $P(x)-Q(x)=\sum_{i=0}^{n}a_ix^i$, 令
 
 $$
-d_1(P,Q)=\max_{x\in[0,1]}\left|P(x)-Q(x)\right|,\quad{}d_2(P,Q)=\sum_{i=0}^{n}\left|a_i\right|.
+d_1(P,Q)=\max_{x\in[0,1]}\lvert{}P(x)-Q(x)\rvert,\quad{}d_2(P,Q)=\sum_{i=0}^{n}\lvert{}a_i\rvert.
 $$
 
 证明:
@@ -112,28 +112,28 @@ $$
 
 (i) $d_1$ 是 $X$ 上的度量. 依据**定义 1.1.1 (度量空间)** 逐条验证.
 
-(i) 对任意 $x\in[0,1]$, $\left|P(x)-Q(x)\right|\ge0$, 故 $d_1(P,Q)=\max_{x\in[0,1]}\left|P(x)-Q(x)\right|\ge0$. 且 $d_1(P,Q)=0$ 当且仅当 $\max_{x\in[0,1]}\left|P(x)-Q(x)\right|=0$, 当且仅当 $\left|P(x)-Q(x)\right|=0$ 对一切 $x\in[0,1]$ 成立, 当且仅当 $P(x)\equiv{}Q(x)$, 即 $P=Q$. 非负性与正定性成立.
+(i) 对任意 $x\in[0,1]$, $\lvert{}P(x)-Q(x)\rvert\ge0$, 故 $d_1(P,Q)=\max_{x\in[0,1]}\lvert{}P(x)-Q(x)\rvert\ge0$. 且 $d_1(P,Q)=0$ 当且仅当 $\max_{x\in[0,1]}\lvert{}P(x)-Q(x)\rvert=0$, 当且仅当 $\lvert{}P(x)-Q(x)\rvert=0$ 对一切 $x\in[0,1]$ 成立, 当且仅当 $P(x)\equiv{}Q(x)$, 即 $P=Q$. 非负性与正定性成立.
 
-(ii) 由 $\left|P(x)-Q(x)\right|=\left|Q(x)-P(x)\right|$ 对任意 $x$ 成立, $d_1(P,Q)=d_1(Q,P)$. 对称性成立.
+(ii) 由 $\lvert{}P(x)-Q(x)\rvert=\lvert{}Q(x)-P(x)\rvert$ 对任意 $x$ 成立, $d_1(P,Q)=d_1(Q,P)$. 对称性成立.
 
 (iii) 对任意 $R\in{}X$ 与 $x\in[0,1]$, 由实数绝对值的三角不等式,
 
 $$
-\left|P(x)-Q(x)\right|\le\left|P(x)-R(x)\right|+\left|R(x)-Q(x)\right|\le{}d_1(P,R)+d_1(R,Q).
+\lvert{}P(x)-Q(x)\rvert\le\lvert{}P(x)-R(x)\rvert+\lvert{}R(x)-Q(x)\rvert\le{}d_1(P,R)+d_1(R,Q).
 $$
 
 该不等式右端与 $x$ 无关, 故对左端关于 $x\in[0,1]$ 取最大值, 得 $d_1(P,Q)\le{}d_1(P,R)+d_1(R,Q)$. 三角不等式成立. 故 $d_1$ 是 $X$ 上的度量.
 
 (i) $d_2$ 是 $X$ 上的度量. 同样依据**定义 1.1.1 (度量空间)** 逐条验证.
 
-(i) 由 $\left|a_i\right|\ge0$ ($\forall{}i$), $d_2(P,Q)=\sum_{i=0}^{n}\left|a_i\right|\ge0$. 且 $d_2(P,Q)=0$ 当且仅当 $\sum_{i=0}^{n}\left|a_i\right|=0$, 当且仅当 $a_i=0$ ($\forall{}i$), 当且仅当 $P-Q\equiv0$, 即 $P=Q$. 非负性与正定性成立.
+(i) 由 $\lvert{}a_i\rvert\ge0$ ($\forall{}i$), $d_2(P,Q)=\sum_{i=0}^{n}\lvert{}a_i\rvert\ge0$. 且 $d_2(P,Q)=0$ 当且仅当 $\sum_{i=0}^{n}\lvert{}a_i\rvert=0$, 当且仅当 $a_i=0$ ($\forall{}i$), 当且仅当 $P-Q\equiv0$, 即 $P=Q$. 非负性与正定性成立.
 
-(ii) 若 $P-Q=\sum_{i=0}^{n}a_ix^i$, 则 $Q-P=\sum_{i=0}^{n}(-a_i)x^i$, 由 $\left|-a_i\right|=\left|a_i\right|$ 得 $d_2(P,Q)=\sum_{i=0}^{n}\left|a_i\right|=\sum_{i=0}^{n}\left|-a_i\right|=d_2(Q,P)$. 对称性成立.
+(ii) 若 $P-Q=\sum_{i=0}^{n}a_ix^i$, 则 $Q-P=\sum_{i=0}^{n}(-a_i)x^i$, 由 $\lvert-a_i\rvert=\lvert{}a_i\rvert$ 得 $d_2(P,Q)=\sum_{i=0}^{n}\lvert{}a_i\rvert=\sum_{i=0}^{n}\lvert-a_i\rvert=d_2(Q,P)$. 对称性成立.
 
-(iii) 设 $P-R=\sum_{i=0}^{n}a_ix^i$, $R-Q=\sum_{i=0}^{n}b_ix^i$, 则 $P-Q=(P-R)+(R-Q)=\sum_{i=0}^{n}(a_i+b_i)x^i$. 由实数绝对值的三角不等式, $\left|a_i+b_i\right|\le\left|a_i\right|+\left|b_i\right|$ 对每个 $i$ 成立, 对 $i$ 求和得
+(iii) 设 $P-R=\sum_{i=0}^{n}a_ix^i$, $R-Q=\sum_{i=0}^{n}b_ix^i$, 则 $P-Q=(P-R)+(R-Q)=\sum_{i=0}^{n}(a_i+b_i)x^i$. 由实数绝对值的三角不等式, $\lvert{}a_i+b_i\rvert\le\lvert{}a_i\rvert+\lvert{}b_i\rvert$ 对每个 $i$ 成立, 对 $i$ 求和得
 
 $$
-d_2(P,Q)=\sum_{i=0}^{n}\left|a_i+b_i\right|\le\sum_{i=0}^{n}\left|a_i\right|+\sum_{i=0}^{n}\left|b_i\right|=d_2(P,R)+d_2(R,Q).
+d_2(P,Q)=\sum_{i=0}^{n}\lvert{}a_i+b_i\rvert\le\sum_{i=0}^{n}\lvert{}a_i\rvert+\sum_{i=0}^{n}\lvert{}b_i\rvert=d_2(P,R)+d_2(R,Q).
 $$
 
 三角不等式成立. 故 $d_2$ 也是 $X$ 上的度量.
@@ -143,20 +143,20 @@ $\blacksquare$
 (ii) 按 $d_1$ 收敛等价于在 $[0,1]$ 上一致收敛. 依据**定义 1.1.2 (极限)** 与 $d_1$ 的定义,
 
 $$
-P_k\overset{d_1}\to{}P\Leftrightarrow{}d_1(P_k,P)=\max_{x\in[0,1]}\left|P_k(x)-P(x)\right|\to0.
+P_k\overset{d_1}\to{}P\Leftrightarrow{}d_1(P_k,P)=\max_{x\in[0,1]}\lvert{}P_k(x)-P(x)\rvert\to0.
 $$
 
-而 $\max_{x\in[0,1]}\left|P_k(x)-P(x)\right|\to0$ 正是函数列 $\{P_k\}$ 在 $[0,1]$ 上一致收敛于 $P$ 的定义. 由**例 1.1.10 (一致收敛与度量收敛)**, $C[a,b]$ 中点列按最大模范量收敛等价于在 $[a,b]$ 上一致收敛; 多项式空间 $X\subset{}C[0,1]$ 作为子空间继承这一对应. 故按 $d_1$ 收敛等价于在 $[0,1]$ 上一致收敛于某一多项式.
+而 $\max_{x\in[0,1]}\lvert{}P_k(x)-P(x)\rvert\to0$ 正是函数列 $\{P_k\}$ 在 $[0,1]$ 上一致收敛于 $P$ 的定义. 由**例 1.1.10 (一致收敛与度量收敛)**, $C[a,b]$ 中点列按最大模范量收敛等价于在 $[a,b]$ 上一致收敛; 多项式空间 $X\subset{}C[0,1]$ 作为子空间继承这一对应. 故按 $d_1$ 收敛等价于在 $[0,1]$ 上一致收敛于某一多项式.
 
 $\blacksquare$
 
-(iii) 按 $d_2$ 收敛推出按 $d_1$ 收敛. 设 $P_k\overset{d_2}\to{}Q$, 记 $P_k-Q=\sum_{i=0}^{n_k}a_i^{(k)}x^i$, 则 $d_2(P_k,Q)=\sum_{i=0}^{n_k}\left|a_i^{(k)}\right|\to0$. 对任意 $x\in[0,1]$, 有 $0\le{}x^i\le1$ 对每个 $i$ 成立, 由实数绝对值的三角不等式,
+(iii) 按 $d_2$ 收敛推出按 $d_1$ 收敛. 设 $P_k\overset{d_2}\to{}Q$, 记 $P_k-Q=\sum_{i=0}^{n_k}a_i^{(k)}x^i$, 则 $d_2(P_k,Q)=\sum_{i=0}^{n_k}\lvert{}a_i^{(k)}\rvert\to0$. 对任意 $x\in[0,1]$, 有 $0\le{}x^i\le1$ 对每个 $i$ 成立, 由实数绝对值的三角不等式,
 
 $$
-\left|P_k(x)-Q(x)\right|=\left|\sum_{i=0}^{n_k}a_i^{(k)}x^i\right|\le\sum_{i=0}^{n_k}\left|a_i^{(k)}\right|x^i\le\sum_{i=0}^{n_k}\left|a_i^{(k)}\right|=d_2(P_k,Q).
+\lvert{}P_k(x)-Q(x)\rvert=\lvert\sum_{i=0}^{n_k}a_i^{(k)}x^i\rvert\le\sum_{i=0}^{n_k}\lvert{}a_i^{(k)}\rvert{}x^i\le\sum_{i=0}^{n_k}\lvert{}a_i^{(k)}\rvert=d_2(P_k,Q).
 $$
 
-上式对一切 $x\in[0,1]$ 一致成立且右端趋于 $0$, 故 $d_1(P_k,Q)=\max_{x\in[0,1]}\left|P_k(x)-Q(x)\right|\to0$, 即 $P_k\overset{d_1}\to{}Q$.
+上式对一切 $x\in[0,1]$ 一致成立且右端趋于 $0$, 故 $d_1(P_k,Q)=\max_{x\in[0,1]}\lvert{}P_k(x)-Q(x)\rvert\to0$, 即 $P_k\overset{d_1}\to{}Q$.
 
 (iii) 反之不真. 取 $P_k(x)=x^k(1-x)^k$. 由二项式定理,
 
@@ -164,13 +164,13 @@ $$
 P_k(x)=x^k\sum_{j=0}^{k}\binom{k}{j}(-x)^j=\sum_{j=0}^{k}\binom{k}{j}(-1)^jx^{k+j}.
 $$
 
-一方面, $x(1-x)=\frac14-(x-\frac12)^2\le\frac14$, 等号在 $x=\frac12$ 处成立, 故 $\max_{x\in[0,1]}x(1-x)=\frac14$; 又 $u\mapsto{}u^k$ 在 $[0,\infty)$ 上严格递增 (幂函数的单调性), 所以
+一方面, $x(1-x)=\frac14-(x-\frac12)^2\le\frac14$, 等号在 $x=\frac12$ 处成立, 故 $\max_{x\in[0,1]}x(1-x)=\frac14$; 又 $u\mapsto{}u^k$ 在 $\left[0,\infty\right)$ 上严格递增 (幂函数的单调性), 所以
 
 $$
 d_1(P_k,0)=\max_{x\in[0,1]}[x(1-x)]^k=(\max_{x\in[0,1]}x(1-x))^k=(\frac14)^k\to0.
 $$
 
-另一方面, $d_2(P_k,0)=\sum_{j=0}^{k}\left|\binom{k}{j}(-1)^j\right|=\sum_{j=0}^{k}\binom{k}{j}=2^k\to\infty$, 不趋于 $0$. 故存在多项式列 $\{P_k\}$ 使 $d_1(P_k,0)\to0$ 而 $d_2(P_k,0)\not\to0$, 反之不真.
+另一方面, $d_2(P_k,0)=\sum_{j=0}^{k}\lvert\binom{k}{j}(-1)^j\rvert=\sum_{j=0}^{k}\binom{k}{j}=2^k\to\infty$, 不趋于 $0$. 故存在多项式列 $\{P_k\}$ 使 $d_1(P_k,0)\to0$ 而 $d_2(P_k,0)\not\to0$, 反之不真.
 
 $\blacksquare$
 
@@ -181,7 +181,7 @@ $\blacksquare$
 对 $0<{}p<1$, 记 $\mathcal{L}^p[0,1]$ 是区间 $[a,b]$ 上 Lebesgue 可测且 $p$ 次可积的函数全体. 令
 
 $$
-d(f,g)=\int_0^1\left|f(t)-g(t)\right|^p\,\mathrm{d}t.
+d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t.
 $$
 
 证明:
@@ -194,32 +194,32 @@ $$
 
 ### 解答 1.1-5
 
-(i) 对 $a,b>0$, 证明 $(a+b)^p\le{}a^p+b^p$. 令 $f(t)=t^p$ ($t\ge0$). 由 $0<{}p<1$, $(t^p)''=p(p-1)t^{p-2}<0$ ($t>0$), 且 $f(0)=0$, 故 $f$ 是 $[0,\infty)$ 上的凹函数 (幂函数的单调性). 由凹函数过原点的次可加性, $f(a+b)\le{}f(a)+f(b)$, 即 $(a+b)^p\le{}a^p+b^p$ 对 $a,b\ge0$ 成立, 特别对 $a,b>0$ 成立.
+(i) 对 $a,b>0$, 证明 $(a+b)^p\le{}a^p+b^p$. 令 $f(t)=t^p$ ($t\ge0$). 由 $0<{}p<1$, $(t^p)''=p(p-1)t^{p-2}<0$ ($t>0$), 且 $f(0)=0$, 故 $f$ 是 $\left[0,\infty\right)$ 上的凹函数 (幂函数的单调性). 由凹函数过原点的次可加性, $f(a+b)\le{}f(a)+f(b)$, 即 $(a+b)^p\le{}a^p+b^p$ 对 $a,b\ge0$ 成立, 特别对 $a,b>0$ 成立.
 
 $\blacksquare$
 
 (ii) 验证 $d$ 是伪度量. 依据**定义 1.1.1 (度量空间)**, 验证非负性, (ii) 对称性与 (iii) 三角不等式 (不要求 (i) 中的正定性).
 
-非负性: 对任意 $f,g$, 逐点有 $\left|f(t)-g(t)\right|^p\ge0$, 故 $d(f,g)=\int_0^1\left|f(t)-g(t)\right|^p\,\mathrm{d}t\ge0$.
+非负性: 对任意 $f,g$, 逐点有 $\lvert{}f(t)-g(t)\rvert^p\ge0$, 故 $d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t\ge0$.
 
-(ii) 对称性: 逐点有 $\left|f(t)-g(t)\right|=\left|g(t)-f(t)\right|$, 故 $\left|f(t)-g(t)\right|^p=\left|g(t)-f(t)\right|^p$, 积分得 $d(f,g)=d(g,f)$.
+(ii) 对称性: 逐点有 $\lvert{}f(t)-g(t)\rvert=\lvert{}g(t)-f(t)\rvert$, 故 $\lvert{}f(t)-g(t)\rvert^p=\lvert{}g(t)-f(t)\rvert^p$, 积分得 $d(f,g)=d(g,f)$.
 
-(iii) 三角不等式: 对任意第三个可测函数 $h$ 与每个 $t$, 由实数绝对值的三角不等式, $\left|f(t)-g(t)\right|\le\left|f(t)-h(t)\right|+\left|h(t)-g(t)\right|$. 因 $u\mapsto{}u^p$ 在 $[0,\infty)$ 上严格递增 (幂函数的单调性), 两端取 $p$ 次幂得
-
-$$
-\left|f(t)-g(t)\right|^p\le(\left|f(t)-h(t)\right|+\left|h(t)-g(t)\right|)^p.
-$$
-
-对右端用已证的 (i), 取 $a=\left|f(t)-h(t)\right|$, $b=\left|h(t)-g(t)\right|$, 得
+(iii) 三角不等式: 对任意第三个可测函数 $h$ 与每个 $t$, 由实数绝对值的三角不等式, $\lvert{}f(t)-g(t)\rvert\le\lvert{}f(t)-h(t)\rvert+\lvert{}h(t)-g(t)\rvert$. 因 $u\mapsto{}u^p$ 在 $\left[0,\infty\right)$ 上严格递增 (幂函数的单调性), 两端取 $p$ 次幂得
 
 $$
-(\left|f(t)-h(t)\right|+\left|h(t)-g(t)\right|)^p\le\left|f(t)-h(t)\right|^p+\left|h(t)-g(t)\right|^p.
+\lvert{}f(t)-g(t)\rvert^p\le(\lvert{}f(t)-h(t)\rvert+\lvert{}h(t)-g(t)\rvert)^p.
 $$
 
-两式合并得逐点不等式 $\left|f(t)-g(t)\right|^p\le\left|f(t)-h(t)\right|^p+\left|h(t)-g(t)\right|^p$, 对 $t$ 在 $[0,1]$ 上积分即得
+对右端用已证的 (i), 取 $a=\lvert{}f(t)-h(t)\rvert$, $b=\lvert{}h(t)-g(t)\rvert$, 得
 
 $$
-d(f,g)\le\int_0^1\left|f(t)-h(t)\right|^p\,\mathrm{d}t+\int_0^1\left|h(t)-g(t)\right|^p\,\mathrm{d}t=d(f,h)+d(h,g).
+(\lvert{}f(t)-h(t)\rvert+\lvert{}h(t)-g(t)\rvert)^p\le\lvert{}f(t)-h(t)\rvert^p+\lvert{}h(t)-g(t)\rvert^p.
+$$
+
+两式合并得逐点不等式 $\lvert{}f(t)-g(t)\rvert^p\le\lvert{}f(t)-h(t)\rvert^p+\lvert{}h(t)-g(t)\rvert^p$, 对 $t$ 在 $[0,1]$ 上积分即得
+
+$$
+d(f,g)\le\int_0^1\lvert{}f(t)-h(t)\rvert^p\,\mathrm{d}t+\int_0^1\lvert{}h(t)-g(t)\rvert^p\,\mathrm{d}t=d(f,h)+d(h,g).
 $$
 
 (iii) 成立. 综上, $d$ 是非负的且满足 (ii)(iii), 即 $d$ 是伪度量.
@@ -229,10 +229,10 @@ $\blacksquare$
 (iii) 商空间 $(L^p[a,b],d)$ 是度量空间. 由 (ii), 非负性, 对称性与三角不等式在商空间 $L^p[a,b]=\mathcal{L}^p[a,b]/\sim$ 上仍然成立, 依据**定义 1.1.1 (度量空间)** 只需再验证正定性. 对等价类 $[f],[g]$,
 
 $$
-d([f],[g])=0\Leftrightarrow\int_0^1\left|f(t)-g(t)\right|^p\,\mathrm{d}t=0.
+d([f],[g])=0\Leftrightarrow\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t=0.
 $$
 
-因被积函数 $\left|f(t)-g(t)\right|^p\ge0$ 且可测, 由非负可测函数积分为零的充要条件, 上式当且仅当 $\left|f(t)-g(t)\right|^p=0$ 几乎处处成立, 当且仅当 $f(t)=g(t)$ 几乎处处成立, 即 $f\overset{m}=g$, 亦即 $f\sim{}g$, 故 $[f]=[g]$. 这一"几乎处处相等作商, $d=0$ 当且仅当等价"的构造与**例 1.1.12 (可测函数等价类空间)** 相同. 于是正定性成立, $(L^p[a,b],d)$ 是度量空间.
+因被积函数 $\lvert{}f(t)-g(t)\rvert^p\ge0$ 且可测, 由非负可测函数积分为零的充要条件, 上式当且仅当 $\lvert{}f(t)-g(t)\rvert^p=0$ 几乎处处成立, 当且仅当 $f(t)=g(t)$ 几乎处处成立, 即 $f\overset{m}=g$, 亦即 $f\sim{}g$, 故 $[f]=[g]$. 这一"几乎处处相等作商, $d=0$ 当且仅当等价"的构造与**例 1.1.12 (可测函数等价类空间)** 相同. 于是正定性成立, $(L^p[a,b],d)$ 是度量空间.
 
 $\blacksquare$
 
@@ -258,7 +258,7 @@ $$
 
 ### 解答 1.1-7
 
-其中 $\rho(x,y)=\left\|x-y\right\|$ 即**例 1.1.2 ($n$ 维 Euclid 空间)** 中的 Euclid 距离.
+其中 $\rho(x,y)=\lVert{}x-y\rVert$ 即**例 1.1.2 ($n$ 维 Euclid 空间)** 中的 Euclid 距离.
 
 (i) 计算 $d((1,0,0),(x_1,x_2,0))$. 设 $\theta$ 为两点在赤道大圆上的中心角. 两点都是单位向量且都在赤道平面 $x_3=0$ 上, 由单位向量内积与夹角,
 
@@ -276,10 +276,10 @@ $$
 
 $\blacksquare$
 
-(ii) 证明 $\rho(x,y)\le{}d(x,y)\le\frac{\pi}{2}\rho(x,y)$. 设 $\theta=d(x,y)\in[0,\pi]$ 为 $x,y$ 的中心角. 由 $\left\|x\right\|=\left\|y\right\|=1$ 及 $x\cdot{}y=\cos\theta$ (单位向量内积与夹角),
+(ii) 证明 $\rho(x,y)\le{}d(x,y)\le\frac{\pi}{2}\rho(x,y)$. 设 $\theta=d(x,y)\in[0,\pi]$ 为 $x,y$ 的中心角. 由 $\lVert{}x\rVert=\lVert{}y\rVert=1$ 及 $x\cdot{}y=\cos\theta$ (单位向量内积与夹角),
 
 $$
-\rho(x,y)^2=\left\|x-y\right\|^2=\left\|x\right\|^2+\left\|y\right\|^2-2x\cdot{}y=2(1-\cos\theta)=4\sin^2\frac{\theta}{2},
+\rho(x,y)^2=\lVert{}x-y\rVert^2=\lVert{}x\rVert^2+\lVert{}y\rVert^2-2x\cdot{}y=2(1-\cos\theta)=4\sin^2\frac{\theta}{2},
 $$
 
 故 $\rho(x,y)=2\sin\frac{\theta}{2}$ (因 $\frac{\theta}{2}\in[0,\frac{\pi}{2}]$, $\sin\frac{\theta}{2}\ge0$).
@@ -306,7 +306,7 @@ $\blacksquare$
 
 若 $\alpha+\beta\ge\pi$, 则 $\gamma\le\pi\le\alpha+\beta$, 即 $d(x,z)\le{}d(x,y)+d(y,z)$, 三角不等式成立.
 
-若 $\alpha+\beta<\pi$, 将 $x,z$ 沿 $y$ 的方向作正交分解: 由 $\left\|x\right\|=\left\|y\right\|=\left\|z\right\|=1$, 存在单位向量 $u,v\perp{}y$ 使得
+若 $\alpha+\beta<\pi$, 将 $x,z$ 沿 $y$ 的方向作正交分解: 由 $\lVert{}x\rVert=\lVert{}y\rVert=\lVert{}z\rVert=1$, 存在单位向量 $u,v\perp{}y$ 使得
 
 $$
 x=\cos\alpha\,y+\sin\alpha\,u,\quad{}z=\cos\beta\,y+\sin\beta\,v.
@@ -318,7 +318,7 @@ $$
 \cos\gamma=x\cdot{}z=\cos\alpha\cos\beta+\sin\alpha\sin\beta\,(u\cdot{}v).
 $$
 
-由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 及 $\left\|u\right\|=\left\|v\right\|=1$, $\left|u\cdot{}v\right|\le1$, 故 $u\cdot{}v\ge-1$, 代入上式得
+由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 及 $\lVert{}u\rVert=\lVert{}v\rVert=1$, $\lvert{}u\cdot{}v\rvert\le1$, 故 $u\cdot{}v\ge-1$, 代入上式得
 
 $$
 \cos\gamma\ge\cos\alpha\cos\beta-\sin\alpha\sin\beta=\cos(\alpha+\beta).
