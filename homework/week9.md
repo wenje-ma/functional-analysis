@@ -14,11 +14,11 @@
 
 > **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
-> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\|f\|=\|f_0\|$.
+> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\left\|f\right\|=\left\|f_0\right\|$.
 
 > **推论 2.3.4 (闭线性子空间与点的分离)**
 > 
-> 设 $M$ 是赋范线性空间 $(X,\|\cdot\|)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^*$ 使得 $\|f\|=1$, $f(M)=0$, $f(x)=d(x,M)$.
+> 设 $M$ 是赋范线性空间 $(X,\left\|\cdot\right\|)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^*$ 使得 $\left\|f\right\|=1$, $f(M)=0$, $f(x)=d(x,M)$.
 
 > **定义 2.4.1 (凸集)**
 > 
@@ -54,11 +54,11 @@
 
 > **注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**
 > 
-> 设 $(X,\mathcal{R})$ 是一个可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对赋范线性空间 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的一个连续线性泛函 $\psi$, 都存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使得 $\psi(f)=\int_Xf(x)g(x)\,\mathrm{d}\mu(x)$, $\forall{}f\in{}L^p(X,\mu)$, 且此时 $\|\psi\|=\|g\|_q$.
+> 设 $(X,\mathcal{R})$ 是一个可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对赋范线性空间 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的一个连续线性泛函 $\psi$, 都存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使得 $\psi(f)=\int_Xf(x)g(x)\,\mathrm{d}\mu(x)$, $\forall{}f\in{}L^p(X,\mu)$, 且此时 $\left\|\psi\right\|=\left\|g\right\|_q$.
 
 > **定理 2.5.2 (Riesz 表示定理)**
 > 
-> 设 $X$ 是紧度量空间. 对实 (复) 连续函数空间 $C(X)$ 上的一个连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,\mathrm{d}\mu(t)$, $\forall{}x\in{}C(X)$, 并且 $\|f\|=|\mu|(X)$, 这里 $|\mu|$ 是 $\mu$ 的全变差测度.
+> 设 $X$ 是紧度量空间. 对实 (复) 连续函数空间 $C(X)$ 上的一个连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,\mathrm{d}\mu(t)$, $\forall{}x\in{}C(X)$, 并且 $\left\|f\right\|=\left|\mu\right|(X)$, 这里 $\left|\mu\right|$ 是 $\mu$ 的全变差测度.
 
 > **例 2.5.2 (自反空间的对偶空间自反)**
 > 
@@ -66,7 +66,7 @@
 
 > **定理 2.5.3 (典则映射的保范性)**
 > 
-> 设 $X$ 是赋范线性空间, 则典范映射 $J:x\mapsto{}x^{**}$ 一定是从 $X$ 到 $X^{**}$ 的保范的线性算子, 即 (i) $(\alpha{}x+\beta{}y)^{**}=\alpha{}x^{**}+\beta{}y^{**}$; (ii) $\|x^{**}\|=\|x\|$.
+> 设 $X$ 是赋范线性空间, 则典范映射 $J:x\mapsto{}x^{**}$ 一定是从 $X$ 到 $X^{**}$ 的保范的线性算子, 即 (i) $(\alpha{}x+\beta{}y)^{**}=\alpha{}x^{**}+\beta{}y^{**}$; (ii) $\left\|x^{**}\right\|=\left\|x\right\|$.
 
 > **定义 3.1.1 (疏朗集)**
 > 
@@ -242,7 +242,7 @@ $\blacksquare$
 
 ## 2.4-9 (均衡凸开集与凸集的分离)
 
-设集合 $A$ 是复赋范线性空间 $V$ 中的一个均衡凸开集, $B$ 是一个和 $A$ 不相交的非空凸子集. 证明: 存在一个复线性泛函 $f$ 和 $c>0$, 使得在 $A$ 上 $|f(x)|<{c}$, 在 $B$ 上 $|f(x)|\ge{}c$.
+设集合 $A$ 是复赋范线性空间 $V$ 中的一个均衡凸开集, $B$ 是一个和 $A$ 不相交的非空凸子集. 证明: 存在一个复线性泛函 $f$ 和 $c>0$, 使得在 $A$ 上 $\left|f(x)\right|<{c}$, 在 $B$ 上 $\left|f(x)\right|\ge{}c$.
 
 ### 解答 2.4-9
 
@@ -260,10 +260,10 @@ $$
 \sup_{x\in{}A}\operatorname{Re}f(x)\le\inf_{y\in{}B}\operatorname{Re}f(y)=:c.
 $$
 
-记 $s=\sup_{x\in{}A}\operatorname{Re}f(x)$. 因 $A$ 均衡, 对 $x\in{}A$ 与 $|\lambda|=1$ 有 $\lambda{}x\in{}A$, 故
+记 $s=\sup_{x\in{}A}\operatorname{Re}f(x)$. 因 $A$ 均衡, 对 $x\in{}A$ 与 $\left|\lambda\right|=1$ 有 $\lambda{}x\in{}A$, 故
 
 $$
-|f(x)|=\sup_{|\lambda|=1}\operatorname{Re}(\lambda{}f(x))=\sup_{|\lambda|=1}\operatorname{Re}f(\lambda{}x)\le{}s,
+\left|f(x)\right|=\sup_{\left|\lambda\right|=1}\operatorname{Re}(\lambda{}f(x))=\sup_{\left|\lambda\right|=1}\operatorname{Re}f(\lambda{}x)\le{}s,
 $$
 
 从而 $0\le{}s\le{}c$, 即 $\operatorname{Re}f$ 在 $A$ 的内点 $\lambda{}x$ 处取到上确界 $s=c$. 于是对任意 $u\in{}V$ 与充分小的 $t>0$, 有 $\lambda{}x\pm{}tu\in{}A$,
@@ -275,7 +275,7 @@ $$
 而左端总不超过 $s$, 故 $\operatorname{Re}f(u)=0$; 由 $u$ 任意得 $\operatorname{Re}f=0$, 从而 $\operatorname{Im}f(u)=-\operatorname{Re}f(\mathrm{i}u)=0$, 即 $f=0$, 与 $f\ne0$ 矛盾. 故
 
 $$
-|f(x)|<{c},\quad\forall{}x\in{}A.
+\left|f(x)\right|<{c},\quad\forall{}x\in{}A.
 $$
 
 $\blacksquare$
@@ -283,7 +283,7 @@ $\blacksquare$
 最后, 对 $y\in{}B$ 有
 
 $$
-|f(y)|\ge\operatorname{Re}f(y)\ge{}c.
+\left|f(y)\right|\ge\operatorname{Re}f(y)\ge{}c.
 $$
 
 $\blacksquare$
@@ -295,7 +295,7 @@ $\blacksquare$
 (i) 证明: 若 $M$ 是闭的, 则对任意 $x\notin{}M$, 我们有
 
 $$
-d(x,M)=\sup_{f\in{}X^*,\|f\|=1}(f(x)-\sup_{z\in{}M}f(z)).
+d(x,M)=\sup_{f\in{}X^*,\left\|f\right\|=1}(f(x)-\sup_{z\in{}M}f(z)).
 $$
 
 (ii) 当 $M$ 不是闭的时候, (i) 的结论是否成立? 考虑
@@ -310,10 +310,10 @@ $$
 
 (i) 设 $M$ 非空闭凸, $x\notin{}M$, $\delta=d(x,M)>0$. 记上式右端为 $s$.
 
-先证 $s\le\delta$. 任给 $f\in{}X^*$, $\|f\|=1$ 与 $z\in{}M$, 有
+先证 $s\le\delta$. 任给 $f\in{}X^*$, $\left\|f\right\|=1$ 与 $z\in{}M$, 有
 
 $$
-f(x)-f(z)\le\|f\|\|x-z\|=\|x-z\|,
+f(x)-f(z)\le\left\|f\right\|\left\|x-z\right\|=\left\|x-z\right\|,
 $$
 
 对 $z\in{}M$ 取下确界得 $f(x)-\sup_{z\in{}M}f(z)\le\delta$, 再对 $f$ 取上确界得 $s\le\delta$.
@@ -323,25 +323,25 @@ $\blacksquare$
 再证 $s\ge\delta$. 令 $C=M-x=\{z-x:z\in{}M\}$, 它是 $X$ 中的闭凸集, 且 $d(0,C)=\delta$; 于是开球 $B(0,\delta)$ 与 $C$ 不交. 由**定理 2.4.1 (凸集分离定理)**, 存在非零的 $f\in{}X^*$, 使
 
 $$
-\sup_{\|u\|<\delta}f(u)\le\inf_{c\in{}C}f(c).
+\sup_{\left\|u\right\|<\delta}f(u)\le\inf_{c\in{}C}f(c).
 $$
 
-左端等于 $\delta\|f\|$, 故
+左端等于 $\delta\left\|f\right\|$, 故
 
 $$
-\delta\|f\|\le\inf_{z\in{}M}(f(z)-f(x)),
+\delta\left\|f\right\|\le\inf_{z\in{}M}(f(z)-f(x)),
 $$
 
 即对一切 $z\in{}M$,
 
 $$
-f(z)-f(x)\ge\delta\|f\|.
+f(z)-f(x)\ge\delta\left\|f\right\|.
 $$
 
-令 $g=-f/\|f\|$, 则 $\|g\|=1$, 且对 $z\in{}M$,
+令 $g=-f/\left\|f\right\|$, 则 $\left\|g\right\|=1$, 且对 $z\in{}M$,
 
 $$
-g(x)-g(z)=\frac{f(z)-f(x)}{\|f\|}\ge\delta,
+g(x)-g(z)=\frac{f(z)-f(x)}{\left\|f\right\|}\ge\delta,
 $$
 
 对 $z\in{}M$ 取下确界得 $g(x)-\sup_{z\in{}M}g(z)\ge\delta$, 再对 $f$ 取上确界得 $s\ge\delta$.
@@ -362,7 +362,7 @@ $$
 \sup_{z\in{}E}f(z)=+\infty,\quad\forall{}f\ne0.
 $$
 
-因此对每个 $f\in(l^2)^*$, $\|f\|=1$, 都有
+因此对每个 $f\in(l^2)^*$, $\left\|f\right\|=1$, 都有
 
 $$
 f(0)-\sup_{z\in{}E}f(z)=-\infty,
@@ -380,14 +380,14 @@ $$
 F(f)=\int_{\mathbb{R}}f(t)\beta(t)\,\mathrm{d}t,\quad\forall{}f\in{}L^p(\mathbb{R}),
 $$
 
-并且 $\|F\|=\|\beta\|_q$. 从而映射 $F\mapsto\beta$ 是 $L^p(\mathbb{R})^*$ 到 $L^q(\mathbb{R})$ 的保范线性同构, 即在这个意义下 $L^p(\mathbb{R})^*=L^q(\mathbb{R})$.
+并且 $\left\|F\right\|=\left\|\beta\right\|_q$. 从而映射 $F\mapsto\beta$ 是 $L^p(\mathbb{R})^*$ 到 $L^q(\mathbb{R})$ 的保范线性同构, 即在这个意义下 $L^p(\mathbb{R})^*=L^q(\mathbb{R})$.
 
 ### 解答 2.5-1
 
 Lebesgue 测度是 $\mathbb{R}$ 上的 $\sigma$-有限测度, 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**, 存在唯一的 $\beta\in{}L^q(\mathbb{R})$ 使上式成立, 且
 
 $$
-\|F\|=\|\beta\|_q.
+\left\|F\right\|=\left\|\beta\right\|_q.
 $$
 
 $\blacksquare$
@@ -413,7 +413,7 @@ $\blacksquare$
 设 $S$ 是区间 $[0,1]$ 上几乎处处有限可测函数的全体组成的线性空间, 如果对于任意的 $f,g\in{}S$, 定义度量
 
 $$
-d(f,g)=\int_0^1\frac{|f(t)-g(t)|}{1+|f(t)-g(t)|}\,\mathrm{d}t.
+d(f,g)=\int_0^1\frac{\left|f(t)-g(t)\right|}{1+\left|f(t)-g(t)\right|}\,\mathrm{d}t.
 $$
 
 证明:
@@ -427,13 +427,13 @@ $$
 (i) 设 $f\in{}S$, $n\ge1$, 令
 
 $$
-f_n=f\chi_{\{|f|\le{}n\}}.
+f_n=f\chi_{\{\left|f\right|\le{}n\}}.
 $$
 
-则 $|f_n|\le{}n$ 且 $f_n$ 可测, 故 $f_n\in{}L^1[0,1]$. 因 $f$ 几乎处处有限, $|f-f_n|\to0$ 几乎处处成立; 又
+则 $\left|f_n\right|\le{}n$ 且 $f_n$ 可测, 故 $f_n\in{}L^1[0,1]$. 因 $f$ 几乎处处有限, $\left|f-f_n\right|\to0$ 几乎处处成立; 又
 
 $$
-\frac{|f-f_n|}{1+|f-f_n|}\le\chi_{\{|f|>{n}\}},
+\frac{\left|f-f_n\right|}{1+\left|f-f_n\right|}\le\chi_{\{\left|f\right|>{n}\}},
 $$
 
 由控制收敛定理得 $d(f,f_n)\to0$. 故每个 $f\in{}S$ 都是 $L^1[0,1]$ 中一列元素的 $d$-极限, 即 $L^1[0,1]$ 在 $(S,d)$ 中稠密.
@@ -443,10 +443,10 @@ $\blacksquare$
 (ii) 示性函数. 设 $\Lambda$ 是 $(S,d)$ 上的连续线性泛函. 由 $\Lambda$ 在 $0$ 处连续, 对于任意的 $\varepsilon>0$, 存在 $\delta>0$, 使
 
 $$
-d(g,0)<\deltaarrow|\Lambda{}g|\le1.
+d(g,0)<\delta\Rightarrow\left|\Lambda{}g\right|\le1.
 $$
 
-这里取 $\varepsilon=1$. 设 $A\subset[0,1]$ 可测, $m(A)<\delta$, $c$ 是常数. 取 $g=c\chi_A$, 因 $d(c\chi_A,0)<\delta$, 则 $|\Lambda(c\chi_A)|\le1$. 但线性有 $\Lambda(c\chi_A)=c\Lambda(\chi_A)$, 对任意的 $c$ 都有上界 $1$ 只能 $\Lambda(\chi_A)=0$.
+这里取 $\varepsilon=1$. 设 $A\subset[0,1]$ 可测, $m(A)<\delta$, $c$ 是常数. 取 $g=c\chi_A$, 因 $d(c\chi_A,0)<\delta$, 则 $\left|\Lambda(c\chi_A)\right|\le1$. 但线性有 $\Lambda(c\chi_A)=c\Lambda(\chi_A)$, 对任意的 $c$ 都有上界 $1$ 只能 $\Lambda(\chi_A)=0$.
 
 示性函数的线性组合即为简单 (阶梯) 函数, 将阶梯函数加和即为 $S$ 中有界函数, 由 (i) 知有界函数能逼近 $S$ 中任意函数, 因此对于任意的 $g(S)$, $\Lambda(g)=0$, 即 $(S,d)$ 上不存在非零的连续线性泛函.
 
@@ -454,7 +454,7 @@ $\blacksquare$
 
 ## 2.5-4 ($C_0(\mathbb{R})$ 上的泛函与有界变差函数)
 
-对 Banach 空间 $C_0(\mathbb{R})=\{f\in{}C(\mathbb{R}):\lim_{|x|\to\infty}f(x)=0\}$, 设 $F\in{}C_0(\mathbb{R})^*$, 证明: 存在直线上的有界变差函数 $\alpha(x)$, 使得
+对 Banach 空间 $C_0(\mathbb{R})=\{f\in{}C(\mathbb{R}):\lim_{\left|x\right|\to\infty}f(x)=0\}$, 设 $F\in{}C_0(\mathbb{R})^*$, 证明: 存在直线上的有界变差函数 $\alpha(x)$, 使得
 
 $$
 F(f)=\int_{\mathbb{R}}f(x)\,\mathrm{d}\alpha(x),\quad\forall{}f\in{}C_0(\mathbb{R}).
@@ -470,13 +470,13 @@ $$
 
 是 $C(\overline{\mathbb{R}})$ 的闭线性子空间, 两者范数相同.
 
-对实赋范线性空间 $C(\overline{\mathbb{R}})$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\|\operatorname{Re}F\|=\|F\|$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\widetilde{g}\in{}C(\overline{\mathbb{R}})^*$, 使 $\widetilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\|\widetilde{g}\|=\|F\|$. 令
+对实赋范线性空间 $C(\overline{\mathbb{R}})$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\left\|\operatorname{Re}F\right\|=\left\|F\right\|$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\widetilde{g}\in{}C(\overline{\mathbb{R}})^*$, 使 $\widetilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\left\|\widetilde{g}\right\|=\left\|F\right\|$. 令
 
 $$
 \widetilde{F}(g)=\widetilde{g}(g)-\mathrm{i}\widetilde{g}(\mathrm{i}g),\quad{}g\in{}C(\overline{\mathbb{R}}),
 $$
 
-则 $\widetilde{F}$ 是复线性的, 在 $C_0(\mathbb{R})$ 上与 $F$ 一致, 且 $\|\widetilde{F}\|=\|F\|$.
+则 $\widetilde{F}$ 是复线性的, 在 $C_0(\mathbb{R})$ 上与 $F$ 一致, 且 $\left\|\widetilde{F}\right\|=\left\|F\right\|$.
 
 由**定理 2.5.2 (Riesz 表示定理)**, 存在 $\overline{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
 
@@ -484,7 +484,7 @@ $$
 \widetilde{F}(g)=\int_{\overline{\mathbb{R}}}g\,\mathrm{d}\mu,\quad\forall{}g\in{}C(\overline{\mathbb{R}}),
 $$
 
-且 $\|\widetilde{F}\|=|\mu|(\overline{\mathbb{R}})$.
+且 $\left\|\widetilde{F}\right\|=\left|\mu\right|(\overline{\mathbb{R}})$.
 
 令
 
@@ -495,10 +495,10 @@ $$
 对 $\mathbb{R}$ 的任一分割 $x_0<{x}_1<\cdots<{x}_n$, 有
 
 $$
-\sum_{i=1}^{n}|\alpha(x_i)-\alpha(x_{i-1})|=\sum_{i=1}^{n}|\mu((x_{i-1},x_i])|\le|\mu|((x_0,x_n])\le\|\widetilde{F}\|,
+\sum_{i=1}^{n}\left|\alpha(x_i)-\alpha(x_{i-1})\right|=\sum_{i=1}^{n}\left|\mu((x_{i-1},x_i])\right|\le\left|\mu\right|((x_0,x_n])\le\left\|\widetilde{F}\right\|,
 $$
 
-故 $\alpha$ 是有界变差函数, 其全变差不超过 $\|F\|$.
+故 $\alpha$ 是有界变差函数, 其全变差不超过 $\left\|F\right\|$.
 
 $\blacksquare$
 
@@ -518,10 +518,10 @@ $X$ 是有限维赋范线性空间, 证明: $X$ 是自反空间.
 
 ### 解答 2.5-8
 
-由**定理 2.5.3 (典则映射的保范性)**, 典则映射 $J:X\to{}X^{**}$ 是线性的且 $\|Jx\|=\|x\|$. 则核空间
+由**定理 2.5.3 (典则映射的保范性)**, 典则映射 $J:X\to{}X^{**}$ 是线性的且 $\left\|Jx\right\|=\left\|x\right\|$. 则核空间
 
 $$
-\ker{}J=\{\|Jx\|=0\}=\{\|x\|=0\}=\{0\},
+\ker{}J=\{\left\|Jx\right\|=0\}=\{\left\|x\right\|=0\}=\{0\},
 $$
 
 故 $J$ 是单射. $X$ 与 $X^{**}$ 都是 $n$ 维线性空间, 而从 $n$ 维空间到 $n$ 维空间的单射线性映射必为满射, 故 $J$ 是同构. 按**定义 2.5.1 (自反空间)**, $X$ 是自反的.
@@ -618,7 +618,7 @@ $$
 B(0,r)=B(x_0,r)-x_0\subset{}L_n.
 $$
 
-于是对任意 $x\ne0$, 有 $\|\frac{r}{2\|x\|}x\|=\frac{r}{2}<{r}$, 故 $\frac{r}{2\|x\|}x\in{}L_n$, 再由 $L_n$ 线性得 $x\in{}L_n$; 于是 $X=L_n$, 矛盾.
+于是对任意 $x\ne0$, 有 $\left\|\frac{r}{2\left\|x\right\|}x\right\|=\frac{r}{2}<{r}$, 故 $\frac{r}{2\left\|x\right\|}x\in{}L_n$, 再由 $L_n$ 线性得 $x\in{}L_n$; 于是 $X=L_n$, 矛盾.
 
 按**定义 3.1.1 (疏朗集)**, $L_n$ 是疏朗集. 若 $X=\bigcup_{n=1}^{\infty}L_n$, 则 $X$ 是可数个疏朗集之并, 即第一纲集, 与**定理 3.1.1 (Baire 纲定理)** (完备度量空间是第二纲的) 矛盾. 故不存在这样的 $\{L_n\}$.
 

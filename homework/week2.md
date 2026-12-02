@@ -6,11 +6,11 @@
 
 > **定义 1.2.2 (半范数与范数)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $X$, 若每个向量 $x$ 都对应一个实数 $\|x\|$, 满足: (i) $\|x\|\ge0$; (ii) $\|\alpha{}x\|=|\alpha|\|x\|$; (iii) $\|x+y\|\le\|x\|+\|y\|$, 则称 $\|\cdot\|$ 为半范数. 若还满足 $\|x\|=0$ 当且仅当 $x=0$, 则称 $\|\cdot\|$ 为范数, $(X,\|\cdot\|)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\|x-y\|$.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $X$, 若每个向量 $x$ 都对应一个实数 $\left\|x\right\|$, 满足: (i) $\left\|x\right\|\ge0$; (ii) $\left\|\alpha{}x\right\|=\left|\alpha\right|\left\|x\right\|$; (iii) $\left\|x+y\right\|\le\left\|x\right\|+\left\|y\right\|$, 则称 $\left\|\cdot\right\|$ 为半范数. 若还满足 $\left\|x\right\|=0$ 当且仅当 $x=0$, 则称 $\left\|\cdot\right\|$ 为范数, $(X,\left\|\cdot\right\|)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\left\|x-y\right\|$.
 
 > **定理 1.2.2 (勾股定理, Pythagoras 定理)**
 > 
-> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\|x+y\|^2=\|x\|^2+\|y\|^2$.
+> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\left\|x+y\right\|^2=\left\|x\right\|^2+\left\|y\right\|^2$.
 
 > **定义 1.2.3 (内积空间)**
 > 
@@ -18,7 +18,7 @@
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $|\lang{}x,y\rang|^2\le\lang{}x,x\rang\lang{}y,y\rang$.
+> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $\left|\lang{}x,y\rang\right|^2\le\lang{}x,x\rang\lang{}y,y\rang$.
 
 > **引理 1.2.4 (内积的连续性)**
 > 
@@ -26,7 +26,7 @@
 
 > **例 1.2.8 ($L^p(E)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 Euclid 空间 $\mathbb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\|f\|_p=(\int_E|f|^p\,\mathrm{d}m)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
+> 设 $E$ 是 Euclid 空间 $\mathbb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\left\|f\right\|_p=(\int_E\left|f\right|^p\,\mathrm{d}m)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
 
 > **定义 1.3.1 (正交系与标准正交系)**
 > 
@@ -34,11 +34,11 @@
 
 > **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\{\lang{}x,e_\lambda\rang:\lambda\in\Lambda\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}|\lang{}x,e_\lambda\rang|^2\le\|x\|^2$.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\{\lang{}x,e_\lambda\rang:\lambda\in\Lambda\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}\left|\lang{}x,e_\lambda\rang\right|^2\le\left\|x\right\|^2$.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\|x\|^2=\sum_{\lambda\in\Lambda}|\lang{}x,e_\lambda\rang|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\left\|x\right\|^2=\sum_{\lambda\in\Lambda}\left|\lang{}x,e_\lambda\rang\right|^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **例 1.3.3 (三角多项式标准正交系)**
 > 
@@ -66,20 +66,20 @@
 
 ### 解答 1.4-8
 
-先化归为逼近简单函数. 由**定义 1.4.5 (稠密性)**, 只需证明: 对任意 $f\in{}L^p(\mathbb{R})$ 与任意 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\|f-\varphi\|_p<\varepsilon$. 由**注 1.4.1 ($L^p(\mathbb{R})$ 中的稠密子集)**, 简单函数全体在 $L^p(\mathbb{R})$ 中稠密. 于是由稠密的传递性, 只需证明每个简单函数都能被 $C_c^\infty(\mathbb{R})$ 中函数以任意 $L^p$ 精度逼近.
+先化归为逼近简单函数. 由**定义 1.4.5 (稠密性)**, 只需证明: 对任意 $f\in{}L^p(\mathbb{R})$ 与任意 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\left\|f-\varphi\right\|_p<\varepsilon$. 由**注 1.4.1 ($L^p(\mathbb{R})$ 中的稠密子集)**, 简单函数全体在 $L^p(\mathbb{R})$ 中稠密. 于是由稠密的传递性, 只需证明每个简单函数都能被 $C_c^\infty(\mathbb{R})$ 中函数以任意 $L^p$ 精度逼近.
 
-再用卷积磨光逼近特征函数. 设 $E\subset\mathbb{R}$ 是有限测度 Lebesgue 可测集. 由可测集的紧-开逼近与卷积磨光, 存在紧集 $K\subset{}E$, 开集 $U\supset{}E$ 以及 $\psi\in{}C_c^\infty(\mathbb{R})$, 使 $m(U\setminus{}K)<(\frac{\varepsilon}{2})^p$, 且 $0\le\psi\le1$, $\psi\equiv1$ 于 $K$, $\operatorname{supp}\psi\subset{}U$. 于是 $\chi_E-\psi$ 只可能在 $U\setminus{}K$ 上非零, 且 $|\chi_E-\psi|\le1$, 故
-
-$$
-\|\chi_E-\psi\|_p^p=\int_{U\setminus{}K}|\chi_E-\psi|^p\,\mathrm{d}m\le{}m(U\setminus{}K)<(\frac{\varepsilon}{2})^p,
-$$
-
-即 $\|\chi_E-\psi\|_p<\frac{\varepsilon}{2}$. 故特征函数可被 $C_c^\infty$ 函数逼近.
-
-最后用线性性逼近一般简单函数. 设 $\Phi=\sum_{i=1}^sc_i\chi_{E_i}$ 是简单函数, 其中每个 $E_i$ 有限测度. 对每个 $i$, 按上面的逼近取 $\psi_i\in{}C_c^\infty(\mathbb{R})$ 使 $\|\chi_{E_i}-\psi_i\|_p<\frac{\varepsilon}{2s(|c_i|+1)}$. 令 $\varphi=\sum_{i=1}^sc_i\psi_i$, 则 $\varphi\in{}C_c^\infty(\mathbb{R})$ (有限个紧支集光滑函数的线性组合仍紧支光滑). 由**定义 1.2.2 (半范数与范数)** (iii) 范数的三角不等式,
+再用卷积磨光逼近特征函数. 设 $E\subset\mathbb{R}$ 是有限测度 Lebesgue 可测集. 由可测集的紧-开逼近与卷积磨光, 存在紧集 $K\subset{}E$, 开集 $U\supset{}E$ 以及 $\psi\in{}C_c^\infty(\mathbb{R})$, 使 $m(U\setminus{}K)<(\frac{\varepsilon}{2})^p$, 且 $0\le\psi\le1$, $\psi\equiv1$ 于 $K$, $\operatorname{supp}\psi\subset{}U$. 于是 $\chi_E-\psi$ 只可能在 $U\setminus{}K$ 上非零, 且 $\left|\chi_E-\psi\right|\le1$, 故
 
 $$
-\|\Phi-\varphi\|_p=\|\sum_{i=1}^sc_i(\chi_{E_i}-\psi_i)\|_p\le\sum_{i=1}^s|c_i|\|\chi_{E_i}-\psi_i\|_p<\frac{\varepsilon}{2}.
+\left\|\chi_E-\psi\right\|_p^p=\int_{U\setminus{}K}\left|\chi_E-\psi\right|^p\,\mathrm{d}m\le{}m(U\setminus{}K)<(\frac{\varepsilon}{2})^p,
+$$
+
+即 $\left\|\chi_E-\psi\right\|_p<\frac{\varepsilon}{2}$. 故特征函数可被 $C_c^\infty$ 函数逼近.
+
+最后用线性性逼近一般简单函数. 设 $\Phi=\sum_{i=1}^sc_i\chi_{E_i}$ 是简单函数, 其中每个 $E_i$ 有限测度. 对每个 $i$, 按上面的逼近取 $\psi_i\in{}C_c^\infty(\mathbb{R})$ 使 $\left\|\chi_{E_i}-\psi_i\right\|_p<\frac{\varepsilon}{2s(\left|c_i\right|+1)}$. 令 $\varphi=\sum_{i=1}^sc_i\psi_i$, 则 $\varphi\in{}C_c^\infty(\mathbb{R})$ (有限个紧支集光滑函数的线性组合仍紧支光滑). 由**定义 1.2.2 (半范数与范数)** (iii) 范数的三角不等式,
+
+$$
+\left\|\Phi-\varphi\right\|_p=\left\|\sum_{i=1}^sc_i(\chi_{E_i}-\psi_i)\right\|_p\le\sum_{i=1}^s\left|c_i\right|\left\|\chi_{E_i}-\psi_i\right\|_p<\frac{\varepsilon}{2}.
 $$
 
 故每个简单函数都可被 $C_c^\infty$ 函数以任意精度逼近.
@@ -97,12 +97,12 @@ $$
 成为线性空间. 在 $L\times{}L$ 上定义两个范数如下:
 
 $$
-\|(x,y)\|_1=\sqrt{\|x\|^2+\|y\|^2},\quad\|(x,y)\|_2=\max\{\|x\|,\|y\|\}.
+\left\|(x,y)\right\|_1=\sqrt{\left\|x\right\|^2+\left\|y\right\|^2},\quad\left\|(x,y)\right\|_2=\max\{\left\|x\right\|,\left\|y\right\|\}.
 $$
 
-(i) 证明: $(L\times{}L,\|\cdot\|_1)$ 和 $(L\times{}L,\|\cdot\|_2)$ 都是赋范线性空间.
+(i) 证明: $(L\times{}L,\left\|\cdot\right\|_1)$ 和 $(L\times{}L,\left\|\cdot\right\|_2)$ 都是赋范线性空间.
 
-(ii) 作 $(L\times{}L,\|\cdot\|_1)$ 到 $(L\times{}L,\|\cdot\|_2)$ 的映射:
+(ii) 作 $(L\times{}L,\left\|\cdot\right\|_1)$ 到 $(L\times{}L,\left\|\cdot\right\|_2)$ 的映射:
 
 $$
 \varphi:(x,y)\mapsto(x',y'),\quad(x',y')=(x,y)\begin{bmatrix}a&b\\c&d\end{bmatrix},
@@ -112,42 +112,42 @@ $$
 
 ### 解答 1.2-3
 
-(i) 先验证 $\|\cdot\|_1$. 由**定义 1.2.2 (半范数与范数)** 逐条验证. 非负性: 由 $L$ 的范数非负, $\|(x,y)\|_1=\sqrt{\|x\|^2+\|y\|^2}\ge0$. 正定性: $\|(x,y)\|_1=0$ 当且仅当 $\|x\|=\|y\|=0$, 当且仅当 $x=0$ 且 $y=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性: 由 $L$ 中范数的齐次性 (**定义 1.2.2 (半范数与范数)** (ii)),
+(i) 先验证 $\left\|\cdot\right\|_1$. 由**定义 1.2.2 (半范数与范数)** 逐条验证. 非负性: 由 $L$ 的范数非负, $\left\|(x,y)\right\|_1=\sqrt{\left\|x\right\|^2+\left\|y\right\|^2}\ge0$. 正定性: $\left\|(x,y)\right\|_1=0$ 当且仅当 $\left\|x\right\|=\left\|y\right\|=0$, 当且仅当 $x=0$ 且 $y=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性: 由 $L$ 中范数的齐次性 (**定义 1.2.2 (半范数与范数)** (ii)),
 
 $$
-\|\alpha(x,y)\|_1=\sqrt{\|\alpha{}x\|^2+\|\alpha{}y\|^2}=\sqrt{|\alpha|^2\|x\|^2+|\alpha|^2\|y\|^2}=|\alpha|\|(x,y)\|_1.
+\left\|\alpha(x,y)\right\|_1=\sqrt{\left\|\alpha{}x\right\|^2+\left\|\alpha{}y\right\|^2}=\sqrt{\left|\alpha\right|^2\left\|x\right\|^2+\left|\alpha\right|^2\left\|y\right\|^2}=\left|\alpha\right|\left\|(x,y)\right\|_1.
 $$
 
-三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\|x+x'\|\le\|x\|+\|x'\|$, $\|y+y'\|\le\|y\|+\|y'\|$. 由 Euclid 范数的三角不等式,
+三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\left\|x+x'\right\|\le\left\|x\right\|+\left\|x'\right\|$, $\left\|y+y'\right\|\le\left\|y\right\|+\left\|y'\right\|$. 由 Euclid 范数的三角不等式,
 
 $$
-\|(x,y)+(x',y')\|_1=\sqrt{\|x+x'\|^2+\|y+y'\|^2}\le\sqrt{(\|x\|+\|x'\|)^2+(\|y\|+\|y'\|)^2}\le\sqrt{\|x\|^2+\|y\|^2}+\sqrt{\|x'\|^2+\|y'\|^2}.
+\left\|(x,y)+(x',y')\right\|_1=\sqrt{\left\|x+x'\right\|^2+\left\|y+y'\right\|^2}\le\sqrt{(\left\|x\right\|+\left\|x'\right\|)^2+(\left\|y\right\|+\left\|y'\right\|)^2}\le\sqrt{\left\|x\right\|^2+\left\|y\right\|^2}+\sqrt{\left\|x'\right\|^2+\left\|y'\right\|^2}.
 $$
 
-故 $\|\cdot\|_1$ 满足**定义 1.2.2 (半范数与范数)** 的全部条件, 是范数.
+故 $\left\|\cdot\right\|_1$ 满足**定义 1.2.2 (半范数与范数)** 的全部条件, 是范数.
 
-再验证 $\|\cdot\|_2$. 非负性与正定性: $\|(x,y)\|_2=\max\{\|x\|,\|y\|\}\ge0$, 且它为零当且仅当 $\|x\|=\|y\|=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性:
-
-$$
-\|\alpha(x,y)\|_2=\max\{\|\alpha{}x\|,\|\alpha{}y\|\}=|\alpha|\max\{\|x\|,\|y\|\}=|\alpha|\|(x,y)\|_2.
-$$
-
-三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\|x+x'\|\le\|x\|+\|x'\|$, $\|y+y'\|\le\|y\|+\|y'\|$, 故
+再验证 $\left\|\cdot\right\|_2$. 非负性与正定性: $\left\|(x,y)\right\|_2=\max\{\left\|x\right\|,\left\|y\right\|\}\ge0$, 且它为零当且仅当 $\left\|x\right\|=\left\|y\right\|=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性:
 
 $$
-\|(x,y)+(x',y')\|_2=\max\{\|x+x'\|,\|y+y'\|\}\le\max\{\|x\|+\|x'\|,\|y\|+\|y'\|\}\le\max\{\|x\|,\|y\|\}+\max\{\|x'\|,\|y'\|\}.
+\left\|\alpha(x,y)\right\|_2=\max\{\left\|\alpha{}x\right\|,\left\|\alpha{}y\right\|\}=\left|\alpha\right|\max\{\left\|x\right\|,\left\|y\right\|\}=\left|\alpha\right|\left\|(x,y)\right\|_2.
 $$
 
-故 $\|\cdot\|_2$ 也是范数. 因此 $(L\times{}L,\|\cdot\|_1)$ 与 $(L\times{}L,\|\cdot\|_2)$ 都是赋范线性空间.
+三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\left\|x+x'\right\|\le\left\|x\right\|+\left\|x'\right\|$, $\left\|y+y'\right\|\le\left\|y\right\|+\left\|y'\right\|$, 故
+
+$$
+\left\|(x,y)+(x',y')\right\|_2=\max\{\left\|x+x'\right\|,\left\|y+y'\right\|\}\le\max\{\left\|x\right\|+\left\|x'\right\|,\left\|y\right\|+\left\|y'\right\|\}\le\max\{\left\|x\right\|,\left\|y\right\|\}+\max\{\left\|x'\right\|,\left\|y'\right\|\}.
+$$
+
+故 $\left\|\cdot\right\|_2$ 也是范数. 因此 $(L\times{}L,\left\|\cdot\right\|_1)$ 与 $(L\times{}L,\left\|\cdot\right\|_2)$ 都是赋范线性空间.
 
 $\blacksquare$
 
 (ii) 先证 $\varphi$ 是到上的一一对应. 记 $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}$. 由非奇异矩阵可逆, $A$ 非奇异蕴含 $A^{-1}$ 存在. 对任意 $(x',y')\in{}L\times{}L$, 令 $(x,y)=(x',y')A^{-1}$, 则 $\varphi(x,y)=(x,y)A=(x',y')A^{-1}A=(x',y')$, 故 $\varphi$ 是到上的. 又若 $\varphi(x,y)=\varphi(u,v)$, 则 $(x,y)A=(u,v)A$, 两边右乘 $A^{-1}$ 得 $(x,y)=(u,v)$, 故 $\varphi$ 是一一的.
 
-再证 $\varphi$ 连续. 由**定义 1.1.2 (极限)**, 只需证明: 若 $(x_n,y_n)\to(x,y)$ 按 $\|\cdot\|_1$, 则 $\varphi(x_n,y_n)\to\varphi(x,y)$ 按 $\|\cdot\|_2$. 由 $\|\cdot\|_1$ 的定义, $\|x_n-x\|\to0$ 且 $\|y_n-y\|\to0$, 故 $\delta_n=\max\{\|x_n-x\|,\|y_n-y\|\}\to0$. 由 $L$ 中范数的三角不等式与齐次性 (**定义 1.2.2 (半范数与范数)** (ii)(iii)),
+再证 $\varphi$ 连续. 由**定义 1.1.2 (极限)**, 只需证明: 若 $(x_n,y_n)\to(x,y)$ 按 $\left\|\cdot\right\|_1$, 则 $\varphi(x_n,y_n)\to\varphi(x,y)$ 按 $\left\|\cdot\right\|_2$. 由 $\left\|\cdot\right\|_1$ 的定义, $\left\|x_n-x\right\|\to0$ 且 $\left\|y_n-y\right\|\to0$, 故 $\delta_n=\max\{\left\|x_n-x\right\|,\left\|y_n-y\right\|\}\to0$. 由 $L$ 中范数的三角不等式与齐次性 (**定义 1.2.2 (半范数与范数)** (ii)(iii)),
 
 $$
-\|\varphi(x_n,y_n)-\varphi(x,y)\|_2=\max\{\|a(x_n-x)+b(y_n-y)\|,\|c(x_n-x)+d(y_n-y)\|\}\le\max\{(|a|+|b|)\delta_n,(|c|+|d|)\delta_n\}\to0.
+\left\|\varphi(x_n,y_n)-\varphi(x,y)\right\|_2=\max\{\left\|a(x_n-x)+b(y_n-y)\right\|,\left\|c(x_n-x)+d(y_n-y)\right\|\}\le\max\{(\left|a\right|+\left|b\right|)\delta_n,(\left|c\right|+\left|d\right|)\delta_n\}\to0.
 $$
 
 故 $\varphi$ 连续. 最后证 $\varphi^{-1}$ 连续: $\varphi^{-1}(x',y')=(x',y')A^{-1}$, 而 $A^{-1}$ 也是非奇异矩阵, 对 $\varphi^{-1}$ 重复上面 $\varphi$ 的论证即得 $\varphi^{-1}$ 连续. 综上, $\varphi$ 是到上的一一对应且 $\varphi,\varphi^{-1}$ 均连续, 故 $\varphi$ 是拓扑同胚.
@@ -159,37 +159,37 @@ $\blacksquare$
 设 $C_b(0,1]$ 表示在半开半闭区间 $(0,1]$ 上处处连续且有界的函数全体. 对于每个 $x\in{}C_b(0,1]$, 令
 
 $$
-\|x\|=\sup_{0<{}t\le1}|x(t)|.
+\left\|x\right\|=\sup_{0<{}t\le1}\left|x(t)\right|.
 $$
 
 证明:
 
-(i) $\|x\|$ 是空间 $C_b(0,1]$ 上的范数; $C_b(0,1]$ 按 $\|\cdot\|$ 成为赋范线性空间;
+(i) $\left\|x\right\|$ 是空间 $C_b(0,1]$ 上的范数; $C_b(0,1]$ 按 $\left\|\cdot\right\|$ 成为赋范线性空间;
 
-(ii) 在 $C_b(0,1]$ 中点列 $\{x_n\}$ 按范数 $\|\cdot\|$ 收敛于 $x_0$ 的充要条件是 $\{x_n\}$ 在 $(0,1]$ 上一致收敛于 $x_0$.
+(ii) 在 $C_b(0,1]$ 中点列 $\{x_n\}$ 按范数 $\left\|\cdot\right\|$ 收敛于 $x_0$ 的充要条件是 $\{x_n\}$ 在 $(0,1]$ 上一致收敛于 $x_0$.
 
 ### 解答 1.2-6
 
-(i) $C_b(0,1]$ 按通常函数的线性运算成为线性空间, 因为两个有界连续函数的线性组合仍是有界连续函数. 由**定义 1.2.2 (半范数与范数)** 逐条验证范数公理. 非负性: $\|x\|=\sup_{0<{}t\le1}|x(t)|\ge0$. 正定性: $\|x\|=0$ 当且仅当 $|x(t)|=0$ 对一切 $0<{}t\le1$ 成立, 当且仅当 $x\equiv0$. 齐次性: 由**定义 1.2.2 (半范数与范数)** (ii),
+(i) $C_b(0,1]$ 按通常函数的线性运算成为线性空间, 因为两个有界连续函数的线性组合仍是有界连续函数. 由**定义 1.2.2 (半范数与范数)** 逐条验证范数公理. 非负性: $\left\|x\right\|=\sup_{0<{}t\le1}\left|x(t)\right|\ge0$. 正定性: $\left\|x\right\|=0$ 当且仅当 $\left|x(t)\right|=0$ 对一切 $0<{}t\le1$ 成立, 当且仅当 $x\equiv0$. 齐次性: 由**定义 1.2.2 (半范数与范数)** (ii),
 
 $$
-\|\alpha{}x\|=\sup_{0<{}t\le1}|\alpha{}x(t)|=|\alpha|\sup_{0<{}t\le1}|x(t)|=|\alpha|\|x\|.
+\left\|\alpha{}x\right\|=\sup_{0<{}t\le1}\left|\alpha{}x(t)\right|=\left|\alpha\right|\sup_{0<{}t\le1}\left|x(t)\right|=\left|\alpha\right|\left\|x\right\|.
 $$
 
 三角不等式: 对任意 $x,y\in{}C_b(0,1]$ 与 $t\in(0,1]$, 由实数三角不等式,
 
 $$
-|x(t)+y(t)|\le|x(t)|+|y(t)|\le\|x\|+\|y\|.
+\left|x(t)+y(t)\right|\le\left|x(t)\right|+\left|y(t)\right|\le\left\|x\right\|+\left\|y\right\|.
 $$
 
-右端与 $t$ 无关, 对 $t$ 取上确界即得 $\|x+y\|\le\|x\|+\|y\|$. 故 $\|\cdot\|$ 是 $C_b(0,1]$ 上的范数, $C_b(0,1]$ 按 $\|\cdot\|$ 成为赋范线性空间.
+右端与 $t$ 无关, 对 $t$ 取上确界即得 $\left\|x+y\right\|\le\left\|x\right\|+\left\|y\right\|$. 故 $\left\|\cdot\right\|$ 是 $C_b(0,1]$ 上的范数, $C_b(0,1]$ 按 $\left\|\cdot\right\|$ 成为赋范线性空间.
 
 $\blacksquare$
 
-(ii) 由**定义 1.1.2 (极限)**, $\{x_n\}$ 按范数 $\|\cdot\|$ 收敛于 $x_0$ 当且仅当
+(ii) 由**定义 1.1.2 (极限)**, $\{x_n\}$ 按范数 $\left\|\cdot\right\|$ 收敛于 $x_0$ 当且仅当
 
 $$
-\|x_n-x_0\|=\sup_{0<{}t\le1}|x_n(t)-x_0(t)|\to0.
+\left\|x_n-x_0\right\|=\sup_{0<{}t\le1}\left|x_n(t)-x_0(t)\right|\to0.
 $$
 
 而该式正是 $\{x_n\}$ 在 $(0,1]$ 上一致收敛于 $x_0$ 的定义. 故按范数收敛与一致收敛等价.
@@ -255,7 +255,7 @@ $\blacksquare$
 (v) 由题设 $L=\operatorname{span}(M\cup{}N)$ 是 $M\cup{}N$ 中元素的有限线性组合全体. 对任意 $z\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\lang{}z,\cdot\rang$ 在有限线性组合上为零当且仅当它在每个基元上为零, 故
 
 $$
-z\in{}L^\perprightarrow\lang{}z,w\rang=0\quad(\forall{}w\in{}L)rightarrow\lang{}z,m\rang=0\,(\forall{}m\in{}M)\;\text{且}\;\lang{}z,n\rang=0\,(\forall{}n\in{}N)rightarrow{}z\in{}M^\perp\;\text{且}\;z\in{}N^\perprightarrow{}z\in{}M^\perp\cap{}N^\perp.
+z\in{}L^\perp\Leftrightarrow\lang{}z,w\rang=0\quad(\forall{}w\in{}L)\Leftrightarrow\lang{}z,m\rang=0\,(\forall{}m\in{}M)\;\text{且}\;\lang{}z,n\rang=0\,(\forall{}n\in{}N)\Leftrightarrow{}z\in{}M^\perp\;\text{且}\;z\in{}N^\perp\Leftrightarrow{}z\in{}M^\perp\cap{}N^\perp.
 $$
 
 故 $L^\perp=M^\perp\cap{}N^\perp$.
@@ -318,10 +318,10 @@ $$
 0=\lang{}f,e^{imx}e^{iny}\rang=\frac{1}{2\pi}\int_0^{2\pi}(\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x)e^{-iny}\,\mathrm{d}y.
 $$
 
-记 $c_m(y)=\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $|c_m(y)|^2\le\frac{1}{2\pi}\int_0^{2\pi}|f(x,y)|^2\,\mathrm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
+记 $c_m(y)=\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\left|c_m(y)\right|^2\le\frac{1}{2\pi}\int_0^{2\pi}\left|f(x,y)\right|^2\,\mathrm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
 
 $$
-\int_0^{2\pi}|c_m(y)|^2\,\mathrm{d}y\le\frac{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}|f(x,y)|^2\,\mathrm{d}x\mathrm{d}y<\infty,
+\int_0^{2\pi}\left|c_m(y)\right|^2\,\mathrm{d}y\le\frac{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}\left|f(x,y)\right|^2\,\mathrm{d}x\mathrm{d}y<\infty,
 $$
 
 故 $c_m\in{}L^2[0,2\pi]$. 而上面的等式说明 $c_m\perp{}e^{iny}$ 于 $L^2[0,2\pi]$ 对一切 $n$ 成立. 由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{iny}\}$ 是 $L^2[0,2\pi]$ 的标准正交基, 由**定理 1.3.2 (标准正交基的等价条件)** (iii), 它完全, 故 $c_m=0$ 几乎处处成立. 此对每个 $m$ 成立. 再由**例 1.3.7 ($e^{inx}$ 构成标准正交基)** 在 $x$ 变量上的完全性 (即**定理 1.3.2 (标准正交基的等价条件)** (iii)), 对几乎处处每个 $y$, $f(\cdot,y)$ 的所有 Fourier 系数为零蕴含 $f(\cdot,y)=0$ 几乎处处于 $x$, 即 $f=0$ 几乎处处于 $[0,2\pi]\times[0,2\pi]$. 故该标准正交系完全, 由**定理 1.3.2 (标准正交基的等价条件)** 它是 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
@@ -334,7 +334,7 @@ $\blacksquare$
 
 ### 解答 1.3-5
 
-(i) Legendre 多项式 $P_n$ 是 $L^2[-1,1]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\lang{}h_i,h_j\rang=0$, 且 $\|h_i\|=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{h_n:n=0,1,\cdots,N\}$ 是 $L^2[-1,1]$ 中的标准正交系.
+(i) Legendre 多项式 $P_n$ 是 $L^2[-1,1]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\lang{}h_i,h_j\rang=0$, 且 $\left\|h_i\right\|=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{h_n:n=0,1,\cdots,N\}$ 是 $L^2[-1,1]$ 中的标准正交系.
 
 $\blacksquare$
 
@@ -353,7 +353,7 @@ $\blacksquare$
 设 $\omega(t)$ 是 $\mathbb{R}$ 上 Lebesgue 可积的非负函数. 令
 
 $$
-H=\{f\;\text{是}\;\mathbb{R}\;\text{上~Lebesgue~可测函数:}\int_{\mathbb{R}}|f(t)|^2\omega(t)\,\mathrm{d}t<\infty\}.
+H=\{f\;\text{是}\;\mathbb{R}\;\text{上~Lebesgue~可测函数:}\int_{\mathbb{R}}\left|f(t)\right|^2\omega(t)\,\mathrm{d}t<\infty\}.
 $$
 
 证明: $H$ 按通常函数的线性运算以及内积
@@ -368,13 +368,13 @@ $$
 
 以下按几乎处处相等的等价类讨论.
 
-先验证 $H$ 是线性空间. 对 $f,g\in{}H$ 与 $\alpha,\beta\in\mathbb{K}$, 由平方展开估计 $(|a|+|b|)^2\le2|a|^2+2|b|^2$,
+先验证 $H$ 是线性空间. 对 $f,g\in{}H$ 与 $\alpha,\beta\in\mathbb{K}$, 由平方展开估计 $(\left|a\right|+\left|b\right|)^2\le2\left|a\right|^2+2\left|b\right|^2$,
 
 $$
-|\alpha{}f+\beta{}g|^2\omega\le2|\alpha|^2|f|^2\omega+2|\beta|^2|g|^2\omega\in{}L^1(\mathbb{R}),
+\left|\alpha{}f+\beta{}g\right|^2\omega\le2\left|\alpha\right|^2\left|f\right|^2\omega+2\left|\beta\right|^2\left|g\right|^2\omega\in{}L^1(\mathbb{R}),
 $$
 
-故 $\int_{\mathbb{R}}|\alpha{}f+\beta{}g|^2\omega\,\mathrm{d}t<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
+故 $\int_{\mathbb{R}}\left|\alpha{}f+\beta{}g\right|^2\omega\,\mathrm{d}t<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
 
 内积的三条公理由**定义 1.2.3 (内积空间)** 逐条验证. (i) 共轭对称性:
 
@@ -384,27 +384,27 @@ $$
 
 $\blacksquare$
 
-(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\mathbb{R}}|f|^2\omega\,\mathrm{d}t\ge0$, 且
+(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t\ge0$, 且
 
 $$
-\lang{}f,f\rang=0rightarrow\int_{\mathbb{R}}|f|^2\omega\,\mathrm{d}t=0rightarrow|f|^2\omega=0\;\text{a.e.}rightarrow{}f=0\;\text{a.e.},
+\lang{}f,f\rang=0\Leftrightarrow\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t=0\Leftrightarrow\left|f\right|^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
 $$
 
 其中倒数第二个等价用 Lebesgue 积分的性质. 故 $\lang\cdot,\cdot\rang$ 是 $H$ 上的内积.
 
-最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\|f_n-f_m\|_H^2=\int_{\mathbb{R}}|f_n-f_m|^2\omega\,\mathrm{d}t\to0$. 定义映射 $T:H\to{}L^2(\mathbb{R})$, $Tf=f\sqrt{\omega}$. 则
+最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\left\|f_n-f_m\right\|_H^2=\int_{\mathbb{R}}\left|f_n-f_m\right|^2\omega\,\mathrm{d}t\to0$. 定义映射 $T:H\to{}L^2(\mathbb{R})$, $Tf=f\sqrt{\omega}$. 则
 
 $$
-\|Tf_n-Tf_m\|_{L^2}^2=\int_{\mathbb{R}}|f_n-f_m|^2\omega\,\mathrm{d}t=\|f_n-f_m\|_H^2\to0,
+\left\|Tf_n-Tf_m\right\|_{L^2}^2=\int_{\mathbb{R}}\left|f_n-f_m\right|^2\omega\,\mathrm{d}t=\left\|f_n-f_m\right\|_H^2\to0,
 $$
 
-故 $\{Tf_n\}$ 是 $L^2(\mathbb{R})$ 中的基本点列. 由**例 1.2.8 ($L^p(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故存在 $g\in{}L^2(\mathbb{R})$ 使 $\|Tf_n-g\|_{L^2}\to0$. 令
+故 $\{Tf_n\}$ 是 $L^2(\mathbb{R})$ 中的基本点列. 由**例 1.2.8 ($L^p(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故存在 $g\in{}L^2(\mathbb{R})$ 使 $\left\|Tf_n-g\right\|_{L^2}\to0$. 令
 
 $$
 f(t)=\begin{cases}g(t)/\sqrt{\omega(t)},&\omega(t)>0,\\0,&\omega(t)=0.\end{cases}
 $$
 
-则 $f$ 可测, 且 $\int_{\mathbb{R}}|f|^2\omega\,\mathrm{d}t=\int_{\mathbb{R}}|g|^2\,\mathrm{d}t<\infty$, 故 $f\in{}H$. 又 $\|f_n-f\|_H=\|Tf_n-g\|_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
+则 $f$ 可测, 且 $\int_{\mathbb{R}}\left|f\right|^2\omega\,\mathrm{d}t=\int_{\mathbb{R}}\left|g\right|^2\,\mathrm{d}t<\infty$, 故 $f\in{}H$. 又 $\left\|f_n-f\right\|_H=\left\|Tf_n-g\right\|_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
 
 $\blacksquare$
 
@@ -420,10 +420,10 @@ $$
 
 记 $S_n=\sum_{k=1}^n\lang{}x,e_k\rang{}e_k$, $S_n'=\sum_{k=1}^n\lang{}x,e_k'\rang{}e_k'$.
 
-先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}|\lang{}x,e_k\rang|^2\le\|x\|^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
+先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}\left|\lang{}x,e_k\rang\right|^2\le\left\|x\right\|^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
 
 $$
-\|S_n-S_m\|^2=\|\sum_{k=m+1}^n\lang{}x,e_k\rang{}e_k\|^2=\sum_{k=m+1}^n|\lang{}x,e_k\rang|^2\to0\quad(m,n\to\infty).
+\left\|S_n-S_m\right\|^2=\left\|\sum_{k=m+1}^n\lang{}x,e_k\rang{}e_k\right\|^2=\sum_{k=m+1}^n\left|\lang{}x,e_k\rang\right|^2\to0\quad(m,n\to\infty).
 $$
 
 故 $\{S_n\}$ 是 $H$ 中的基本点列. 由 Hilbert 空间的定义 ($H$ 完备), $S_n$ 收敛, 记 $S=\lim_{n\to\infty}S_n$; 同理 $S_n'$ 收敛, 记 $S'=\lim_{n\to\infty}S_n'$.
@@ -477,13 +477,13 @@ $$
 最后证 $\mathcal{E}$ 不完备. 取 $x=f_0\in{}H$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\lang1,1\rang=1$, $\lang\cos{}nx,\cos{}nx\rang=\lang\sin{}nx,\sin{}nx\rang=\frac12$, 且不同项互相正交, 故
 
 $$
-\|f_0\|^2=\lang1,1\rang+\sum_{n=1}^{\infty}\frac{1}{n^2}(\lang\cos{}nx,\cos{}nx\rang+\lang\sin{}nx,\sin{}nx\rang)=1+\sum_{n=1}^{\infty}\frac{1}{n^2}.
+\left\|f_0\right\|^2=\lang1,1\rang+\sum_{n=1}^{\infty}\frac{1}{n^2}(\lang\cos{}nx,\cos{}nx\rang+\lang\sin{}nx,\sin{}nx\rang)=1+\sum_{n=1}^{\infty}\frac{1}{n^2}.
 $$
 
-由巴塞尔问题, $\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$, 故 $\|f_0\|^2=1+\frac{\pi^2}{6}$. 另一方面, $\lang{}f_0,\sqrt2\cos{}nx\rang=\frac{1}{n}\lang\cos{}nx,\sqrt2\cos{}nx\rang=\frac{\sqrt2}{2n}=\frac{1}{\sqrt2\,n}$, 同理 $\lang{}f_0,\sqrt2\sin{}nx\rang=\frac{1}{\sqrt2\,n}$, 故
+由巴塞尔问题, $\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$, 故 $\left\|f_0\right\|^2=1+\frac{\pi^2}{6}$. 另一方面, $\lang{}f_0,\sqrt2\cos{}nx\rang=\frac{1}{n}\lang\cos{}nx,\sqrt2\cos{}nx\rang=\frac{\sqrt2}{2n}=\frac{1}{\sqrt2\,n}$, 同理 $\lang{}f_0,\sqrt2\sin{}nx\rang=\frac{1}{\sqrt2\,n}$, 故
 
 $$
-\sum_{e\in\mathcal{E}}|\lang{}f_0,e\rang|^2=\sum_{n=1}^{\infty}(\frac{1}{2n^2}+\frac{1}{2n^2})=\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}<1+\frac{\pi^2}{6}=\|f_0\|^2.
+\sum_{e\in\mathcal{E}}\left|\lang{}f_0,e\rang\right|^2=\sum_{n=1}^{\infty}(\frac{1}{2n^2}+\frac{1}{2n^2})=\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}<1+\frac{\pi^2}{6}=\left\|f_0\right\|^2.
 $$
 
 即 Parseval 等式不成立. 由**定理 1.3.2 (标准正交基的等价条件)** (iv), $\mathcal{E}$ 不完备.

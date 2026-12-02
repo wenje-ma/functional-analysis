@@ -6,7 +6,7 @@
 
 > **推论 2.3.3 (范数是对偶单位球上的最大模)**
 > 
-> 对赋范线性空间 $X$ 中的元素 $x$, 有 $\|x\|=\max_{\|f\|=1}|f(x)|$.
+> 对赋范线性空间 $X$ 中的元素 $x$, 有 $\left\|x\right\|=\max_{\left\|f\right\|=1}\left|f(x)\right|$.
 
 > **定理 3.2.1 (开映射定理)**
 > 
@@ -14,11 +14,11 @@
 
 > **注 3.2.1 (满射算子的有界右逆)**
 > 
-> 设 $X,Y$ 都是 Banach 空间, $T\in{}B(X,Y)$, 并且 $TX=Y$. 那么存在 $M>0$, 使得对任意的 $y\in{}Y$, 都存在 $x\in{}X$ 满足 $Tx=y$ 且 $\|x\|\le{}M\|y\|$.
+> 设 $X,Y$ 都是 Banach 空间, $T\in{}B(X,Y)$, 并且 $TX=Y$. 那么存在 $M>0$, 使得对任意的 $y\in{}Y$, 都存在 $x\in{}X$ 满足 $Tx=y$ 且 $\left\|x\right\|\le{}M\left\|y\right\|$.
 
 > **定义 3.2.2 (范数的强弱与等价)**
 > 
-> 设 $X$ 是线性空间, 其上赋有两个范数 $\|\cdot\|_1,\|\cdot\|_2$. 如果存在正数 $c$ 使 $\|x\|_1\le{}c\|x\|_2$ 对一切 $x\in{}X$ 成立, 就称 $\|\cdot\|_1$ 弱于 $\|\cdot\|_2$, 也称 $\|\cdot\|_2$ 强于 $\|\cdot\|_1$; 如果两个范数互相弱于对方, 就称它们等价.
+> 设 $X$ 是线性空间, 其上赋有两个范数 $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$. 如果存在正数 $c$ 使 $\left\|x\right\|_1\le{}c\left\|x\right\|_2$ 对一切 $x\in{}X$ 成立, 就称 $\left\|\cdot\right\|_1$ 弱于 $\left\|\cdot\right\|_2$, 也称 $\left\|\cdot\right\|_2$ 强于 $\left\|\cdot\right\|_1$; 如果两个范数互相弱于对方, 就称它们等价.
 
 > **定理 3.2.2 (Banach 逆算子定理)**
 > 
@@ -34,7 +34,7 @@
 
 > **定理 3.2.6 (共鸣定理)**
 > 
-> 设 $X$ 是 Banach 空间, $Y$ 是赋范线性空间, $\{T_\lambda:\lambda\in\Lambda\}$ 是从 $X$ 到 $Y$ 的一族有界线性算子. 如果对每个 $x\in{}X$, $\sup_{\lambda\in\Lambda}\|T_\lambda{}x\|<\infty$, 那么数集 $\{\|T_\lambda\|:\lambda\in\Lambda\}$ 有界.
+> 设 $X$ 是 Banach 空间, $Y$ 是赋范线性空间, $\{T_\lambda:\lambda\in\Lambda\}$ 是从 $X$ 到 $Y$ 的一族有界线性算子. 如果对每个 $x\in{}X$, $\sup_{\lambda\in\Lambda}\left\|T_\lambda{}x\right\|<\infty$, 那么数集 $\{\left\|T_\lambda\right\|:\lambda\in\Lambda\}$ 有界.
 
 ## 3.2-4 (满射算子与闭映射)
 
@@ -44,7 +44,7 @@
 
 不一定.
 
-取 $X=\ell^2\oplus\ell^2$ 按范数 $\|(u,v)\|=\sqrt{\|u\|^2+\|v\|^2}$, $Y=\ell^2$. 定义算子
+取 $X=\ell^2\oplus\ell^2$ 按范数 $\left\|(u,v)\right\|=\sqrt{\left\|u\right\|^2+\left\|v\right\|^2}$, $Y=\ell^2$. 定义算子
 
 $$
 S(x)=(x_1,\frac{x_2}{2},\frac{x_3}{3},\ldots),\quad{}T(u,v)=Su+v.
@@ -55,13 +55,13 @@ $$
 令 $F=\{(u,0):u\in\ell^2\}$. $F$ 是连续线性算子 $(u,v)\mapsto{}v$ 的核, 故为 $X$ 的闭子空间. 而
 
 $$
-T(F)=R(S)=\{y\in\ell^2:\sum_{n=1}^{\infty}n^2|y_n|^2<\infty\}.
+T(F)=R(S)=\{y\in\ell^2:\sum_{n=1}^{\infty}n^2\left|y_n\right|^2<\infty\}.
 $$
 
 取 $y^{(k)}=(1,2^{-3/2},\ldots,k^{-3/2},0,\ldots)$, 则 $y^{(k)}=Sx^{(k)}$, 其中 $x^{(k)}=(1,2^{-1/2},\ldots,k^{-1/2},0,\ldots)\in\ell^2$, 故 $y^{(k)}\in{}T(F)$. 而 $y^{(k)}\to{}y=(n^{-3/2})$ 于 $\ell^2$, 且
 
 $$
-\sum_{n=1}^{\infty}n^2|y_n|^2=\sum_{n=1}^{\infty}n^{-1}=\infty,
+\sum_{n=1}^{\infty}n^2\left|y_n\right|^2=\sum_{n=1}^{\infty}n^{-1}=\infty,
 $$
 
 故 $y\notin{}R(S)$. 于是 $T(F)$ 不是闭集, $T$ 不是闭映射.
@@ -70,25 +70,25 @@ $\blacksquare$
 
 ## 3.2-5 (满射算子的有界原像)
 
-设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$, 且 $TX=Y$. 证明: 存在常数 $N$, 使得对 $Y$ 中任何收敛于 $y_0$ 的点列 $\{y_n\}$, 都可找到 $X$ 中的一个点列 $\{x_n\}$, $\|x_n\|\le{}N\|y_n\|$, $Tx_n=y_n$ ($n=0,1,2,\ldots$), 且 $x_n\to{}x_0$.
+设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$, 且 $TX=Y$. 证明: 存在常数 $N$, 使得对 $Y$ 中任何收敛于 $y_0$ 的点列 $\{y_n\}$, 都可找到 $X$ 中的一个点列 $\{x_n\}$, $\left\|x_n\right\|\le{}N\left\|y_n\right\|$, $Tx_n=y_n$ ($n=0,1,2,\ldots$), 且 $x_n\to{}x_0$.
 
 ### 解答 3.2-5
 
-由**注 3.2.1 (满射算子的有界右逆)**, 存在 $M>0$, 使每个 $y\in{}Y$ 都有原像 $x$ 满足 $\|x\|\le{}M\|y\|$.
+由**注 3.2.1 (满射算子的有界右逆)**, 存在 $M>0$, 使每个 $y\in{}Y$ 都有原像 $x$ 满足 $\left\|x\right\|\le{}M\left\|y\right\|$.
 
-先设 $y_0=0$. 取 $x_0=0$; 对 $n\ge1$ 取 $x_n$ 使 $Tx_n=y_n$ 且 $\|x_n\|\le{}M\|y_n\|$. 则 $\|x_n\|\le{}M\|y_n\|\to0$, 故 $x_n\to{}x_0$, 取 $N=M$ 即可.
+先设 $y_0=0$. 取 $x_0=0$; 对 $n\ge1$ 取 $x_n$ 使 $Tx_n=y_n$ 且 $\left\|x_n\right\|\le{}M\left\|y_n\right\|$. 则 $\left\|x_n\right\|\le{}M\left\|y_n\right\|\to0$, 故 $x_n\to{}x_0$, 取 $N=M$ 即可.
 
-再设 $y_0\ne0$. 若某个 $y_n=0$, 条件 $\|x_n\|\le{}N\|y_n\|$ 迫使 $x_n=0$, 与 $x_n\to{}x_0\ne0$ 相悖, 故以下设各 $y_n\ne0$.
+再设 $y_0\ne0$. 若某个 $y_n=0$, 条件 $\left\|x_n\right\|\le{}N\left\|y_n\right\|$ 迫使 $x_n=0$, 与 $x_n\to{}x_0\ne0$ 相悖, 故以下设各 $y_n\ne0$.
 
-取 $x_0$ 使 $Tx_0=y_0$ 且 $\|x_0\|\le{}M\|y_0\|$. 对 $n\ge1$ 取 $z_n$ 使 $Tz_n=y_n-y_0$ 且 $\|z_n\|\le{}M\|y_n-y_0\|$, 令 $x_n=x_0+z_n$. 则 $Tx_n=y_n$, 且 $\|z_n\|\to0$, 故 $x_n\to{}x_0$.
+取 $x_0$ 使 $Tx_0=y_0$ 且 $\left\|x_0\right\|\le{}M\left\|y_0\right\|$. 对 $n\ge1$ 取 $z_n$ 使 $Tz_n=y_n-y_0$ 且 $\left\|z_n\right\|\le{}M\left\|y_n-y_0\right\|$, 令 $x_n=x_0+z_n$. 则 $Tx_n=y_n$, 且 $\left\|z_n\right\|\to0$, 故 $x_n\to{}x_0$.
 
-存在 $N_0$ 使 $n\ge{}N_0$ 时 $\|y_0\|\le2\|y_n\|$ 且 $\|y_n-y_0\|\le\|y_n\|+\|y_0\|\le3\|y_n\|$, 于是
+存在 $N_0$ 使 $n\ge{}N_0$ 时 $\left\|y_0\right\|\le2\left\|y_n\right\|$ 且 $\left\|y_n-y_0\right\|\le\left\|y_n\right\|+\left\|y_0\right\|\le3\left\|y_n\right\|$, 于是
 
 $$
-\|x_n\|\le{}M\|y_0\|+M\|y_n-y_0\|\le5M\|y_n\|.
+\left\|x_n\right\|\le{}M\left\|y_0\right\|+M\left\|y_n-y_0\right\|\le5M\left\|y_n\right\|.
 $$
 
-对 $\{0,1,\ldots,N_0-1\}$ 这有限个下标另定常数, 令 $N=\max\{5M,\max_{n<{}N_0}\|x_n\|/\|y_n\|\}$, 则 $\|x_n\|\le{}N\|y_n\|$ 对一切 $n$ 成立.
+对 $\{0,1,\ldots,N_0-1\}$ 这有限个下标另定常数, 令 $N=\max\{5M,\max_{n<{}N_0}\left\|x_n\right\|/\left\|y_n\right\|\}$, 则 $\left\|x_n\right\|\le{}N\left\|y_n\right\|$ 对一切 $n$ 成立.
 
 $\blacksquare$
 
@@ -117,28 +117,28 @@ $\blacksquare$
 (ii) 若 $\mathcal{F}$ 满射, 则它是 Banach 空间 $L^1(\mathbb{R})$ 与 $c_0(\mathbb{R})$ 之间的有界线性双射, 由**定理 3.2.2 (Banach 逆算子定理)** 存在 $C>0$ 使
 
 $$
-\|f\|_1\le{}C\|\hat{f}\|_\infty,\quad\forall{}f\in{}L^1(\mathbb{R}).
+\left\|f\right\|_1\le{}C\left\|\hat{f}\right\|_\infty,\quad\forall{}f\in{}L^1(\mathbb{R}).
 $$
 
-对 $L>0$ 取 $f_L(x)=\mathrm{e}^{\mathrm{i}x^2}\chi_{[0,L]}(x)$, 则 $\|f_L\|_1=L$, 而
+对 $L>0$ 取 $f_L(x)=\mathrm{e}^{\mathrm{i}x^2}\chi_{[0,L]}(x)$, 则 $\left\|f_L\right\|_1=L$, 而
 
 $$
 \hat{f}_L(t)=\int_0^L\mathrm{e}^{\mathrm{i}x^2-2\pi\mathrm{i}tx}\mathrm{d}x=\mathrm{e}^{-\mathrm{i}\pi^2t^2}\int_{-\pi{}t}^{L-\pi{}t}\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y.
 $$
 
-设 $a<{}b$ 为实数. 把 $[a,b]$ 分成落在 $[-1,1]$ 内的部分 (长度不超过 $2$) 与落在 $|y|\ge1$ 的部分; 在后一部分上取 $a,b$ 为该部分的端点, 则 $|a|,|b|\ge1$, 且由 $\mathrm{d}(\mathrm{e}^{\mathrm{i}y^2})=2\mathrm{i}y\,\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y$ 分部积分得
+设 $a<{}b$ 为实数. 把 $[a,b]$ 分成落在 $[-1,1]$ 内的部分 (长度不超过 $2$) 与落在 $\left|y\right|\ge1$ 的部分; 在后一部分上取 $a,b$ 为该部分的端点, 则 $\left|a\right|,\left|b\right|\ge1$, 且由 $\mathrm{d}(\mathrm{e}^{\mathrm{i}y^2})=2\mathrm{i}y\,\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y$ 分部积分得
 
 $$
 \int_a^b\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y=[\frac{\mathrm{e}^{\mathrm{i}y^2}}{2\mathrm{i}y}]_a^b+\int_a^b\frac{\mathrm{e}^{\mathrm{i}y^2}}{2\mathrm{i}y^2}\mathrm{d}y,
 $$
 
-其模不超过 $\frac1{2|a|}+\frac1{2|b|}+|\int_a^b\frac{\mathrm{d}y}{2y^2}|\le\frac1{|a|}\le1$. 而这类部分至多两段, 于是
+其模不超过 $\frac1{2\left|a\right|}+\frac1{2\left|b\right|}+\left|\int_a^b\frac{\mathrm{d}y}{2y^2}\right|\le\frac1{\left|a\right|}\le1$. 而这类部分至多两段, 于是
 
 $$
-|\int_a^b\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y|\le4,
+\left|\int_a^b\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y\right|\le4,
 $$
 
-从而 $\|\hat{f}_L\|_\infty\le4$, 代入不等式得 $L\le4C$ 对一切 $L>0$ 成立, 矛盾. 故 $\mathcal{F}$ 不是满射.
+从而 $\left\|\hat{f}_L\right\|_\infty\le4$, 代入不等式得 $L\le4C$ 对一切 $L>0$ 成立, 矛盾. 故 $\mathcal{F}$ 不是满射.
 
 $\blacksquare$
 
@@ -196,19 +196,19 @@ $\blacksquare$
 
 ## 3.2-13 (强范数下的算子有界性)
 
-设 $(E,\|\cdot\|)$ 是 Banach 空间, $(F,\|\cdot\|_1)$ 是赋范线性空间. 若 $F$ 上有第二个范数 $\|\cdot\|_2$ 使得 $(F,\|\cdot\|_2)$ 是 Banach 空间, 且 $\|\cdot\|_2$ 强于 $\|\cdot\|_1$, 证明: 任何 $E\mapsto(F,\|\cdot\|_1)$ 的有界线性算子 $T$ 也是 $E\mapsto(F,\|\cdot\|_2)$ 上的有界线性算子.
+设 $(E,\left\|\cdot\right\|)$ 是 Banach 空间, $(F,\left\|\cdot\right\|_1)$ 是赋范线性空间. 若 $F$ 上有第二个范数 $\left\|\cdot\right\|_2$ 使得 $(F,\left\|\cdot\right\|_2)$ 是 Banach 空间, 且 $\left\|\cdot\right\|_2$ 强于 $\left\|\cdot\right\|_1$, 证明: 任何 $E\mapsto(F,\left\|\cdot\right\|_1)$ 的有界线性算子 $T$ 也是 $E\mapsto(F,\left\|\cdot\right\|_2)$ 上的有界线性算子.
 
 ### 解答 3.2-13
 
-设 $T$ 关于 $\|\cdot\|_1$ 有界. 由**定义 3.2.2 (范数的强弱与等价)**, 存在 $c>0$ 使
+设 $T$ 关于 $\left\|\cdot\right\|_1$ 有界. 由**定义 3.2.2 (范数的强弱与等价)**, 存在 $c>0$ 使
 
 $$
-\|y\|_1\le{}c\|y\|_2,\quad\forall{}y\in{}F.
+\left\|y\right\|_1\le{}c\left\|y\right\|_2,\quad\forall{}y\in{}F.
 $$
 
-证 $T$ 关于 $\|\cdot\|_2$ 闭. 设 $x_n\to{}x_0$ 于 $E$, $Tx_n\to{}y_0$ 于 $\|\cdot\|_2$. 则 $\|Tx_n-y_0\|_1\le{}c\|Tx_n-y_0\|_2\to0$, 即 $Tx_n\to{}y_0$ 于 $\|\cdot\|_1$; 又 $T$ 关于 $\|\cdot\|_1$ 连续, 故 $Tx_n\to{}Tx_0$ 于 $\|\cdot\|_1$, 从而 $Tx_0=y_0$.
+证 $T$ 关于 $\left\|\cdot\right\|_2$ 闭. 设 $x_n\to{}x_0$ 于 $E$, $Tx_n\to{}y_0$ 于 $\left\|\cdot\right\|_2$. 则 $\left\|Tx_n-y_0\right\|_1\le{}c\left\|Tx_n-y_0\right\|_2\to0$, 即 $Tx_n\to{}y_0$ 于 $\left\|\cdot\right\|_1$; 又 $T$ 关于 $\left\|\cdot\right\|_1$ 连续, 故 $Tx_n\to{}Tx_0$ 于 $\left\|\cdot\right\|_1$, 从而 $Tx_0=y_0$.
 
-$E$ 与 $(F,\|\cdot\|_2)$ 都是 Banach 空间, 由**定理 3.2.5 (闭图像定理)**, $T$ 关于 $\|\cdot\|_2$ 有界.
+$E$ 与 $(F,\left\|\cdot\right\|_2)$ 都是 Banach 空间, 由**定理 3.2.5 (闭图像定理)**, $T$ 关于 $\left\|\cdot\right\|_2$ 有界.
 
 $\blacksquare$
 
@@ -223,7 +223,7 @@ $\blacksquare$
 证 $S$ 闭. 设 $f_n\to{}f$ 于 $C[0,1]$, $Sf_n\to{}g$ 于 $C[0,1]$. 由
 
 $$
-\|f_n-f\|_2\le\|f_n-f\|_\infty\to0,\quad\|Sf_n-g\|_2\le\|Sf_n-g\|_\infty\to0,
+\left\|f_n-f\right\|_2\le\left\|f_n-f\right\|_\infty\to0,\quad\left\|Sf_n-g\right\|_2\le\left\|Sf_n-g\right\|_\infty\to0,
 $$
 
 得 $f_n\to{}f$ 与 $Sf_n\to{}g$ 都于 $L^2[0,1]$ 成立; 又 $T$ 在 $L^2[0,1]$ 上连续, 故 $Tf_n\to{}Tf$ 于 $L^2[0,1]$, 结合极限唯一性得 $Tf=g$, 即 $Sf=g$.
@@ -231,7 +231,7 @@ $$
 $C[0,1]$ 是 Banach 空间, 由**定理 3.2.5 (闭图像定理)**, $S$ 有界, 于是
 
 $$
-\|Tf\|_\infty=\|Sf\|_\infty\le\|S\|\|f\|_\infty,\quad\forall{}f\in{}C[0,1],
+\left\|Tf\right\|_\infty=\left\|Sf\right\|_\infty\le\left\|S\right\|\left\|f\right\|_\infty,\quad\forall{}f\in{}C[0,1],
 $$
 
 即 $T$ 是 $C[0,1]$ 上的有界线性算子.
@@ -240,15 +240,15 @@ $\blacksquare$
 
 ## 3.2-15 (两个范数的强弱比较)
 
-设 $X$ 为线性空间, $\|\cdot\|_1,\|\cdot\|_2$ 是 $X$ 上的两个范数. 如果凡对 $\|\cdot\|_1$ 为连续的线性泛函, 也为 $\|\cdot\|_2$ 连续, 那么存在数 $c>0$, 使得对一切 $x\in{}X$,
+设 $X$ 为线性空间, $\left\|\cdot\right\|_1,\left\|\cdot\right\|_2$ 是 $X$ 上的两个范数. 如果凡对 $\left\|\cdot\right\|_1$ 为连续的线性泛函, 也为 $\left\|\cdot\right\|_2$ 连续, 那么存在数 $c>0$, 使得对一切 $x\in{}X$,
 
 $$
-\|x\|_1\le{}c\|x\|_2.
+\left\|x\right\|_1\le{}c\left\|x\right\|_2.
 $$
 
 ### 解答 3.2-15
 
-记 $X_1=(X,\|\cdot\|_1)$, $X_2=(X,\|\cdot\|_2)$, 其范数分别记 $\|\cdot\|_{1^*},\|\cdot\|_{2^*}$. 考虑恒等映射
+记 $X_1=(X,\left\|\cdot\right\|_1)$, $X_2=(X,\left\|\cdot\right\|_2)$, 其范数分别记 $\left\|\cdot\right\|_{1^*},\left\|\cdot\right\|_{2^*}$. 考虑恒等映射
 
 $$
 J:X_1^*\to{}X_2^*,\quad{}Jf=f.
@@ -259,7 +259,7 @@ $$
 证 $J$ 闭. 设 $f_n\to{}f$ 于 $X_1^*$, $Jf_n\to{}g$ 于 $X_2^*$. 对 $x\in{}X$,
 
 $$
-|f_n(x)-f(x)|\le\|f_n-f\|_{1^*}\|x\|_1\to0,\quad|f_n(x)-g(x)|\le\|f_n-g\|_{2^*}\|x\|_2\to0,
+\left|f_n(x)-f(x)\right|\le\left\|f_n-f\right\|_{1^*}\left\|x\right\|_1\to0,\quad\left|f_n(x)-g(x)\right|\le\left\|f_n-g\right\|_{2^*}\left\|x\right\|_2\to0,
 $$
 
 故 $f(x)=g(x)$ 对一切 $x\in{}X$ 成立, 即 $Jf=g$.
@@ -267,13 +267,13 @@ $$
 $X_1^*,X_2^*$ 都是 Banach 空间, 由**定理 3.2.5 (闭图像定理)**, $J$ 有界, 即存在 $K>0$ 使
 
 $$
-\|f\|_{2^*}\le{}K\|f\|_{1^*},\quad\forall{}f\in{}X_1^*.
+\left\|f\right\|_{2^*}\le{}K\left\|f\right\|_{1^*},\quad\forall{}f\in{}X_1^*.
 $$
 
 对 $x\in{}X$, 由**推论 2.3.3 (范数是对偶单位球上的最大模)**,
 
 $$
-\|x\|_1=\max_{\|f\|_{1^*}=1}|f(x)|\le\max_{\|f\|_{1^*}=1}\|f\|_{2^*}\|x\|_2\le{}K\|x\|_2,
+\left\|x\right\|_1=\max_{\left\|f\right\|_{1^*}=1}\left|f(x)\right|\le\max_{\left\|f\right\|_{1^*}=1}\left\|f\right\|_{2^*}\left\|x\right\|_2\le{}K\left\|x\right\|_2,
 $$
 
 取 $c=K$ 即得所证.
@@ -294,12 +294,12 @@ $$
 
 是 $X$ 中的 Cauchy 列, 它于 $\ell^2$ 收敛于 $x=(n^{-1})\notin{}X$.
 
-在 $X$ 上定义线性泛函 $f_n(x)=nx_n$. 由 $|f_n(x)|\le{}n\|x\|_2$ 得 $f_n\in{}B(X,Y)$ 且 $\|f_n\|=n$, 因为 $f_n(e_n)=n$ 而 $\|e_n\|_2=1$; 故 $\sup_n\|f_n\|=\infty$.
+在 $X$ 上定义线性泛函 $f_n(x)=nx_n$. 由 $\left|f_n(x)\right|\le{}n\left\|x\right\|_2$ 得 $f_n\in{}B(X,Y)$ 且 $\left\|f_n\right\|=n$, 因为 $f_n(e_n)=n$ 而 $\left\|e_n\right\|_2=1$; 故 $\sup_n\left\|f_n\right\|=\infty$.
 
 另一方面, 任给 $x\in{}X$, 存在 $N$ 使 $n>N$ 时 $x_n=0$, 于是
 
 $$
-\sup_{n}|f_n(x)|=\max_{1\le{}n\le{}N}n|x_n|<\infty.
+\sup_{n}\left|f_n(x)\right|=\max_{1\le{}n\le{}N}n\left|x_n\right|<\infty.
 $$
 
 即 $\{f_n\}$ 在每个 $x$ 处有界而算子范数无界. 这说明**定理 3.2.6 (共鸣定理)** 中 $X$ 的完备性不能去掉.
@@ -324,9 +324,9 @@ $$
 
 (i) $S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)\frac{\sin((2n+1)(t-s)/2)}{\sin((t-s)/2)}\mathrm{d}t$.
 
-(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\|S_n\|=\frac1\pi\int_0^{\pi}|\frac{\sin(2n+1)t}{\sin{}t}|\mathrm{d}t$.
+(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\left\|S_n\right\|=\frac1\pi\int_0^{\pi}\left|\frac{\sin(2n+1)t}{\sin{}t}\right|\mathrm{d}t$.
 
-(iii) $\lim_{n\to\infty}\|S_n\|=\infty$.
+(iii) $\lim_{n\to\infty}\left\|S_n\right\|=\infty$.
 
 (iv) 存在连续周期函数, 其 Fourier 级数不是一致收敛的.
 
@@ -365,83 +365,83 @@ $\blacksquare$
 (ii) 由 (i), $S_n$ 是线性算子. 任给 $x\in{}C_{2\pi}$,
 
 $$
-|S_nx(s)|\le\frac1{2\pi}\int_0^{2\pi}|x(t)||D_n(t-s)|\mathrm{d}t\le\|x\|_\infty\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u,
+\left|S_nx(s)\right|\le\frac1{2\pi}\int_0^{2\pi}\left|x(t)\right|\left|D_n(t-s)\right|\mathrm{d}t\le\left\|x\right\|_\infty\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u,
 $$
 
 其中末一步对 $t$ 作代换 $u=t-s$ 并用 $D_n$ 的 $2\pi$ 周期性.
 故 $S_n$ 有界; $S_nx$ 连续且以 $2\pi$ 为周期, 即 $S_n$ 是 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子.
 
-反之设 $\varepsilon>0$. $D_n$ 在 $[0,2\pi]$ 上连续, 故存在连续函数 $g$, $|g|\le1$, 使
+反之设 $\varepsilon>0$. $D_n$ 在 $[0,2\pi]$ 上连续, 故存在连续函数 $g$, $\left|g\right|\le1$, 使
 
 $$
-\int_0^{2\pi}|g(t)-\operatorname{sgn}{}D_n(t-s_0)||D_n(t-s_0)|\mathrm{d}t<\varepsilon.
+\int_0^{2\pi}\left|g(t)-\operatorname{sgn}{}D_n(t-s_0)\right|\left|D_n(t-s_0)\right|\mathrm{d}t<\varepsilon.
 $$
 
-由 $|\operatorname{sgn}{}D_n|\le1$ 得
+由 $\left|\operatorname{sgn}{}D_n\right|\le1$ 得
 
 $$
-|S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u|<\varepsilon.
+\left|S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u\right|<\varepsilon.
 $$
 
 于是
 
 $$
-\|S_n\|\ge|S_ng(s_0)|\ge\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u-\varepsilon.
+\left\|S_n\right\|\ge\left|S_ng(s_0)\right|\ge\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u-\varepsilon.
 $$
 
 令 $\varepsilon\to0$ 得
 
 $$
-\|S_n\|=\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u=\frac1\pi\int_0^{\pi}|\frac{\sin(2n+1)u}{\sin{}u}|\mathrm{d}u,
+\left\|S_n\right\|=\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u=\frac1\pi\int_0^{\pi}\left|\frac{\sin(2n+1)u}{\sin{}u}\right|\mathrm{d}u,
 $$
 
 最后一步作代换 $u=2v$ 并用 $D_n(2v)=\frac{\sin(2n+1)v}{\sin{}v}$.
 
 $\blacksquare$
 
-(iii) 由 $|\sin{}t|\le{}t$ ($0\le{}t\le\pi$) 得
+(iii) 由 $\left|\sin{}t\right|\le{}t$ ($0\le{}t\le\pi$) 得
 
 $$
-\|S_n\|\ge\frac1\pi\int_0^{\pi}\frac{|\sin(2n+1)t|}{t}\mathrm{d}t\overset{s=(2n+1)t}{=}\frac1\pi\int_0^{(2n+1)\pi}\frac{|\sin{}s|}{s}\mathrm{d}s.
+\left\|S_n\right\|\ge\frac1\pi\int_0^{\pi}\frac{\left|\sin(2n+1)t\right|}{t}\mathrm{d}t\overset{s=(2n+1)t}{=}\frac1\pi\int_0^{(2n+1)\pi}\frac{\left|\sin{}s\right|}{s}\mathrm{d}s.
 $$
 
-在每个 $[k\pi+\pi/6,k\pi+5\pi/6]$ ($k=0,1,\ldots,2n$) 上有 $|\sin{}s|\ge\frac12$, 故
+在每个 $[k\pi+\pi/6,k\pi+5\pi/6]$ ($k=0,1,\ldots,2n$) 上有 $\left|\sin{}s\right|\ge\frac12$, 故
 
 $$
-\int_0^{(2n+1)\pi}\frac{|\sin{}s|}{s}\mathrm{d}s\ge\sum_{k=0}^{2n}\frac12\cdot\frac{\pi/3}{(k+1)\pi}=\frac16\sum_{k=0}^{2n}\frac1{k+1}\ge\frac16\ln(2n+2).
+\int_0^{(2n+1)\pi}\frac{\left|\sin{}s\right|}{s}\mathrm{d}s\ge\sum_{k=0}^{2n}\frac12\cdot\frac{\pi/3}{(k+1)\pi}=\frac16\sum_{k=0}^{2n}\frac1{k+1}\ge\frac16\ln(2n+2).
 $$
 
-于是 $\|S_n\|\ge\frac1{6\pi}\ln(2n+2)\to\infty$.
+于是 $\left\|S_n\right\|\ge\frac1{6\pi}\ln(2n+2)\to\infty$.
 
 $\blacksquare$
 
-(iv) 设每个 $x\in{}C_{2\pi}$ 的 Fourier 级数都一致收敛, 则每个 $\{S_nx\}$ 在 $C_{2\pi}$ 中收敛, 从而 $\sup_n\|S_nx\|_\infty<\infty$. 由**定理 3.2.6 (共鸣定理)** (取 $X=Y=C_{2\pi}$, $T_n=S_n$), 有 $\sup_n\|S_n\|<\infty$, 与 (iii) 矛盾. 故存在连续周期函数, 其 Fourier 级数不是一致收敛的.
+(iv) 设每个 $x\in{}C_{2\pi}$ 的 Fourier 级数都一致收敛, 则每个 $\{S_nx\}$ 在 $C_{2\pi}$ 中收敛, 从而 $\sup_n\left\|S_nx\right\|_\infty<\infty$. 由**定理 3.2.6 (共鸣定理)** (取 $X=Y=C_{2\pi}$, $T_n=S_n$), 有 $\sup_n\left\|S_n\right\|<\infty$, 与 (iii) 矛盾. 故存在连续周期函数, 其 Fourier 级数不是一致收敛的.
 
 $\blacksquare$
 
 (v) 对 $x\in{}L^1[0,2\pi]$,
 
 $$
-\|S_nx\|_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}|x(t)||D_n(t-s)|\mathrm{d}t\,\mathrm{d}s=\|x\|_1\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u,
+\left\|S_nx\right\|_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}\left|x(t)\right|\left|D_n(t-s)\right|\mathrm{d}t\,\mathrm{d}s=\left\|x\right\|_1\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u,
 $$
 
 故 $S_n$ 是 $L^1[0,2\pi]$ 到自身的有界线性算子.
 
-取 $x_\varepsilon=\frac1{2\varepsilon}\chi_{(-\varepsilon,\varepsilon)}$, 则 $\|x_\varepsilon\|_1=1$. $D_n$ 在 $[0,2\pi]$ 上一致连续, 故
+取 $x_\varepsilon=\frac1{2\varepsilon}\chi_{(-\varepsilon,\varepsilon)}$, 则 $\left\|x_\varepsilon\right\|_1=1$. $D_n$ 在 $[0,2\pi]$ 上一致连续, 故
 
 $$
-\|S_nx_\varepsilon-\frac1{2\pi}D_n\|_1\to0\quad(\varepsilon\to0),
+\left\|S_nx_\varepsilon-\frac1{2\pi}D_n\right\|_1\to0\quad(\varepsilon\to0),
 $$
 
 于是
 
 $$
-\|S_n\|_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\|S_nx_\varepsilon\|_1=\frac1{2\pi}\int_0^{2\pi}|D_n(u)|\mathrm{d}u=\|S_n\|,
+\left\|S_n\right\|_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\left\|S_nx_\varepsilon\right\|_1=\frac1{2\pi}\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u=\left\|S_n\right\|,
 $$
 
 右端由 (iii) 趋于 $\infty$.
 
-设每个 $f\in{}L^1[0,2\pi]$ 的 Fourier 级数都在 $L^1[0,2\pi]$ 中收敛, 则 $\sup_n\|S_nf\|_1<\infty$ 对每个 $f$ 成立. 由**定理 3.2.6 (共鸣定理)** (取 $X=Y=L^1[0,2\pi]$), $\sup_n\|S_n\|_{L^1\to{}L^1}<\infty$, 与上式矛盾. 故存在可积函数, 其 Fourier 级数在 $L^1[0,2\pi]$ 中不收敛.
+设每个 $f\in{}L^1[0,2\pi]$ 的 Fourier 级数都在 $L^1[0,2\pi]$ 中收敛, 则 $\sup_n\left\|S_nf\right\|_1<\infty$ 对每个 $f$ 成立. 由**定理 3.2.6 (共鸣定理)** (取 $X=Y=L^1[0,2\pi]$), $\sup_n\left\|S_n\right\|_{L^1\to{}L^1}<\infty$, 与上式矛盾. 故存在可积函数, 其 Fourier 级数在 $L^1[0,2\pi]$ 中不收敛.
 
 $\blacksquare$
 
@@ -451,12 +451,12 @@ $\blacksquare$
 
 ### 解答 3.2-21
 
-记该映射为 $\tau$, $\hat{f}(n)=\frac1{2\pi}\int_0^{2\pi}f(t)\mathrm{e}^{-\mathrm{i}nt}\mathrm{d}t$. 由 $|\hat{f}(n)|\le\|f\|_1/(2\pi)$ 知 $\tau$ 是有界线性算子.
+记该映射为 $\tau$, $\hat{f}(n)=\frac1{2\pi}\int_0^{2\pi}f(t)\mathrm{e}^{-\mathrm{i}nt}\mathrm{d}t$. 由 $\left|\hat{f}(n)\right|\le\left\|f\right\|_1/(2\pi)$ 知 $\tau$ 是有界线性算子.
 
 若 $\tau$ 满射, 则由**定理 3.2.2 (Banach 逆算子定理)**, 存在 $C>0$ 使
 
 $$
-\|f\|_1\le{}C\|\hat{f}\|_\infty,\quad\forall{}f\in{}L^1([0,2\pi]).
+\left\|f\right\|_1\le{}C\left\|\hat{f}\right\|_\infty,\quad\forall{}f\in{}L^1([0,2\pi]).
 $$
 
 取 $f=D_n$ ($n\ge1$). 由
@@ -465,12 +465,12 @@ $$
 D_n(u)=\sum_{k=-n}^{n}\mathrm{e}^{\mathrm{i}ku}=\frac{\sin((2n+1)u/2)}{\sin(u/2)}
 $$
 
-得 $\hat{D}_n(k)=1$ ($|k|\le{}n$), 其余 Fourier 系数为零, 故 $\|\hat{D}_n\|_\infty=1$. 而由**习题 3.2-20** 的 (ii) 与 (iii),
+得 $\hat{D}_n(k)=1$ ($\left|k\right|\le{}n$), 其余 Fourier 系数为零, 故 $\left\|\hat{D}_n\right\|_\infty=1$. 而由**习题 3.2-20** 的 (ii) 与 (iii),
 
 $$
-\|D_n\|_1=\int_0^{2\pi}|D_n(u)|\mathrm{d}u=2\pi\|S_n\|\to\infty,
+\left\|D_n\right\|_1=\int_0^{2\pi}\left|D_n(u)\right|\mathrm{d}u=2\pi\left\|S_n\right\|\to\infty,
 $$
 
-取 $n$ 充分大即与 $\|D_n\|_1\le{}C$ 矛盾. 故 $\tau$ 不是满射.
+取 $n$ 充分大即与 $\left\|D_n\right\|_1\le{}C$ 矛盾. 故 $\tau$ 不是满射.
 
 $\blacksquare$

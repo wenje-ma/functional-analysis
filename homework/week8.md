@@ -10,19 +10,19 @@
 
 > **定义 2.1.2 (算子范数)**
 > 
-> 设 $T$ 为赋范线性空间 $X$ 到赋范线性空间 $Y$ 的有界算子, 称 $\|T\|=\sup_{x\neq0}\frac{\|Tx\|}{\|x\|}$ 为算子 $T$ 的范数. 对有界线性算子 $T$, 成立 $\|Tx\|\le\|T\|\|x\|,\quad\forall{}x\in{}X$.
+> 设 $T$ 为赋范线性空间 $X$ 到赋范线性空间 $Y$ 的有界算子, 称 $\left\|T\right\|=\sup_{x\neq0}\frac{\left\|Tx\right\|}{\left\|x\right\|}$ 为算子 $T$ 的范数. 对有界线性算子 $T$, 成立 $\left\|Tx\right\|\le\left\|T\right\|\left\|x\right\|,\quad\forall{}x\in{}X$.
 
 > **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
-> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\|f\|=\|f_0\|$.
+> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\left\|f\right\|=\left\|f_0\right\|$.
 
 > **推论 2.3.1 (范数可达的泛函)**
 > 
-> 对赋范线性空间 $X$ 中的非零元素 $x_0$, 存在 $f\in{}X^{*}$ 使得 $\|f\|=1$ 且 $f(x_0)=\|x_0\|$.
+> 对赋范线性空间 $X$ 中的非零元素 $x_0$, 存在 $f\in{}X^{*}$ 使得 $\left\|f\right\|=1$ 且 $f(x_0)=\left\|x_0\right\|$.
 
 > **推论 2.3.4 (闭线性子空间与点的分离)**
 > 
-> 设 $M$ 是赋范线性空间 $(X,\|\cdot\|)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^{*}$ 使得 $\|f\|=1$, $f(M)=0$, $f(x)=d(x,M)$.
+> 设 $M$ 是赋范线性空间 $(X,\left\|\cdot\right\|)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^{*}$ 使得 $\left\|f\right\|=1$, $f(M)=0$, $f(x)=d(x,M)$.
 
 > **定义 2.4.1 (凸集)**
 > 
@@ -38,23 +38,23 @@
 
 ## 2.3-1 (有限个给定值的线性泛函与范数估计)
 
-设 $E$ 是赋范线性空间, $x_1,x_2,\cdots,x_k\in{}E$, $\alpha_1,\alpha_2,\cdots,\alpha_k$ 是一组数. 在 $E$ 上存在线性泛函 $f$, 使得 $f(x_\nu)=\alpha_\nu$, $\nu=1,2,\cdots,k$, 证明: $\|f\|\le{}M$ 的充要条件是: 对于任意的一组数 $t_1,t_2,\cdots,t_k$, 成立
+设 $E$ 是赋范线性空间, $x_1,x_2,\cdots,x_k\in{}E$, $\alpha_1,\alpha_2,\cdots,\alpha_k$ 是一组数. 在 $E$ 上存在线性泛函 $f$, 使得 $f(x_\nu)=\alpha_\nu$, $\nu=1,2,\cdots,k$, 证明: $\left\|f\right\|\le{}M$ 的充要条件是: 对于任意的一组数 $t_1,t_2,\cdots,t_k$, 成立
 
 $$
-|\sum_{\nu=1}^{k}t_\nu\alpha_\nu|\le{}M\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\|.
+\left|\sum_{\nu=1}^{k}t_\nu\alpha_\nu\right|\le{}M\left\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\right\|.
 $$
 
 ### 解答 2.3-1
 
-必要性. 任给一组数 $t_1,\cdots,t_k$. 由 $f$ 的线性, $\sum_{\nu=1}^{k}t_\nu\alpha_\nu=\sum_{\nu=1}^{k}t_\nu{}f(x_\nu)=f(\sum_{\nu=1}^{k}t_\nu{}x_\nu)$, 再由**定义 2.1.2 (算子范数)** 中的 $|f(y)|\le\|f\|\|y\|$,
+必要性. 任给一组数 $t_1,\cdots,t_k$. 由 $f$ 的线性, $\sum_{\nu=1}^{k}t_\nu\alpha_\nu=\sum_{\nu=1}^{k}t_\nu{}f(x_\nu)=f(\sum_{\nu=1}^{k}t_\nu{}x_\nu)$, 再由**定义 2.1.2 (算子范数)** 中的 $\left|f(y)\right|\le\left\|f\right\|\left\|y\right\|$,
 
 $$
-|\sum_{\nu=1}^{k}t_\nu\alpha_\nu|=|f(\sum_{\nu=1}^{k}t_\nu{}x_\nu)|\le\|f\|\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\|\le{}M\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\|.
+\left|\sum_{\nu=1}^{k}t_\nu\alpha_\nu\right|=\left|f(\sum_{\nu=1}^{k}t_\nu{}x_\nu)\right|\le\left\|f\right\|\left\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\right\|\le{}M\left\|\sum_{\nu=1}^{k}t_\nu{}x_\nu\right\|.
 $$
 
 $\blacksquare$
 
-充分性. 记 $L_0=\operatorname{span}\{x_1,\cdots,x_k\}$, $f_0(x_\nu)=\alpha_\nu$, $x_\nu\in{L_0}$. 对 $y=\sum_{\nu=1}^{k}t_\nu{}x_\nu\in{L_0}$ 与数 $c$, 由不等式可知 $|f_0(y)|\le{}M\|y\|$ ($\forall{}y\in{L_0}$), 故 $f_0$ 是 $L_0$ 上的有界线性泛函, $\|f_0\|\le{}M$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $E$ 上的有界线性泛函 $f$, 使 $f|_{L_0}=f_0$ 且 $\|f\|=\|f_0\|\le{}M$; 特别地 $f(x_\nu)=f_0(x_\nu)=\alpha_\nu$ ($\nu=1,\cdots,k$).
+充分性. 记 $L_0=\operatorname{span}\{x_1,\cdots,x_k\}$, $f_0(x_\nu)=\alpha_\nu$, $x_\nu\in{L_0}$. 对 $y=\sum_{\nu=1}^{k}t_\nu{}x_\nu\in{L_0}$ 与数 $c$, 由不等式可知 $\left|f_0(y)\right|\le{}M\left\|y\right\|$ ($\forall{}y\in{L_0}$), 故 $f_0$ 是 $L_0$ 上的有界线性泛函, $\left\|f_0\right\|\le{}M$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $E$ 上的有界线性泛函 $f$, 使 $f|_{L_0}=f_0$ 且 $\left\|f\right\|=\left\|f_0\right\|\le{}M$; 特别地 $f(x_\nu)=f_0(x_\nu)=\alpha_\nu$ ($\nu=1,\cdots,k$).
 
 $\blacksquare$
 
@@ -86,7 +86,7 @@ $$
 
 $\blacksquare$
 
-(ii) 固定 $\alpha\in\Lambda$, 记 $M_\alpha=\overline{\operatorname{span}\{x_\beta:\beta\neq\alpha,\beta\in\Lambda\}}$, 它是 $X$ 的闭线性子空间. 由题设 $x_\alpha\notin{}M_\alpha$; 因 $M_\alpha$ 闭, 距离 $d(x_\alpha,M_\alpha)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $g_\alpha\in{}X^{*}$, 使 $\|g_\alpha\|=1$, $g_\alpha(M_\alpha)=0$, $g_\alpha(x_\alpha)=d(x_\alpha,M_\alpha)$. 令 $f_\alpha=g_\alpha/d(x_\alpha,M_\alpha)$. 则 $f_\alpha\in{}X^{*}$, $f_\alpha(x_\alpha)=1$; 而对 $\beta\neq\alpha$, 因 $x_\beta\in{}M_\alpha$, 有 $g_\alpha(x_\beta)=0$, 故 $f_\alpha(x_\beta)=0$. 于是 $f_\alpha(x_\beta)=\delta_{\alpha\beta}$ ($\forall\alpha,\beta\in\Lambda$), $\{x_\alpha\}$ 与 $\{f_\alpha\}$ 是对偶族.
+(ii) 固定 $\alpha\in\Lambda$, 记 $M_\alpha=\overline{\operatorname{span}\{x_\beta:\beta\neq\alpha,\beta\in\Lambda\}}$, 它是 $X$ 的闭线性子空间. 由题设 $x_\alpha\notin{}M_\alpha$; 因 $M_\alpha$ 闭, 距离 $d(x_\alpha,M_\alpha)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $g_\alpha\in{}X^{*}$, 使 $\left\|g_\alpha\right\|=1$, $g_\alpha(M_\alpha)=0$, $g_\alpha(x_\alpha)=d(x_\alpha,M_\alpha)$. 令 $f_\alpha=g_\alpha/d(x_\alpha,M_\alpha)$. 则 $f_\alpha\in{}X^{*}$, $f_\alpha(x_\alpha)=1$; 而对 $\beta\neq\alpha$, 因 $x_\beta\in{}M_\alpha$, 有 $g_\alpha(x_\beta)=0$, 故 $f_\alpha(x_\beta)=0$. 于是 $f_\alpha(x_\beta)=\delta_{\alpha\beta}$ ($\forall\alpha,\beta\in\Lambda$), $\{x_\alpha\}$ 与 $\{f_\alpha\}$ 是对偶族.
 
 $\blacksquare$
 
@@ -96,9 +96,9 @@ $\blacksquare$
 
 ## 2.3-3 ($X\times{}Y$ 与等价范数下的对偶分解)
 
-(i) 设 $X,Y$ 是两个赋范线性空间, 在 $X\times{}Y$ 上定义 $\|(x,y)\|=\max(\|x\|,\|y\|)$. 证明: 对于任意的 $F\in(X\times{}Y)^{*}$, 必定存在唯一的一对 $f\in{}X^{*}$, $g\in{}Y^{*}$, 使得 $F(x,y)=f(x)+g(y)$. 如果在 $X^{*}\times{}Y^{*}$ 上定义 $\|(f,g)\|=\|f\|+\|g\|$, 那么 $F\mapsto(f,g)$ 的映射是 $(X\times{}Y)^{*}$ 到 $X^{*}\times{}Y^{*}$ 的保范线性同构.
+(i) 设 $X,Y$ 是两个赋范线性空间, 在 $X\times{}Y$ 上定义 $\left\|(x,y)\right\|=\max(\left\|x\right\|,\left\|y\right\|)$. 证明: 对于任意的 $F\in(X\times{}Y)^{*}$, 必定存在唯一的一对 $f\in{}X^{*}$, $g\in{}Y^{*}$, 使得 $F(x,y)=f(x)+g(y)$. 如果在 $X^{*}\times{}Y^{*}$ 上定义 $\left\|(f,g)\right\|=\left\|f\right\|+\left\|g\right\|$, 那么 $F\mapsto(f,g)$ 的映射是 $(X\times{}Y)^{*}$ 到 $X^{*}\times{}Y^{*}$ 的保范线性同构.
 
-(ii) 设 $\|\cdot\|_1$, $\|\cdot\|_2$ 是线性空间 $X$ 上的两个范数, 记 $(X,\|\cdot\|_i)$ ($i=1,2$) 的对偶空间为 $X_i^{*}$, 并在 $X$ 上赋范数 $\|x\|=(\|x\|_1^2+\|x\|_2^2)^{\frac12}$. 证明: $F\in(X,\|\cdot\|)^{*}$ 成立的条件是存在 $f_i\in{}X_i^{*}$, 使得 $F=f_1+f_2$.
+(ii) 设 $\left\|\cdot\right\|_1$, $\left\|\cdot\right\|_2$ 是线性空间 $X$ 上的两个范数, 记 $(X,\left\|\cdot\right\|_i)$ ($i=1,2$) 的对偶空间为 $X_i^{*}$, 并在 $X$ 上赋范数 $\left\|x\right\|=(\left\|x\right\|_1^2+\left\|x\right\|_2^2)^{\frac12}$. 证明: $F\in(X,\left\|\cdot\right\|)^{*}$ 成立的条件是存在 $f_i\in{}X_i^{*}$, 使得 $F=f_1+f_2$.
 
 ### 解答 2.3-3
 
@@ -117,16 +117,16 @@ $\blacksquare$
 保范性. 一方面,
 
 $$
-|F(x,y)|\le|f(x)|+|g(y)|\le\|f\|+\|g\|,
+\left|F(x,y)\right|\le\left|f(x)\right|+\left|g(y)\right|\le\left\|f\right\|+\left\|g\right\|,
 $$
 
-故 $\|F\|\le\|f\|+\|g\|$. 另一方面任给 $\varepsilon>0$: 若 $f\neq0$, 取向量 $u\in{}X$ 满足 $\|u\|=1$, 使 $|f(u)|>\|f\|-\varepsilon$; 同法取 $v\in{}Y$ 使 $|g(v)|>\|g\|-\varepsilon$. 于是
+故 $\left\|F\right\|\le\left\|f\right\|+\left\|g\right\|$. 另一方面任给 $\varepsilon>0$: 若 $f\neq0$, 取向量 $u\in{}X$ 满足 $\left\|u\right\|=1$, 使 $\left|f(u)\right|>\left\|f\right\|-\varepsilon$; 同法取 $v\in{}Y$ 使 $\left|g(v)\right|>\left\|g\right\|-\varepsilon$. 于是
 
 $$
-\|F\|\ge|F(u,v)|=|f(u)+g(v)|>\|f\|+\|g\|-2\varepsilon,
+\left\|F\right\|\ge\left|F(u,v)\right|=\left|f(u)+g(v)\right|>\left\|f\right\|+\left\|g\right\|-2\varepsilon,
 $$
 
-令 $\varepsilon\to0$ 得 $\|F\|\ge\|f\|+\|g\|$. 故 $\|F\|=\|f\|+\|g\|$.
+令 $\varepsilon\to0$ 得 $\left\|F\right\|\ge\left\|f\right\|+\left\|g\right\|$. 故 $\left\|F\right\|=\left\|f\right\|+\left\|g\right\|$.
 
 $\blacksquare$
 
@@ -134,16 +134,16 @@ $\blacksquare$
 
 $\blacksquare$
 
-(ii) 设 $f_i\in{}X_i^{*}$ ($i=1,2$), $F=f_1+f_2$, 其中 $\|f_i\|_i$ 表示 $f_i$ 在 $X_i^{*}$ 中的范数. 对任意 $x\in{}X$, 用 Cauchy-Schwarz 不等式,
+(ii) 设 $f_i\in{}X_i^{*}$ ($i=1,2$), $F=f_1+f_2$, 其中 $\left\|f_i\right\|_i$ 表示 $f_i$ 在 $X_i^{*}$ 中的范数. 对任意 $x\in{}X$, 用 Cauchy-Schwarz 不等式,
 
 $$
 \begin{aligned}
-&\quad\;|F(x)|\le|f_1(x)|+|f_2(x)|\le\|f_1\|_1\|x\|_1+\|f_2\|_2\|x\|_2\\
-&\le(\|f_1\|_1^2+\|f_2\|_2^2)^{\frac12}(\|x\|_1^2+\|x\|_2^2)^{\frac12}=(\|f_1\|_1^2+\|f_2\|_2^2)^{\frac12}\|x\|,
+&\quad\;\left|F(x)\right|\le\left|f_1(x)\right|+\left|f_2(x)\right|\le\left\|f_1\right\|_1\left\|x\right\|_1+\left\|f_2\right\|_2\left\|x\right\|_2\\
+&\le(\left\|f_1\right\|_1^2+\left\|f_2\right\|_2^2)^{\frac12}(\left\|x\right\|_1^2+\left\|x\right\|_2^2)^{\frac12}=(\left\|f_1\right\|_1^2+\left\|f_2\right\|_2^2)^{\frac12}\left\|x\right\|,
 \end{aligned}
 $$
 
-易证 $F$ 线性, 上式知 $F$ 有界, 故 $F\in(X,\|\cdot\|)^{*}$.
+易证 $F$ 线性, 上式知 $F$ 有界, 故 $F\in(X,\left\|\cdot\right\|)^{*}$.
 
 $\blacksquare$
 
@@ -157,7 +157,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-设 $X$ 无穷维, 取 $X$ 中线性无关序列 $x_1,x_2,\cdots$, 令 $M_0=\{0\}$, $M_n=\operatorname{span}\{x_1,\cdots,x_n\}$ ($n\ge1$). 由**定理 1.4.2 (有限维赋范线性空间完备)**, $M_n$ 完备; 而完备子集是闭集, 故 $M_n$ 是 $X$ 的闭线性子空间. 因 $x_{n+1}\notin{}M_n$, 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $f_{n+1}\in{}X^{*}$, 使 $\|f_{n+1}\|=1$, $f_{n+1}(M_n)=0$, $f_{n+1}(x_{n+1})=d(x_{n+1},M_n)>0$. 特别地 $f_j(x_i)=0$ ($i<{}j$), $f_j(x_j)>0$ ($j\ge1$).
+设 $X$ 无穷维, 取 $X$ 中线性无关序列 $x_1,x_2,\cdots$, 令 $M_0=\{0\}$, $M_n=\operatorname{span}\{x_1,\cdots,x_n\}$ ($n\ge1$). 由**定理 1.4.2 (有限维赋范线性空间完备)**, $M_n$ 完备; 而完备子集是闭集, 故 $M_n$ 是 $X$ 的闭线性子空间. 因 $x_{n+1}\notin{}M_n$, 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $f_{n+1}\in{}X^{*}$, 使 $\left\|f_{n+1}\right\|=1$, $f_{n+1}(M_n)=0$, $f_{n+1}(x_{n+1})=d(x_{n+1},M_n)>0$. 特别地 $f_j(x_i)=0$ ($i<{}j$), $f_j(x_j)>0$ ($j\ge1$).
 
 任给 $n\ge1$, 设 $\sum_{j=1}^{n}c_jf_j=0$. 依次用 $x_1,\cdots,x_n$ 作用于两端. 由 $f_j(x_i)=0$ ($i<{}j$) 与 $f_j(x_j)>0$ ($j\ge1$),
 
@@ -177,20 +177,20 @@ $\blacksquare$
 
 ### 解答 2.3-5
 
-取 $x_0\in{}X$, $x_0\neq0$. 由**推论 2.3.1 (范数可达的泛函)**, 存在 $f\in{}X^{*}$, $\|f\|=1$, $f(x_0)=\|x_0\|$. 令 $f_1=f/\|x_0\|$, 则 $f_1\in{}X^{*}$, $f_1(x_0)=1$, $\|f_1\|=1/\|x_0\|$.
+取 $x_0\in{}X$, $x_0\neq0$. 由**推论 2.3.1 (范数可达的泛函)**, 存在 $f\in{}X^{*}$, $\left\|f\right\|=1$, $f(x_0)=\left\|x_0\right\|$. 令 $f_1=f/\left\|x_0\right\|$, 则 $f_1\in{}X^{*}$, $f_1(x_0)=1$, $\left\|f_1\right\|=1/\left\|x_0\right\|$.
 
 设 $\{y_n\}$ 是 $Y$ 中的基本列. 对每个 $n$, 令 $T_nx=f_1(x)y_n$ ($x\in{}X$). 则 $T_n$ 线性, 且由**定义 2.1.2 (算子范数)** 中的估计,
 
 $$
-\|T_nx\|=|f_1(x)|\|y_n\|\le\|f_1\|\|y_n\|\|x\|,
+\left\|T_nx\right\|=\left|f_1(x)\right|\left\|y_n\right\|\le\left\|f_1\right\|\left\|y_n\right\|\left\|x\right\|,
 $$
 
-故 $T_n\in\mathfrak{B}(X,Y)$, $\|T_n\|\le\|f_1\|\|y_n\|$; 于是 $\|T_n-T_m\|\le\|f_1\|\|y_n-y_m\|$, $\{T_n\}$ 是 $\mathfrak{B}(X,Y)$ 中的基本列.
+故 $T_n\in\mathfrak{B}(X,Y)$, $\left\|T_n\right\|\le\left\|f_1\right\|\left\|y_n\right\|$; 于是 $\left\|T_n-T_m\right\|\le\left\|f_1\right\|\left\|y_n-y_m\right\|$, $\{T_n\}$ 是 $\mathfrak{B}(X,Y)$ 中的基本列.
 
-由 $\mathfrak{B}(X,Y)$ 完备, 存在 $T\in\mathfrak{B}(X,Y)$ 使 $\|T_n-T\|\to0$. 由 $f_1(x_0)=1$ 得 $y_n=T_nx_0$, 故
+由 $\mathfrak{B}(X,Y)$ 完备, 存在 $T\in\mathfrak{B}(X,Y)$ 使 $\left\|T_n-T\right\|\to0$. 由 $f_1(x_0)=1$ 得 $y_n=T_nx_0$, 故
 
 $$
-\|y_n-y\|:=\|y_n-Tx_0\|=\|T_nx_0-Tx_0\|\le\|T_n-T\|\|x_0\|\to0,
+\left\|y_n-y\right\|:=\left\|y_n-Tx_0\right\|=\left\|T_nx_0-Tx_0\right\|\le\left\|T_n-T\right\|\left\|x_0\right\|\to0,
 $$
 
 即 $\{y_n\}$ 收敛于 $y\in{}Y$. 因此 $Y$ 中每个基本列都收敛, $Y$ 是 Banach 空间.
@@ -199,11 +199,11 @@ $\blacksquare$
 
 ## 2.3-6 ($l^{\infty}$ 值算子的保范延拓)
 
-设 $L$ 是赋范线性空间 $X$ 的子空间, $T\in\mathfrak{B}(L,l^{\infty})$, 证明: 存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\|\widetilde{T}\|=\|T\|$.
+设 $L$ 是赋范线性空间 $X$ 的子空间, $T\in\mathfrak{B}(L,l^{\infty})$, 证明: 存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\left\|\widetilde{T}\right\|=\left\|T\right\|$.
 
 ### 解答 2.3-6
 
-将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (Hahn-Banach 延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\|\widetilde{T}\|=\|T\|$.
+将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (Hahn-Banach 延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\left\|\widetilde{T}\right\|=\left\|T\right\|$.
 
 $\blacksquare$
 
@@ -219,23 +219,23 @@ $$
 
 ### 解答 2.3-11
 
-对每个 $n$, $|x_n\alpha_n|\le\|x\|_{l^\infty}|\alpha_n|$, 而 $\sum_{n=1}^{\infty}|\alpha_n|=\|\alpha\|_1<\infty$, 故级数 $\sum_{n=1}^{\infty}x_n\alpha_n$ 绝对收敛. 由级数的线性运算, $f$ 是 $l^{\infty}$ 上的线性泛函; 且
+对每个 $n$, $\left|x_n\alpha_n\right|\le\left\|x\right\|_{l^\infty}\left|\alpha_n\right|$, 而 $\sum_{n=1}^{\infty}\left|\alpha_n\right|=\left\|\alpha\right\|_1<\infty$, 故级数 $\sum_{n=1}^{\infty}x_n\alpha_n$ 绝对收敛. 由级数的线性运算, $f$ 是 $l^{\infty}$ 上的线性泛函; 且
 
 $$
-|f(x)|\le\sum_{n=1}^{\infty}|x_n||\alpha_n|\le\|x\|_{l^\infty}\|\alpha\|_1,
+\left|f(x)\right|\le\sum_{n=1}^{\infty}\left|x_n\right|\left|\alpha_n\right|\le\left\|x\right\|_{l^\infty}\left\|\alpha\right\|_1,
 $$
 
-故 $f$ 连续, $\|f\|\le\|\alpha\|_1$.
+故 $f$ 连续, $\left\|f\right\|\le\left\|\alpha\right\|_1$.
 
 $\blacksquare$
 
 令 $M=\{x\in{}l^{\infty}:\lim_{n\to\infty}x_n=0\}$, $x_0=(1,1,\cdots)$, 则 $M$ 是 $l^{\infty}$ 的闭线性子空间. 对任意 $x\in{}M$,
 
 $$
-\|x_0-x\|_{l^\infty}=\sup_{n\ge1}|1-x_n|\ge\lim_{n\to\infty}|1-x_n|=1,
+\left\|x_0-x\right\|_{l^\infty}=\sup_{n\ge1}\left|1-x_n\right|\ge\lim_{n\to\infty}\left|1-x_n\right|=1,
 $$
 
-而取 $x=0\in{}M$ 得 $\|x_0\|=1$, 故 $d(x_0,M)=1$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $f\in(l^{\infty})^{*}$, 使 $\|f\|=1$, $f(M)=0$, $f(x_0)=1$. 特别地, 对每个 $n$, 因 $e_n\in{}M$, 有 $f(e_n)=0$.
+而取 $x=0\in{}M$ 得 $\left\|x_0\right\|=1$, 故 $d(x_0,M)=1$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $f\in(l^{\infty})^{*}$, 使 $\left\|f\right\|=1$, $f(M)=0$, $f(x_0)=1$. 特别地, 对每个 $n$, 因 $e_n\in{}M$, 有 $f(e_n)=0$.
 
 若存在 $\alpha\in{}l^1$ 使 $f(x)=\sum_{n=1}^{\infty}x_n\alpha_n$ ($\forall{}x\in{}l^{\infty}$), 则在该式中取 $x=e_n$ 得 $\alpha_n=f(e_n)=0$ ($\forall{}n$), 故 $\alpha=0$, 从而 $f=0$, 与 $f(x_0)=1$ 矛盾. 所以这个 $f$ 不能表示成上述形式.
 
@@ -289,7 +289,7 @@ $$
 
 在 $z\in\partial\Omega$ 上是一致趋于 $1$ 的 (这一结论来自边界 $\partial\Omega$ 是光滑的).
 
-(vi) 证明: 当 $Q$ 到边界的距离趋于 $0$ 时, $\|\psi_Q-\psi_{Q'}\|$ 趋于 $0$, 且 $k_P(Q)-k_P(Q')$ 趋于 $0$.
+(vi) 证明: 当 $Q$ 到边界的距离趋于 $0$ 时, $\left\|\psi_Q-\psi_{Q'}\right\|$ 趋于 $0$, 且 $k_P(Q)-k_P(Q')$ 趋于 $0$.
 
 (vii) 证明: $k_P(Q)$ 是一个 $\Omega$ 上的调和函数, 并且在 $\overline{\Omega}$ 上连续, 在边界上的值为 $\frac{1}{2\pi}\ln{}d(P,Q)$.
 
@@ -303,21 +303,21 @@ $$
 
 ### 解答 2.3-12
 
-按**定义 2.4.1 (凸集)**, (i) 有界性. 由调和函数的极大模原理, $|u(P)|\le\max_{z\in\partial\Omega}|u(z)|=\|g\|_{C(\partial\Omega)}$, 故
+按**定义 2.4.1 (凸集)**, (i) 有界性. 由调和函数的极大模原理, $\left|u(P)\right|\le\max_{z\in\partial\Omega}\left|u(z)\right|=\left\|g\right\|_{C(\partial\Omega)}$, 故
 
 $$
-|l_P(g)|\le\|g\|,\quad\forall{}g\in{}B_0,
+\left|l_P(g)\right|\le\left\|g\right\|,\quad\forall{}g\in{}B_0,
 $$
 
-即 $l_P$ 有界, $\|l_P\|\le1$.
+即 $l_P$ 有界, $\left\|l_P\right\|\le1$.
 
 $\blacksquare$
 
-计算范数. 取 $g\equiv1$, 则 $g\in{}B_0$, 其解为 $u\equiv1$. 于是 $\|g\|=1$, $l_P(g)=1$, 故 $\|l_P\|\ge1$. 结合上面的结果得 $\|l_P\|=1$.
+计算范数. 取 $g\equiv1$, 则 $g\in{}B_0$, 其解为 $u\equiv1$. 于是 $\left\|g\right\|=1$, $l_P(g)=1$, 故 $\left\|l_P\right\|\ge1$. 结合上面的结果得 $\left\|l_P\right\|=1$.
 
 $\blacksquare$
 
-(ii) $B=C(\partial\Omega)$ 按上确界范数是赋范线性空间, $B_0$ 是它的线性子空间. 由 (i), $l_P$ 是 $B_0$ 上的有界线性泛函. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $B$ 上的有界线性泛函 $l_P$ 使 $l_P|_{B_0}$ 等于原来的 $l_P$ 且 $\|l_P\|=1$, 即 $l_P$ 保范地延拓到整个 $B$ 上.
+(ii) $B=C(\partial\Omega)$ 按上确界范数是赋范线性空间, $B_0$ 是它的线性子空间. 由 (i), $l_P$ 是 $B_0$ 上的有界线性泛函. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $B$ 上的有界线性泛函 $l_P$ 使 $l_P|_{B_0}$ 等于原来的 $l_P$ 且 $\left\|l_P\right\|=1$, 即 $l_P$ 保范地延拓到整个 $B$ 上.
 
 $\blacksquare$
 
@@ -364,7 +364,7 @@ $\blacksquare$
 (vi) 由所承认的一致收敛, 当 $Q$ 到 $\partial\Omega$ 的距离趋于 $0$ 时,
 
 $$
-\|\psi_Q-\psi_{Q'}\|_{C(\partial\Omega)}=\sup_{z\in\partial\Omega}|\ln\frac{d(z,Q)}{d(z,Q')}|\to0,
+\left\|\psi_Q-\psi_{Q'}\right\|_{C(\partial\Omega)}=\sup_{z\in\partial\Omega}\left|\ln\frac{d(z,Q)}{d(z,Q')}\right|\to0,
 $$
 
 因 $\frac{d(z,Q)}{d(z,Q')}$ 在 $\partial\Omega$ 上一致趋于 $1$, 且 $\ln$ 在 $[\frac12,2]$ 上一致连续.
@@ -377,7 +377,7 @@ $$
 k_P(Q)-k_P(Q')=\frac{1}{2\pi}l_P(\psi_Q-\psi_{Q'}),
 $$
 
-故 $|k_P(Q)-k_P(Q')|\le\frac{1}{2\pi}\|l_P\|\|\psi_Q-\psi_{Q'}\|=\frac{1}{2\pi}\|\psi_Q-\psi_{Q'}\|\to0$.
+故 $\left|k_P(Q)-k_P(Q')\right|\le\frac{1}{2\pi}\left\|l_P\right\|\left\|\psi_Q-\psi_{Q'}\right\|=\frac{1}{2\pi}\left\|\psi_Q-\psi_{Q'}\right\|\to0$.
 
 $\blacksquare$
 
@@ -417,22 +417,22 @@ $$
 0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})\mathrm{d}s.
 $$
 
-在 $\partial{}B(P,\varepsilon)$ 上, $\nu$ 指向球心 $P$, 即 $\nu=-\frac{Q-P}{|Q-P|}$, 且 $r=|Q-P|=\varepsilon$. 由 $G(P,Q)=-\frac{1}{2\pi}\ln{}r+k_P(Q)$ 与 $k_P$ 二阶连续可微,
+在 $\partial{}B(P,\varepsilon)$ 上, $\nu$ 指向球心 $P$, 即 $\nu=-\frac{Q-P}{\left|Q-P\right|}$, 且 $r=\left|Q-P\right|=\varepsilon$. 由 $G(P,Q)=-\frac{1}{2\pi}\ln{}r+k_P(Q)$ 与 $k_P$ 二阶连续可微,
 
 $$
-\frac{\partial{}G}{\partial\nu}=\frac{1}{2\pi{}r}+\frac{\partial{}k_P}{\partial\nu},\quad|G(P,Q)|\le\frac{1}{2\pi}|\ln{}r|+C,
+\frac{\partial{}G}{\partial\nu}=\frac{1}{2\pi{}r}+\frac{\partial{}k_P}{\partial\nu},\quad\left|G(P,Q)\right|\le\frac{1}{2\pi}\left|\ln{}r\right|+C,
 $$
 
-其中 $C=\sup_{\overline{\Omega}}|k_P|$. 于是
+其中 $C=\sup_{\overline{\Omega}}\left|k_P\right|$. 于是
 
 $$
 \int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s=\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s.
 $$
 
-因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $|\frac{\partial{}k_P}{\partial\nu}|\le{}M_1$, 故第二项满足 $|\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s|\le2\pi\varepsilon\max_{\overline{\Omega}}|h|{M}_1\to0$. 又
+因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\left|\frac{\partial{}k_P}{\partial\nu}\right|\le{}M_1$, 故第二项满足 $\left|\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\right|\le2\pi\varepsilon\max_{\overline{\Omega}}\left|h\right|{M}_1\to0$. 又
 
 $$
-|\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s|\le2\pi\varepsilon(\frac{|\ln\varepsilon|}{2\pi}+C)\max_{\overline{\Omega}}|\nabla{}h|\to0.
+\left|\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s\right|\le2\pi\varepsilon(\frac{\left|\ln\varepsilon\right|}{2\pi}+C)\max_{\overline{\Omega}}\left|\nabla{}h\right|\to0.
 $$
 
 于是 $0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s+h(P)$, 即
@@ -485,27 +485,27 @@ $\blacksquare$
 
 $\blacksquare$
 
-(iii) 先设半空间 $\{x:f(x)\ge{}c\}$ 有内点 $x_0$, 即存在 $\rho>0$ 使 $B(x_0,\rho)\subset\{x:f(x)\ge{}c\}$. 任给 $u\in{}V$, $\|u\|<\rho$, 则 $x_0+u$ 与 $x_0-u$ 都属于该半空间, 故 $f(x_0)+f(u)\ge{}c$ 且 $f(x_0)-f(u)\ge{}c$, 即
+(iii) 先设半空间 $\{x:f(x)\ge{}c\}$ 有内点 $x_0$, 即存在 $\rho>0$ 使 $B(x_0,\rho)\subset\{x:f(x)\ge{}c\}$. 任给 $u\in{}V$, $\left\|u\right\|<\rho$, 则 $x_0+u$ 与 $x_0-u$ 都属于该半空间, 故 $f(x_0)+f(u)\ge{}c$ 且 $f(x_0)-f(u)\ge{}c$, 即
 
 $$
-|f(u)|\le{}f(x_0)-c,\quad\forall{}u\in{}B(0,\rho).
+\left|f(u)\right|\le{}f(x_0)-c,\quad\forall{}u\in{}B(0,\rho).
 $$
 
 故 $f$ 在原点邻域内有界, 从而 $f$ 连续.
 
 $\blacksquare$
 
-对 $\{x:f(x)\le{}c\}$ 有内点的情形, 把 $f$ 换成 $-f$ 即可; 对 $\{x:f(x)>c\}$ 有内点的情形, 由 $x_0\pm{}u$ 属于该半空间得 $f(x_0)+f(u)>c$ 与 $f(x_0)-f(u)>c$, 同样得 $|f(u)|\le{}f(x_0)-c$ ($\|u\|<\rho$), 故 $f$ 连续; 对 $\{x:f(x)<{}c\}$ 有内点的情形再用 $-f$ 归结.
+对 $\{x:f(x)\le{}c\}$ 有内点的情形, 把 $f$ 换成 $-f$ 即可; 对 $\{x:f(x)>c\}$ 有内点的情形, 由 $x_0\pm{}u$ 属于该半空间得 $f(x_0)+f(u)>c$ 与 $f(x_0)-f(u)>c$, 同样得 $\left|f(u)\right|\le{}f(x_0)-c$ ($\left\|u\right\|<\rho$), 故 $f$ 连续; 对 $\{x:f(x)<{}c\}$ 有内点的情形再用 $-f$ 归结.
 
 $\blacksquare$
 
-最后设 $V_c(f)$ 有内点 $x_0$, 即存在 $\rho>0$ 使 $B(x_0,\rho)\subset{}V_c(f)$. 则对 $\|u\|<\rho$, $f(x_0+u)=f(x_0-u)=c$, 相减得 $f(u)=0$. 于是 $f$ 在 $B(0,\rho)$ 上恒为 $0$, 故 $f$ 连续.
+最后设 $V_c(f)$ 有内点 $x_0$, 即存在 $\rho>0$ 使 $B(x_0,\rho)\subset{}V_c(f)$. 则对 $\left\|u\right\|<\rho$, $f(x_0+u)=f(x_0-u)=c$, 相减得 $f(u)=0$. 于是 $f$ 在 $B(0,\rho)$ 上恒为 $0$, 故 $f$ 连续.
 
 $\blacksquare$
 
 ## 2.4-3 (吸收闭凸集的 Minkowski 泛函)
 
-设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p(x)$ 是 $M$ 的 Minkowski 泛函, 那么 $p(x)$ 是下半连续的, 且有 $M=\{x\in{}X:p(x)\le1\}$. 此外, 如果 $M$ 还是有界的, 那么 $p(x)$ 满足 $p(x)=0rightarrow{}x=0$.
+设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p(x)$ 是 $M$ 的 Minkowski 泛函, 那么 $p(x)$ 是下半连续的, 且有 $M=\{x\in{}X:p(x)\le1\}$. 此外, 如果 $M$ 还是有界的, 那么 $p(x)$ 满足 $p(x)=0\Leftrightarrow{}x=0$.
 
 ### 解答 2.4-3
 
@@ -539,7 +539,7 @@ $M=\{x:p(x)\le1\}$. 由 $\{x:p(x)\le\lambda\}=\lambda{}M$ 取 $\lambda=1$.
 
 $\blacksquare$
 
-设 $M$ 有界, 则存在 $R>0$ 使 $M\subset{}B(0,R)$. 若 $p(x)=0$, 则 $\inf\{\alpha:\alpha>0,\alpha^{-1}x\in{}M\}=0$, 说明对任意的 $\alpha$, $\alpha^{-1}x\in{}M$ 均成立, 故 $x=0$; 反之 $p(0)=0$ 显然. 于是 $p(x)=0rightarrow{}x=0$.
+设 $M$ 有界, 则存在 $R>0$ 使 $M\subset{}B(0,R)$. 若 $p(x)=0$, 则 $\inf\{\alpha:\alpha>0,\alpha^{-1}x\in{}M\}=0$, 说明对任意的 $\alpha$, $\alpha^{-1}x\in{}M$ 均成立, 故 $x=0$; 反之 $p(0)=0$ 显然. 于是 $p(x)=0\Leftrightarrow{}x=0$.
 
 $\blacksquare$
 
@@ -547,13 +547,13 @@ $\blacksquare$
 
 设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的真凸子集, $0\in{}M^{\circ}$, $p(x)$ 是 $M$ 的 Minkowski 泛函, 证明:
 
-(i) $x\in{}M^{\circ}rightarrow{}p(x)<1$;
+(i) $x\in{}M^{\circ}\Leftrightarrow{}p(x)<1$;
 
 (ii) $\overline{M^{\circ}}=\overline{M}$.
 
 ### 解答 2.4-4
 
-(i) 设 $x\in{}M^{\circ}$. 若 $x=0$, 则 $p(x)=p(0)=0<1$. 若 $x\neq0$, 则存在 $\rho>0$ 使 $B(x,\rho)\subset{}M$. 取 $\delta=\frac{\rho}{2\|x\|}>0$, 则 $\|\delta{}x\|\le\frac\rho2<\rho$, 故 $(1+\delta)x=x+\delta{}x\in{}M$, 从而由**命题 2.4.3 (吸收凸集的 Minkowski 泛函)** 中 $M\subset\{x:p(x)\le1\}$ 得 $p((1+\delta)x)\le1$; 由 $p$ 的正齐次性, $(1+\delta)p(x)\le1$, 即 $p(x)\le\frac{1}{1+\delta}<1$.
+(i) 设 $x\in{}M^{\circ}$. 若 $x=0$, 则 $p(x)=p(0)=0<1$. 若 $x\neq0$, 则存在 $\rho>0$ 使 $B(x,\rho)\subset{}M$. 取 $\delta=\frac{\rho}{2\left\|x\right\|}>0$, 则 $\left\|\delta{}x\right\|\le\frac\rho2<\rho$, 故 $(1+\delta)x=x+\delta{}x\in{}M$, 从而由**命题 2.4.3 (吸收凸集的 Minkowski 泛函)** 中 $M\subset\{x:p(x)\le1\}$ 得 $p((1+\delta)x)\le1$; 由 $p$ 的正齐次性, $(1+\delta)p(x)\le1$, 即 $p(x)\le\frac{1}{1+\delta}<1$.
 
 $\blacksquare$
 
