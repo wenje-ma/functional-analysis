@@ -10,7 +10,7 @@
 
 > **习题 1.2-13 (内积空间的可数直和)**
 > 
-> 设 $R_n$ 都是内积空间, $R=\{\{x_n\}:x_n\in{}R_n,\sum_n\lVert{}x_n\rVert^2<\infty\}$ 按 $\lang\{x_n\},\{y_n\}\rang=\sum_n\lang{}x_n,y_n\rang$ 成为内积空间; 若每个 $R_n$ 是 Hilbert 空间, 则 $R$ 也是 Hilbert 空间.
+> 设 $R_n$ 都是内积空间, $R=\{\{x_n\}:x_n\in{}R_n,\sum_n\lV{}x_n\rV^2<\infty\}$ 按 $\lang\{x_n\},\{y_n\}\rang=\sum_n\lang{}x_n,y_n\rang$ 成为内积空间; 若每个 $R_n$ 是 Hilbert 空间, 则 $R$ 也是 Hilbert 空间.
 
 > **定义 1.2.1 (Hamel 基与维数)**
 > 
@@ -18,27 +18,27 @@
 
 > **定义 1.2.2 (半范数与范数)**
 > 
-> 设 $X$ 是 $\mathbb{K}$ 上的线性空间. 若每个 $x\in{}X$ 对应实数 $\lVert{}x\rVert$, 满足 (i) $\lVert{}x\rVert\ge0$; (ii) $\lVert\alpha{}x\rVert=\lvert\alpha\rvert\lVert{}x\rVert$; (iii) $\lVert{}x+y\rVert\le\lVert{}x\rVert+\lVert{}y\rVert$, 则称 $\lVert\cdot\rVert$ 为半范数. 若还满足 $\lVert{}x\rVert=0\Leftrightarrow{}x=0$, 则称 $\lVert\cdot\rVert$ 为范数, $(X,\lVert\cdot\rVert)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\lVert{}x-y\rVert$, 且 $\lVert\cdot\rVert$ 在该度量拓扑下连续.
+> 设 $X$ 是 $\bb{K}$ 上的线性空间. 若每个 $x\in{}X$ 对应实数 $\lV{}x\rV$, 满足 (i) $\lV{}x\rV\ge0$; (ii) $\lV\alpha{}x\rV=\lv\alpha\rv\lV{}x\rV$; (iii) $\lV{}x+y\rV\le\lV{}x\rV+\lV{}y\rV$, 则称 $\lV\cdot\rV$ 为半范数. 若还满足 $\lV{}x\rV=0\Leftrightarrow{}x=0$, 则称 $\lV\cdot\rV$ 为范数, $(X,\lV\cdot\rV)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\lV{}x-y\rV$, 且 $\lV\cdot\rV$ 在该度量拓扑下连续.
 
 > **定理 1.2.2 (Pythagoras 定理)**
 > 
-> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\lVert{}x+y\rVert^2=\lVert{}x\rVert^2+\lVert{}y\rVert^2$.
+> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\lV{}x+y\rV^2=\lV{}x\rV^2+\lV{}y\rV^2$.
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\bb{K}$ 是实数域 $\bb{R}$ 或复数域 $\bb{C}$. 对于 $\bb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\bb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 对内积空间中任意 $x,y$, 成立 $\lvert\lang{}x,y\rang\rvert^2\le\lang{}x,x\rang\lang{}y,y\rang$.
+> 对内积空间中任意 $x,y$, 成立 $\lv\lang{}x,y\rang\rv^2\le\lang{}x,x\rang\lang{}y,y\rang$.
 
 > **例 1.2.12 ($C[a,b]$ 是 Banach 空间)**
 > 
-> 有限闭区间 $[a,b]$ 上的连续函数空间 $C[a,b]$ 按范数 $\lVert{}f\rVert=\max_{x\in[a,b]}\lvert{}f(x)\rvert$ 是 Banach 空间.
+> 有限闭区间 $[a,b]$ 上的连续函数空间 $C[a,b]$ 按范数 $\lV{}f\rV=\max_{x\in[a,b]}\lv{}f(x)\rv$ 是 Banach 空间.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\op{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lV{}x\rV^2=\sum_{\lambda\in\Lambda}\lv\lang{}x,e_\lambda\rang\rv^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **定理 1.3.3 (标准正交系可扩张为标准正交基)**
 > 
@@ -46,7 +46,7 @@
 
 > **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
-> 令 $H_n(t)=(-1)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为 Hermite 多项式, 则加权多项式族 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}\mathrm{e}^{-t^2/2}H_n(t)$ 组成 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中的完备标准正交系; 特别地, 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备.
+> 令 $H_n(t)=(-1)^n\rm{e}^{t^2}\fr{\rm{d}^n}{\rm{d}t^n}\rm{e}^{-t^2}$ 为 Hermite 多项式, 则加权多项式族 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}\rm{e}^{-t^2/2}H_n(t)$ 组成 $L^2(\bb{R},\rm{e}^{-t^2}\rm{d}t)$ 中的完备标准正交系; 特别地, 多项式族关于权 $\rm{e}^{-t^2}$ 正交且完备.
 
 > **定义 1.4.1 (内点, 内部与开集)**
 > 
@@ -66,7 +66,7 @@
 
 > **注 1.4.1 ($L^{p}$ 中的稠密子集)**
 > 
-> (i) $L^p(\mathbb{R}^n)$ ($1\le{}p<\infty$) 中的简单函数全体, 阶梯函数全体以及 $C_c^\infty(\mathbb{R}^n)$ 均是稠密子集; (ii) 在 $L^\infty[a,b]$ 中只有简单函数全体稠密.
+> (i) $L^p(\bb{R}^n)$ ($1\le{}p<\infty$) 中的简单函数全体, 阶梯函数全体以及 $C_c^\infty(\bb{R}^n)$ 均是稠密子集; (ii) 在 $L^\infty[a,b]$ 中只有简单函数全体稠密.
 
 > **例 1.4.1 (开球是开集)**
 > 
@@ -82,7 +82,7 @@
 
 > **例 1.4.3 (距离函数连续)**
 > 
-> 设 $F$ 是度量空间 $(X,d)$ 的非空子集, $d(x,F)=\inf_{z\in{}F}d(x,z)$. 由三角不等式得 $\lvert{}d(x_1,F)-d(x_2,F)\rvert\le{}d(x_1,x_2)$, 故 $x\mapsto{}d(x,F)$ 连续且一致连续.
+> 设 $F$ 是度量空间 $(X,d)$ 的非空子集, $d(x,F)=\inf_{z\in{}F}d(x,z)$. 由三角不等式得 $\lv{}d(x_1,F)-d(x_2,F)\rv\le{}d(x_1,x_2)$, 故 $x\mapsto{}d(x,F)$ 连续且一致连续.
 
 > **定义 1.4.5 (稠密性)**
 > 
@@ -98,7 +98,7 @@
 
 > **定义 1.4.7 (完备性)**
 > 
-> (i) 若 $\{x_n\}$ 满足: 对任意 $\varepsilon>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d(x_n,x_m)<\varepsilon$, 则称 $\{x_n\}$ 是基本点列 (Cauchy 点列); (ii) 若每个基本点列都收敛, 则称 $X$ 完备; (iii) 完备赋范线性空间称为 Banach 空间; (iv) 完备内积空间称为 Hilbert 空间.
+> (i) 若 $\{x_n\}$ 满足: 对任意 $\ep>0$, 存在 $N$, 使 $n,m\ge{}N$ 时 $d(x_n,x_m)<\ep$, 则称 $\{x_n\}$ 是基本点列 (Cauchy 点列); (ii) 若每个基本点列都收敛, 则称 $X$ 完备; (iii) 完备赋范线性空间称为 Banach 空间; (iv) 完备内积空间称为 Hilbert 空间.
 
 > **例 1.4.9 ($C$ 与 $L^{p}$ 的可分性)**
 > 
@@ -114,7 +114,7 @@
 
 > **例 1.4.13 ($L^{p}(E)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 $\mathbb{R}^n$ 的 Lebesgue 可测集, 则 $L^p(E)$ ($1\le{}p<\infty$) 是 Banach 空间; 特别地, $L^2(E)$ 是 Hilbert 空间.
+> 设 $E$ 是 $\bb{R}^n$ 的 Lebesgue 可测集, 则 $L^p(E)$ ($1\le{}p<\infty$) 是 Banach 空间; 特别地, $L^2(E)$ 是 Hilbert 空间.
 
 > **定义 1.5.1 (不动点)**
 > 
@@ -122,11 +122,11 @@
 
 > **定理 1.5.1 (Banach 不动点定理)**
 > 
-> 设 $X$ 是完备度量空间, $\varphi:X\to{}X$ 是压缩映射, 则 $\varphi$ 在 $X$ 中有唯一不动点 $x^*$; 对任意初值 $x_0$, 迭代 $x_n=\varphi^n(x_0)$ 收敛于 $x^*$, 且 $d(x^*,x_n)\le\frac{\alpha^n}{1-\alpha}d(x_1,x_0)$.
+> 设 $X$ 是完备度量空间, $\varphi:X\to{}X$ 是压缩映射, 则 $\varphi$ 在 $X$ 中有唯一不动点 $x^*$; 对任意初值 $x_0$, 迭代 $x_n=\varphi^n(x_0)$ 收敛于 $x^*$, 且 $d(x^*,x_n)\le\fr{\alpha^n}{1-\alpha}d(x_1,x_0)$.
 
 > **注 1.5.1 (迭代法的误差估计)**
 > 
-> 在**定理 1.5.1 (Banach 不动点定理)** 的证明中, 令误差不等式两端取极限可得 $d(x^*,x_n)\le\frac{\alpha^n}{1-\alpha}d(x_1,x_0)$.
+> 在**定理 1.5.1 (Banach 不动点定理)** 的证明中, 令误差不等式两端取极限可得 $d(x^*,x_n)\le\fr{\alpha^n}{1-\alpha}d(x_1,x_0)$.
 
 > **定义 1.5.2 (压缩映射)**
 > 
@@ -138,51 +138,51 @@
 
 > **定理 1.5.3 (初值问题解的存在唯一性)**
 > 
-> 设 $f(x,y)$ 在区域 $D$ 上连续且关于 $y$ 满足 Lipschitz 条件 $\lvert{}f(x,y_1)-f(x,y_2)\rvert\le{}L\lvert{}y_1-y_2\rvert$, 则当 $h<\min\{a,\frac{\lambda}{M},\frac{1}{L}\}$ 时, 初值问题 $y'=f(x,y)$, $y(x_0)=y_0$ 在 $[x_0-h,x_0+h]$ 上有唯一解.
+> 设 $f(x,y)$ 在区域 $D$ 上连续且关于 $y$ 满足 Lipschitz 条件 $\lv{}f(x,y_1)-f(x,y_2)\rv\le{}L\lv{}y_1-y_2\rv$, 则当 $h<\min\{a,\fr{\lambda}{M},\fr{1}{L}\}$ 时, 初值问题 $y'=f(x,y)$, $y(x_0)=y_0$ 在 $[x_0-h,x_0+h]$ 上有唯一解.
 
 > **例 1.6.1 (有限维空间中相对列紧等价于有界)**
 > 
-> 在 $\mathbb{R}^n$ (及任意有限维赋范线性空间) 中, 子集 $A$ 是相对列紧集当且仅当 $A$ 是有界集; 有界闭集因此是紧集.
+> 在 $\bb{R}^n$ (及任意有限维赋范线性空间) 中, 子集 $A$ 是相对列紧集当且仅当 $A$ 是有界集; 有界闭集因此是紧集.
 
 > **推论 1.6.3 (连续函数达到上下确界)**
 > 
 > 度量空间 $X$ 的紧子集 $K$ 上的连续函数 $f$ 有界, 且上, 下确界在 $K$ 上达到.
 
-## 1.4.2 (定理: 有限维赋范线性空间与 $\mathbb{R}^{n}$ 的等价)
+## 1.4.2 (定理: 有限维赋范线性空间与 $\bb{R}^{n}$ 的等价)
 
-设 $X$ 是 $n$ 维赋范线性空间 (数域为 $\mathbb{R}$), 证明 $X$ 与 $\mathbb{R}^n$ 在范数意义下等价.
+设 $X$ 是 $n$ 维赋范线性空间 (数域为 $\bb{R}$), 证明 $X$ 与 $\bb{R}^n$ 在范数意义下等价.
 
 ### 解答 1.4.2
 
-欲证明 $X$ 与 $\mathbb{R}^n$ 在范数意义下等价, 即要证明存在正实数 $c_1,c_2$, 使得对 $X$ 中每个 $x=\sum_{i=1}^nx_ie_i$ 成立
+欲证明 $X$ 与 $\bb{R}^n$ 在范数意义下等价, 即要证明存在正实数 $c_1,c_2$, 使得对 $X$ 中每个 $x=\sum_{i=1}^nx_ie_i$ 成立
 
 $$
-c_1\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}\le\lVert{}x\rVert\le{}c_2\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}.
+c_1\sqrt{\sum_{i=1}^n\lv{}x_i\rv^2}\le\lV{}x\rV\le{}c_2\sqrt{\sum_{i=1}^n\lv{}x_i\rv^2}.
 $$
 
-先建立坐标同构. 因 $X$ 是 $n$ 维线性空间, 依据**定义 1.2.1 (Hamel 基与维数)**, 可取 $X$ 的一组基 $e_1,e_2,\cdots,e_n$. 定义线性映射
+先建立坐标同构. 因 $X$ 是 $n$ 维线性空间, 依据**定义 1.2.1 (Hamel 基与维数)**, 可取 $X$ 的一组基 $e_1,e_2,\cd,e_n$. 定义线性映射
 
 $$
-T\colon\mathbb{R}^n\to{}X,\quad{}T((x_1,x_2,\cdots,x_n))=\sum_{i=1}^nx_ie_i.
+T\colon\bb{R}^n\to{}X,\quad{}T((x_1,x_2,\cd,x_n))=\sum_{i=1}^nx_ie_i.
 $$
 
-由于 $\{e_i\}$ 是基, $T$ 是 $\mathbb{R}^n$ 到 $X$ 上的一一对应, 即线性同构.
+由于 $\{e_i\}$ 是基, $T$ 是 $\bb{R}^n$ 到 $X$ 上的一一对应, 即线性同构.
 
-再证明范数 $\lVert{}T(\cdot)\rVert$ 在 $\mathbb{R}^n$ 的单位球面上连续且恒正. 在 $\mathbb{R}^n$ 的单位球面 $S^{n-1}=\{(x_i):\sum_{i=1}^nx_i^2=1\}$ 上定义函数
-
-$$
-f((x_i))=\lVert{}T((x_i))\rVert=\lVert\sum_{i=1}^nx_ie_i\rVert.
-$$
-
-依据**定义 1.2.2 (半范数与范数)** 的说明, 范数 $\lVert\cdot\rVert$ 在所诱导的度量拓扑下连续. 下证 $T$ 连续: 对任意 $u,v\in\mathbb{R}^n$, 由**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式与 (ii) 的齐次性,
+再证明范数 $\lV{}T(\cdot)\rV$ 在 $\bb{R}^n$ 的单位球面上连续且恒正. 在 $\bb{R}^n$ 的单位球面 $S^{n-1}=\{(x_i):\sum_{i=1}^nx_i^2=1\}$ 上定义函数
 
 $$
-\lVert{}T(u-v)\rVert=\lVert\sum_{i=1}^n(u_i-v_i)e_i\rVert\le\sum_{i=1}^n\lvert{}u_i-v_i\rvert\lVert{}e_i\rVert.
+f((x_i))=\lV{}T((x_i))\rV=\lV\sum_{i=1}^nx_ie_i\rV.
 $$
 
-再由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 应用于向量 $(\lvert{}u_i-v_i\rvert)$ 与 $(\lVert{}e_i\rVert)$, 右端不超过 $\sqrt{\sum_i\lVert{}e_i\rVert^2}\cdot\lVert{}u-v\rVert_2$, 故 $T$ 是 $\mathbb{R}^n$ 到 $X$ 的 Lipschitz 映射, 从而连续. 于是复合函数 $f=\lVert\cdot\rVert\circ{}T$ 是 $\mathbb{R}^n$ 上的连续函数. 又因 $\{e_i\}$ 线性无关, 对一切 $(x_i)\ne0$ 有 $\sum_ix_ie_i\ne0$, 故在 $S^{n-1}$ 上 $f>0$.
+依据**定义 1.2.2 (半范数与范数)** 的说明, 范数 $\lV\cdot\rV$ 在所诱导的度量拓扑下连续. 下证 $T$ 连续: 对任意 $u,v\in\bb{R}^n$, 由**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式与 (ii) 的齐次性,
 
-然后用紧性取上下确界. 由**例 1.6.1 (有限维空间中相对列紧等价于有界)**, $\mathbb{R}^n$ 中有界集相对列紧, 而 $S^{n-1}$ 是有界闭集, 故 $S^{n-1}$ 是紧集. 依据**推论 1.6.3 (连续函数达到上下确界)**, 连续函数 $f$ 在 $S^{n-1}$ 上同时达到下确界与上确界: 存在 $(x_i^0),(x_i^1)\in{}S^{n-1}$ 使
+$$
+\lV{}T(u-v)\rV=\lV\sum_{i=1}^n(u_i-v_i)e_i\rV\le\sum_{i=1}^n\lv{}u_i-v_i\rv\lV{}e_i\rV.
+$$
+
+再由**引理 1.2.3 (Cauchy-Schwarz 不等式)** 应用于向量 $(\lv{}u_i-v_i\rv)$ 与 $(\lV{}e_i\rV)$, 右端不超过 $\sqrt{\sum_i\lV{}e_i\rV^2}\cdot\lV{}u-v\rV_2$, 故 $T$ 是 $\bb{R}^n$ 到 $X$ 的 Lipschitz 映射, 从而连续. 于是复合函数 $f=\lV\cdot\rV\circ{}T$ 是 $\bb{R}^n$ 上的连续函数. 又因 $\{e_i\}$ 线性无关, 对一切 $(x_i)\ne0$ 有 $\sum_ix_ie_i\ne0$, 故在 $S^{n-1}$ 上 $f>0$.
+
+然后用紧性取上下确界. 由**例 1.6.1 (有限维空间中相对列紧等价于有界)**, $\bb{R}^n$ 中有界集相对列紧, 而 $S^{n-1}$ 是有界闭集, 故 $S^{n-1}$ 是紧集. 依据**推论 1.6.3 (连续函数达到上下确界)**, 连续函数 $f$ 在 $S^{n-1}$ 上同时达到下确界与上确界: 存在 $(x_i^0),(x_i^1)\in{}S^{n-1}$ 使
 
 $$
 c_1:=f((x_i^0))=\min_{(x_i)\in{}S^{n-1}}f((x_i))>0,\quad
@@ -191,70 +191,70 @@ $$
 
 于是对一切 $(x_i)\in{}S^{n-1}$ 有 $c_1\le{}f((x_i))\le{}c_2$.
 
-最后由齐性推广到全空间. 对任意 $(x_i)\ne0$, 记 $r=\sqrt{\sum_ix_i^2}$, 则 $(x_i)/r\in{}S^{n-1}$. 依据**定义 1.2.2 (半范数与范数)** 中的齐次性 $\lVert\alpha{}x\rVert=\lvert\alpha\rvert\lVert{}x\rVert$, 有
+最后由齐性推广到全空间. 对任意 $(x_i)\ne0$, 记 $r=\sqrt{\sum_ix_i^2}$, 则 $(x_i)/r\in{}S^{n-1}$. 依据**定义 1.2.2 (半范数与范数)** 中的齐次性 $\lV\alpha{}x\rV=\lv\alpha\rv\lV{}x\rV$, 有
 
 $$
-\lVert{}T((x_i))\rVert=r\lVert{}T((x_i)/r)\rVert,\quad{}c_1\le\lVert{}T((x_i)/r)\rVert\le{}c_2,
+\lV{}T((x_i))\rV=r\lV{}T((x_i)/r)\rV,\quad{}c_1\le\lV{}T((x_i)/r)\rV\le{}c_2,
 $$
 
-故 $c_1r\le\lVert{}T((x_i))\rVert\le{}c_2r$, 即
+故 $c_1r\le\lV{}T((x_i))\rV\le{}c_2r$, 即
 
 $$
-c_1\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}\le\lVert\sum_{i=1}^nx_ie_i\rVert\le{}c_2\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}.
+c_1\sqrt{\sum_{i=1}^n\lv{}x_i\rv^2}\le\lV\sum_{i=1}^nx_ie_i\rV\le{}c_2\sqrt{\sum_{i=1}^n\lv{}x_i\rv^2}.
 $$
 
-该不等式对 $(x_i)=0$ 也平凡成立. 故 $X$ 上的范数与 $\mathbb{R}^n$ 上的 Euclid 范数互相控制, 即二者在范数意义下等价.
+该不等式对 $(x_i)=0$ 也平凡成立. 故 $X$ 上的范数与 $\bb{R}^n$ 上的 Euclid 范数互相控制, 即二者在范数意义下等价.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-2 (闭集的递减开集邻域列)
 
-设 $B$ 是度量空间中的闭集, 证明存在一个递减开集列 $\{O_1,O_2,\cdots,O_n,\cdots\}$, 使得每个 $O_n$ 包含 $B$ 且 $\bigcap_{n=1}^{\infty}O_n=B$.
+设 $B$ 是度量空间中的闭集, 证明存在一个递减开集列 $\{O_1,O_2,\cd,O_n,\cd\}$, 使得每个 $O_n$ 包含 $B$ 且 $\bigcap_{n=1}^{\infty}O_n=B$.
 
 ### 解答 1.4-2
 
 对每个正整数 $n$, 令
 
 $$
-O_n=\{x\in{}X:d(x,B)<\frac1n\}.
+O_n=\{x\in{}X:d(x,B)<\fr1n\}.
 $$
 
-先证每个 $O_n$ 是开集. 依据**例 1.4.3 (距离函数连续)**, 函数 $x\mapsto{}d(x,B)$ 是 $X$ 上的连续函数. 而区间 $(-\infty,\frac1n)$ 是 $\mathbb{R}$ 中的开集, 依据**定理 1.4.1 (连续映射的等价条件)**, 开集的原像 $O_n=(d(\cdot,B))^{-1}((-\infty,\frac1n))$ 是 $X$ 中的开集.
+先证每个 $O_n$ 是开集. 依据**例 1.4.3 (距离函数连续)**, 函数 $x\mapsto{}d(x,B)$ 是 $X$ 上的连续函数. 而区间 $(-\infty,\fr1n)$ 是 $\bb{R}$ 中的开集, 依据**定理 1.4.1 (连续映射的等价条件)**, 开集的原像 $O_n=(d(\cdot,B))^{-1}((-\infty,\fr1n))$ 是 $X$ 中的开集.
 
-再证 $\{O_n\}$ 递减且每个 $O_n$ 包含 $B$. 因 $\frac1{n+1}<\frac1n$, 故 $d(x,B)<\frac1{n+1}$ 蕴含 $d(x,B)<\frac1n$, 即 $O_{n+1}\subset{}O_n$, 故 $\{O_n\}$ 是递减开集列. 又对任意 $x\in{}B$, 由下确界定义 $d(x,B)=\inf_{z\in{}B}d(x,z)\le{}d(x,x)=0$, 故 $d(x,B)=0<\frac1n$, 从而 $x\in{}O_n$, 即 $B\subset{}O_n$ 对一切 $n$ 成立.
+再证 $\{O_n\}$ 递减且每个 $O_n$ 包含 $B$. 因 $\fr1{n+1}<\fr1n$, 故 $d(x,B)<\fr1{n+1}$ 蕴含 $d(x,B)<\fr1n$, 即 $O_{n+1}\subset{}O_n$, 故 $\{O_n\}$ 是递减开集列. 又对任意 $x\in{}B$, 由下确界定义 $d(x,B)=\inf_{z\in{}B}d(x,z)\le{}d(x,x)=0$, 故 $d(x,B)=0<\fr1n$, 从而 $x\in{}O_n$, 即 $B\subset{}O_n$ 对一切 $n$ 成立.
 
-最后证 $\bigcap_nO_n\subset{}B$. 设 $x\in\bigcap_{n=1}^{\infty}O_n$, 则 $d(x,B)<\frac1n$ 对一切 $n$ 成立, 令 $n\to\infty$ 得 $d(x,B)=0$. 由下确界定义, 对每个 $n$ 存在 $z_n\in{}B$ 使 $d(x,z_n)<\frac1n$, 故 $z_n\to{}x$. 依据**定义 1.4.3 (极限点, 导集, 闭包与闭集)**, $x$ 是 $B$ 的极限点, 故 $x\in{}B'$. 又 $B$ 是闭集, 依据**定义 1.4.3 (极限点, 导集, 闭包与闭集)** (iii), 闭集满足 $B'\subset{}B$, 故 $x\in{}B$. 于是 $\bigcap_nO_n\subset{}B$.
+最后证 $\bigcap_nO_n\subset{}B$. 设 $x\in\bigcap_{n=1}^{\infty}O_n$, 则 $d(x,B)<\fr1n$ 对一切 $n$ 成立, 令 $n\to\infty$ 得 $d(x,B)=0$. 由下确界定义, 对每个 $n$ 存在 $z_n\in{}B$ 使 $d(x,z_n)<\fr1n$, 故 $z_n\to{}x$. 依据**定义 1.4.3 (极限点, 导集, 闭包与闭集)**, $x$ 是 $B$ 的极限点, 故 $x\in{}B'$. 又 $B$ 是闭集, 依据**定义 1.4.3 (极限点, 导集, 闭包与闭集)** (iii), 闭集满足 $B'\subset{}B$, 故 $x\in{}B$. 于是 $\bigcap_nO_n\subset{}B$.
 
 综合上面两段, $B\subset\bigcap_nO_n\subset{}B$, 故 $\bigcap_{n=1}^{\infty}O_n=B$.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-4 (两不相交集合的分离开集)
 
-设 $E,F$ 是度量空间 $X$ 中的两个子集并且 $d(E,F)\stackrel{\mathrm{def}}{=}\inf_{x\in{}E,y\in{}F}d(x,y)>0$. 证明: 存在两个互不相交的开集 $O,G$ 分别包含 $E$ 和 $F$.
+设 $E,F$ 是度量空间 $X$ 中的两个子集并且 $d(E,F)\stackrel{\rm{def}}{=}\inf_{x\in{}E,y\in{}F}d(x,y)>0$. 证明: 存在两个互不相交的开集 $O,G$ 分别包含 $E$ 和 $F$.
 
 ### 解答 1.4-4
 
 记 $\delta=d(E,F)>0$, 令
 
 $$
-O=\{x\in{}X:d(x,E)<\frac{\delta}{2}\},\quad
-G=\{x\in{}X:d(x,F)<\frac{\delta}{2}\}.
+O=\{x\in{}X:d(x,E)<\fr{\delta}{2}\},\quad
+G=\{x\in{}X:d(x,F)<\fr{\delta}{2}\}.
 $$
 
-先验证 $O,G$ 是开集且分别包含 $E,F$. 依据**例 1.4.3 (距离函数连续)**, $x\mapsto{}d(x,E)$ 与 $x\mapsto{}d(x,F)$ 都是连续函数. 依据**定理 1.4.1 (连续映射的等价条件)**, 开区间 $(-\infty,\frac{\delta}{2})$ 在这两个连续函数下的原像 $O,G$ 都是 $X$ 中的开集. 对任意 $x\in{}E$, 由下确界定义 $d(x,E)=\inf_{z\in{}E}d(x,z)\le{}d(x,x)=0$, 故 $d(x,E)=0<\frac{\delta}{2}$, 即 $x\in{}O$, 从而 $E\subset{}O$; 同理 $F\subset{}G$.
+先验证 $O,G$ 是开集且分别包含 $E,F$. 依据**例 1.4.3 (距离函数连续)**, $x\mapsto{}d(x,E)$ 与 $x\mapsto{}d(x,F)$ 都是连续函数. 依据**定理 1.4.1 (连续映射的等价条件)**, 开区间 $(-\infty,\fr{\delta}{2})$ 在这两个连续函数下的原像 $O,G$ 都是 $X$ 中的开集. 对任意 $x\in{}E$, 由下确界定义 $d(x,E)=\inf_{z\in{}E}d(x,z)\le{}d(x,x)=0$, 故 $d(x,E)=0<\fr{\delta}{2}$, 即 $x\in{}O$, 从而 $E\subset{}O$; 同理 $F\subset{}G$.
 
-再证 $O\cap{}G=\emptyset$. 反设存在 $x\in{}O\cap{}G$, 则 $d(x,E)<\frac{\delta}{2}$ 且 $d(x,F)<\frac{\delta}{2}$. 由下确界定义, 存在 $y\in{}E$ 与 $z\in{}F$ 使 $d(x,y)<\frac{\delta}{2}$ 与 $d(x,z)<\frac{\delta}{2}$. 依据**定义 1.1.1 (度量空间)** (iii) 中的三角不等式,
+再证 $O\cap{}G=\emptyset$. 反设存在 $x\in{}O\cap{}G$, 则 $d(x,E)<\fr{\delta}{2}$ 且 $d(x,F)<\fr{\delta}{2}$. 由下确界定义, 存在 $y\in{}E$ 与 $z\in{}F$ 使 $d(x,y)<\fr{\delta}{2}$ 与 $d(x,z)<\fr{\delta}{2}$. 依据**定义 1.1.1 (度量空间)** (iii) 中的三角不等式,
 
 $$
-d(y,z)\le{}d(y,x)+d(x,z)<\frac{\delta}{2}+\frac{\delta}{2}=\delta.
+d(y,z)\le{}d(y,x)+d(x,z)<\fr{\delta}{2}+\fr{\delta}{2}=\delta.
 $$
 
 但 $y\in{}E$, $z\in{}F$, 故 $\delta=\inf_{u\in{}E,v\in{}F}d(u,v)\le{}d(y,z)$, 这与 $d(y,z)<\delta$ 矛盾. 故 $O\cap{}G=\emptyset$.
 
 于是 $O,G$ 是分别包含 $E,F$ 的两个互不相交的开集.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-5 (上半连续与水平集闭)
 
@@ -264,7 +264,7 @@ $$
 \lim_{r\to0}\sup_{x\in{}O(x_0,r)}f(x)\le{}f(x_0),
 $$
 
-就称 $f(x)$ 在 $X$ 上是上半连续的. 证明: 当 $f(x)$ 是 $X$ 上的上半连续函数时, 对任何常数 $a$, 集合 $X(f\ge{}a)\stackrel{\mathrm{def}}{=}\{x:f(x)\ge{}a\}$ 是闭集. 反之也真.
+就称 $f(x)$ 在 $X$ 上是上半连续的. 证明: 当 $f(x)$ 是 $X$ 上的上半连续函数时, 对任何常数 $a$, 集合 $X(f\ge{}a)\stackrel{\rm{def}}{=}\{x:f(x)\ge{}a\}$ 是闭集. 反之也真.
 
 ### 解答 1.4-5
 
@@ -290,7 +290,7 @@ $$
 
 上式对一切 $a>f(x_0)$ 成立, 令 $a\downarrow{}f(x_0)$ 得 $\lim_{r\to0}\sup_{x\in{}O(x_0,r)}f(x)\le{}f(x_0)$, 这正是 $f$ 在 $x_0$ 处上半连续. 由 $x_0$ 任取, $f$ 在 $X$ 上上半连续.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-7 (可分空间开覆盖有可列子覆盖)
 
@@ -298,79 +298,79 @@ $\blacksquare$
 
 ### 解答 1.4-7
 
-先取可数稠密子集. 因 $X$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数子集 $D=\{x_1,x_2,\cdots\}$ 在 $X$ 中稠密, 即依据**定义 1.4.5 (稠密性)**, $\bar{D}=X$.
+先取可数稠密子集. 因 $X$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数子集 $D=\{x_1,x_2,\cd\}$ 在 $X$ 中稠密, 即依据**定义 1.4.5 (稠密性)**, $\bar{D}=X$.
 
-再证明可数开球族构成开基. 断言: 对任意开集 $G\subset{}X$ 及任意 $x\in{}G$, 存在 $x_n\in{}D$ 与正有理数 $r$ 使 $x\in{}O(x_n,r)\subset{}G$. 事实上, 由 $G$ 是开集及**定义 1.4.1 (内点, 内部与开集)**, 存在 $\varepsilon>0$ 使 $O(x,\varepsilon)\subset{}G$. 由 $\bar{D}=X$ 及 $x\in{}X$, $x$ 是 $D$ 的闭包中的点, 故存在 $x_n\in{}D$ 使 $d(x,x_n)<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取有理数 $r$ 使 $d(x,x_n)<{}r<\frac{\varepsilon}{2}$. 对任意 $y\in{}O(x_n,r)$, 依据**定义 1.1.1 (度量空间)** (iii) 的三角不等式,
+再证明可数开球族构成开基. 断言: 对任意开集 $G\subset{}X$ 及任意 $x\in{}G$, 存在 $x_n\in{}D$ 与正有理数 $r$ 使 $x\in{}O(x_n,r)\subset{}G$. 事实上, 由 $G$ 是开集及**定义 1.4.1 (内点, 内部与开集)**, 存在 $\ep>0$ 使 $O(x,\ep)\subset{}G$. 由 $\bar{D}=X$ 及 $x\in{}X$, $x$ 是 $D$ 的闭包中的点, 故存在 $x_n\in{}D$ 使 $d(x,x_n)<\fr{\ep}{2}$. 依据有理数在实数中稠密, 可取有理数 $r$ 使 $d(x,x_n)<{}r<\fr{\ep}{2}$. 对任意 $y\in{}O(x_n,r)$, 依据**定义 1.1.1 (度量空间)** (iii) 的三角不等式,
 
 $$
-d(y,x)\le{}d(y,x_n)+d(x_n,x)<{}r+\frac{\varepsilon}{2}<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon,
+d(y,x)\le{}d(y,x_n)+d(x_n,x)<{}r+\fr{\ep}{2}<\fr{\ep}{2}+\fr{\ep}{2}=\ep,
 $$
 
-故 $y\in{}O(x,\varepsilon)\subset{}G$, 即 $O(x_n,r)\subset{}G$, 且 $x\in{}O(x_n,r)$. 断言得证.
+故 $y\in{}O(x,\ep)\subset{}G$, 即 $O(x_n,r)\subset{}G$, 且 $x\in{}O(x_n,r)$. 断言得证.
 
 最后构造至多可列子覆盖. 考虑可数族
 
 $$
-\mathscr{B}=\{O(x_n,r):n=1,2,\cdots;r\in\mathbb{Q},r>0\}.
+\mathscr{B}=\{O(x_n,r):n=1,2,\cd;r\in\bb{Q},r>0\}.
 $$
 
-因 $\mathbb{N}$ 与 $\mathbb{Q}$ 皆可数, 故 $\mathscr{B}$ 可数. 对每个 $B\in\mathscr{B}$, 若存在 $\lambda\in\Lambda$ 使 $B\subset{}O_\lambda$ 且 $B\cap{}A\ne\emptyset$, 则任取一个这样的 $\lambda$, 记为 $\lambda_B$. 令 $\mathscr{B}'=\{B\in\mathscr{B}:\text{存在这样的~}\lambda_B\}$, 则 $\{O_{\lambda_B}:B\in\mathscr{B}'\}$ 是至多可列集.
+因 $\bb{N}$ 与 $\bb{Q}$ 皆可数, 故 $\mathscr{B}$ 可数. 对每个 $B\in\mathscr{B}$, 若存在 $\lambda\in\Lambda$ 使 $B\subset{}O_\lambda$ 且 $B\cap{}A\ne\emptyset$, 则任取一个这样的 $\lambda$, 记为 $\lambda_B$. 令 $\mathscr{B}'=\{B\in\mathscr{B}:\text{存在这样的~}\lambda_B\}$, 则 $\{O_{\lambda_B}:B\in\mathscr{B}'\}$ 是至多可列集.
 
 对任意 $x\in{}A$, 因 $\{O_\lambda\}$ 覆盖 $A$, 存在 $\lambda$ 使 $x\in{}O_\lambda$, 且 $O_\lambda$ 是开集. 由上面的断言, 存在 $B=O(x_n,r)\in\mathscr{B}$ 使 $x\in{}B\subset{}O_\lambda$, 且 $B\cap{}A\ni{}x\ne\emptyset$, 故 $B\in\mathscr{B}'$ 且 $x\in{}B\subset{}O_{\lambda_B}$. 因此 $\bigcup_{B\in\mathscr{B}'}O_{\lambda_B}\supset{}A$, 即从原开覆盖中选出了至多可列个开集覆盖 $A$.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-9 ($C_{c}^{\infty}$ 在加权 $L^{p}$ 中稠密)
 
 对 $1\le{}p<\infty$, 定义 Banach 空间
 
 $$
-L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)=\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\lVert{}f\rVert_p=(\int_{\mathbb{R}}\lvert{}f(t)\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t)^{1/p}<\infty\}.
+L^p(\bb{R},\rm{e}^{-t^2}\rm{d}t)=\{f\;\text{在}\;\bb{R}\;\text{上~Lebesgue~可测}:\lV{}f\rV_p=(\int_{\bb{R}}\lv{}f(t)\rv^p\rm{e}^{-t^2}\rm{d}t)^{1/p}<\infty\}.
 $$
 
-证明: $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密. 判断多项式全体是否为稠密集 (无须证明).
+证明: $C_c^\infty(\bb{R})$ 在 $L^p(\bb{R},\rm{e}^{-t^2}\rm{d}t)$ 中稠密. 判断多项式全体是否为稠密集 (无须证明).
 
 ### 解答 1.4-9
 
-先把 $f$ 截断为支集有界的函数. 对 $f\in{}L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$, 令 $f_N=f\cdot\chi_{[-N,N]}$. 因 $\lvert{}f\rvert^p\mathrm{e}^{-t^2}$ 非负可积, 依据可积函数尾积分趋于零,
+先把 $f$ 截断为支集有界的函数. 对 $f\in{}L^p(\bb{R},\rm{e}^{-t^2}\rm{d}t)$, 令 $f_N=f\cdot\chi_{[-N,N]}$. 因 $\lv{}f\rv^p\rm{e}^{-t^2}$ 非负可积, 依据可积函数尾积分趋于零,
 
 $$
-\lVert{}f-f_N\rVert_p^p=\int_{\lvert{}t\rvert>N}\lvert{}f(t)\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t\to0\quad(N\to\infty).
+\lV{}f-f_N\rV_p^p=\int_{\lv{}t\rv>N}\lv{}f(t)\rv^p\rm{e}^{-t^2}\rm{d}t\to0\quad(N\to\infty).
 $$
 
-故对给定 $\varepsilon>0$, 可取 $N$ 使 $\lVert{}f-f_N\rVert_p<\frac{\varepsilon}{2}$.
+故对给定 $\ep>0$, 可取 $N$ 使 $\lV{}f-f_N\rV_p<\fr{\ep}{2}$.
 
-这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\mathbb{R})$ 中逼近. 在 $[-N,N]$ 上有 $\mathrm{e}^{-t^2}\ge\mathrm{e}^{-N^2}>0$, 故
-
-$$
-\int_{\mathbb{R}}\lvert{}f_N\rvert^p\mathrm{d}t\le\mathrm{e}^{N^2}\int_{\mathbb{R}}\lvert{}f_N\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t\le\mathrm{e}^{N^2}\int_{\mathbb{R}}\lvert{}f\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t<\infty,
-$$
-
-即 $f_N\in{}L^p(\mathbb{R})$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}$. 又因 $\mathrm{e}^{-t^2}\le1$ 对一切 $t$ 成立,
+这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\bb{R})$ 中逼近. 在 $[-N,N]$ 上有 $\rm{e}^{-t^2}\ge\rm{e}^{-N^2}>0$, 故
 
 $$
-\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)}\le\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}.
+\int_{\bb{R}}\lv{}f_N\rv^p\rm{d}t\le\rm{e}^{N^2}\int_{\bb{R}}\lv{}f_N\rv^p\rm{e}^{-t^2}\rm{d}t\le\rm{e}^{N^2}\int_{\bb{R}}\lv{}f\rv^p\rm{e}^{-t^2}\rm{d}t<\infty,
+$$
+
+即 $f_N\in{}L^p(\bb{R})$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\bb{R})$ 在 $L^p(\bb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 存在 $\varphi\in{}C_c^\infty(\bb{R})$ 使 $\lV{}f_N-\varphi\rV_{L^p(\bb{R})}<\fr{\ep}{2}$. 又因 $\rm{e}^{-t^2}\le1$ 对一切 $t$ 成立,
+
+$$
+\lV{}f_N-\varphi\rV_{L^p(\bb{R},\rm{e}^{-t^2}\rm{d}t)}\le\lV{}f_N-\varphi\rV_{L^p(\bb{R})}<\fr{\ep}{2}.
 $$
 
 最后用三角不等式合拢. 依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式,
 
 $$
-\lVert{}f-\varphi\rVert_p\le\lVert{}f-f_N\rVert_p+\lVert{}f_N-\varphi\rVert_p<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon.
+\lV{}f-\varphi\rV_p\le\lV{}f-f_N\rV_p+\lV{}f_N-\varphi\rV_p<\fr{\ep}{2}+\fr{\ep}{2}=\ep.
 $$
 
-故对任意 $f$ 与 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f-\varphi\rVert_p<\varepsilon$, 依据**定义 1.4.5 (稠密性)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密.
+故对任意 $f$ 与 $\ep>0$, 存在 $\varphi\in{}C_c^\infty(\bb{R})$ 使 $\lV{}f-\varphi\rV_p<\ep$, 依据**定义 1.4.5 (稠密性)**, $C_c^\infty(\bb{R})$ 在 $L^p(\bb{R},\rm{e}^{-t^2}\rm{d}t)$ 中稠密.
 
-$\blacksquare$
+$\bq$
 
-关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (Hermite 多项式构成完备正交系)**, Hermite 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备, 因而它在 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
+关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (Hermite 多项式构成完备正交系)**, Hermite 多项式族关于权 $\rm{e}^{-t^2}$ 正交且完备, 因而它在 $L^2(\bb{R},\rm{e}^{-t^2}\rm{d}t)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2(\bb{R},\rm{e}^{-t^2}\rm{d}t)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-10 ($C_{2\pi}$ 中的稠密性)
 
-设 $C_{2\pi}=\{f\in{}C[0,2\pi]:f(0)=f(2\pi)\}$, 并按范数 $\lVert{}f\rVert=\max_{0\le{}t\le2\pi}\lvert{}f(t)\rvert$ 成一赋范空间. 证明:
+设 $C_{2\pi}=\{f\in{}C[0,2\pi]:f(0)=f(2\pi)\}$, 并按范数 $\lV{}f\rV=\max_{0\le{}t\le2\pi}\lv{}f(t)\rv$ 成一赋范空间. 证明:
 
-(i) 令 $\mathcal{P}=\{f\in{}C_{2\pi}:\text{存在多项式}\;P\;\text{使得}\;f(t)=P(t),\forall0\le{}t\le2\pi\}$, 则 $\mathcal{P}$ 在 $C_{2\pi}$ 中稠密.
+(i) 令 $\cal{P}=\{f\in{}C_{2\pi}:\text{存在多项式}\;P\;\text{使得}\;f(t)=P(t),\forall0\le{}t\le2\pi\}$, 则 $\cal{P}$ 在 $C_{2\pi}$ 中稠密.
 
 (ii) $C_{2\pi}$ 在 $L^p[0,2\pi]$ ($1\le{}p<\infty$) 中稠密, 但不在 $L^\infty[0,2\pi]$ 中稠密.
 
@@ -378,85 +378,85 @@ $\blacksquare$
 
 ### 解答 1.4-10
 
-(i) $\mathcal{P}$ 在 $C_{2\pi}$ 中稠密. 设 $f\in{}C_{2\pi}$, $\varepsilon>0$. 依据**例 1.4.5 (Weierstrass 第一逼近定理)**, 多项式全体在 $C[0,2\pi]$ 中稠密, 故存在多项式 $Q$ 使 $\lVert{}f-Q\rVert_{C[0,2\pi]}<\frac{\varepsilon}{4}$. 记 $\delta=Q(2\pi)-Q(0)$, 则
+(i) $\cal{P}$ 在 $C_{2\pi}$ 中稠密. 设 $f\in{}C_{2\pi}$, $\ep>0$. 依据**例 1.4.5 (Weierstrass 第一逼近定理)**, 多项式全体在 $C[0,2\pi]$ 中稠密, 故存在多项式 $Q$ 使 $\lV{}f-Q\rV_{C[0,2\pi]}<\fr{\ep}{4}$. 记 $\delta=Q(2\pi)-Q(0)$, 则
 
 $$
-\lvert\delta\rvert\le\lvert{}Q(2\pi)-f(2\pi)\rvert+\lvert{}f(2\pi)-f(0)\rvert+\lvert{}f(0)-Q(0)\rvert<\frac{\varepsilon}{4}+0+\frac{\varepsilon}{4}=\frac{\varepsilon}{2}.
+\lv\delta\rv\le\lv{}Q(2\pi)-f(2\pi)\rv+\lv{}f(2\pi)-f(0)\rv+\lv{}f(0)-Q(0)\rv<\fr{\ep}{4}+0+\fr{\ep}{4}=\fr{\ep}{2}.
 $$
 
-作多项式 $P(t)=Q(t)-\frac{\delta}{4\pi^2}t^2$. 则 $P(0)=Q(0)$, 且 $P(2\pi)=Q(2\pi)-\delta=Q(0)$, 故 $P(0)=P(2\pi)$, 即 $P\in\mathcal{P}$. 又
+作多项式 $P(t)=Q(t)-\fr{\delta}{4\pi^2}t^2$. 则 $P(0)=Q(0)$, 且 $P(2\pi)=Q(2\pi)-\delta=Q(0)$, 故 $P(0)=P(2\pi)$, 即 $P\in\cal{P}$. 又
 
 $$
-\lVert{}P-Q\rVert_{C[0,2\pi]}=\max_{0\le{}t\le2\pi}\lvert\frac{\delta}{4\pi^2}t^2\rvert=\lvert\delta\rvert<\frac{\varepsilon}{2}.
+\lV{}P-Q\rV_{C[0,2\pi]}=\max_{0\le{}t\le2\pi}\lv\fr{\delta}{4\pi^2}t^2\rv=\lv\delta\rv<\fr{\ep}{2}.
 $$
 
-依据**定义 1.2.2 (半范数与范数)** (iii), $\lVert{}f-P\rVert\le\lVert{}f-Q\rVert+\lVert{}Q-P\rVert<\frac{\varepsilon}{4}+\frac{\varepsilon}{2}<\varepsilon$. 依据**定义 1.4.5 (稠密性)**, $\mathcal{P}$ 在 $C_{2\pi}$ 中稠密.
+依据**定义 1.2.2 (半范数与范数)** (iii), $\lV{}f-P\rV\le\lV{}f-Q\rV+\lV{}Q-P\rV<\fr{\ep}{4}+\fr{\ep}{2}<\ep$. 依据**定义 1.4.5 (稠密性)**, $\cal{P}$ 在 $C_{2\pi}$ 中稠密.
 
-$\blacksquare$
+$\bq$
 
-(ii) 第一部分: $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密. 设 $f\in{}L^p[0,2\pi]$, $\varepsilon>0$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C[0,2\pi]$ 在 $L^p[0,2\pi]$ 中稠密, 故存在 $g\in{}C[0,2\pi]$ 使 $\lVert{}f-g\rVert_p<\frac{\varepsilon}{2}$. 现把 $g$ 在左端点附近稍作修改以令其满足 $h(0)=h(2\pi)$: 取 $\eta>0$ 充分小, 令
+(ii) 第一部分: $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密. 设 $f\in{}L^p[0,2\pi]$, $\ep>0$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C[0,2\pi]$ 在 $L^p[0,2\pi]$ 中稠密, 故存在 $g\in{}C[0,2\pi]$ 使 $\lV{}f-g\rV_p<\fr{\ep}{2}$. 现把 $g$ 在左端点附近稍作修改以令其满足 $h(0)=h(2\pi)$: 取 $\eta>0$ 充分小, 令
 
 $$
 h(t)=
 \begin{cases}
-(1-\frac{t}{\eta})g(2\pi)+\frac{t}{\eta}g(\eta),&0\le{}t<\eta,\\
+(1-\fr{t}{\eta})g(2\pi)+\fr{t}{\eta}g(\eta),&0\le{}t<\eta,\\
 g(t),&\eta\le{}t\le2\pi.
 \end{cases}
 $$
 
-则 $h$ 连续, 且 $h(0)=g(2\pi)$, $h(2\pi)=g(2\pi)$, 故 $h(0)=h(2\pi)$, 即 $h\in{}C_{2\pi}$. 又 $g,h$ 在 $[0,\eta]$ 上有界, 设 $\lvert{}g\rvert,\lvert{}h\rvert\le{}M$, 则 $\lVert{}g-h\rVert_p^p\le\int_0^\eta(2M)^p\mathrm{d}t=(2M)^p\eta$, 取 $\eta$ 足够小即得 $\lVert{}g-h\rVert_p<\frac{\varepsilon}{2}$. 依据**定义 1.2.2 (半范数与范数)** (iii), $\lVert{}f-h\rVert_p\le\lVert{}f-g\rVert_p+\lVert{}g-h\rVert_p<\varepsilon$. 依据**定义 1.4.5 (稠密性)**, $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密.
+则 $h$ 连续, 且 $h(0)=g(2\pi)$, $h(2\pi)=g(2\pi)$, 故 $h(0)=h(2\pi)$, 即 $h\in{}C_{2\pi}$. 又 $g,h$ 在 $[0,\eta]$ 上有界, 设 $\lv{}g\rv,\lv{}h\rv\le{}M$, 则 $\lV{}g-h\rV_p^p\le\int_0^\eta(2M)^p\rm{d}t=(2M)^p\eta$, 取 $\eta$ 足够小即得 $\lV{}g-h\rV_p<\fr{\ep}{2}$. 依据**定义 1.2.2 (半范数与范数)** (iii), $\lV{}f-h\rV_p\le\lV{}f-g\rV_p+\lV{}g-h\rV_p<\ep$. 依据**定义 1.4.5 (稠密性)**, $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密.
 
-$\blacksquare$
+$\bq$
 
 (ii) 第二部分: $C_{2\pi}$ 不在 $L^\infty[0,2\pi]$ 中稠密. 因 $C_{2\pi}\subset{}C[0,2\pi]$, 依据**例 1.4.9 ($C$ 与 $L^{p}$ 的可分性)**, $C[0,2\pi]$ 可分; 依据**命题 1.4.1 (可分空间的子空间可分)**, 其子空间 $C_{2\pi}$ 亦可分, 即存在可数稠密子集 $D\subset{}C_{2\pi}$. 若 $C_{2\pi}$ 在 $L^\infty[0,2\pi]$ 中稠密, 则依据稠密关系的传递性, $D$ 在 $L^\infty[0,2\pi]$ 中稠密, 从而 $L^\infty[0,2\pi]$ 可分; 但依据**例 1.4.11 ($L^{\infty}$ 不可分)**, $L^\infty[0,2\pi]$ 不可分, 矛盾. 故 $C_{2\pi}$ 不在 $L^\infty[0,2\pi]$ 中稠密.
 
-$\blacksquare$
+$\bq$
 
 (iii) 零延拓不稠密. 记 $Z=\{\tilde{f}:f\in{}C_{2\pi}\}$, 其中 $\tilde{f}$ 是 $f$ 零延拓到 $[0,4\pi]$ 所得, 故 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$. 取 $h=\chi_{[3\pi,4\pi]}\in{}L^p[0,4\pi]$. 对任意 $\tilde{f}\in{}Z$, 因 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$,
 
 $$
-\lVert{}h-\tilde{f}\rVert_p^p\ge\int_{[3\pi,4\pi]}\lvert1-\tilde{f}\rvert^p\mathrm{d}t\ge\int_{[3\pi,4\pi]}1\,\mathrm{d}t=\pi,
+\lV{}h-\tilde{f}\rV_p^p\ge\int_{[3\pi,4\pi]}\lv1-\tilde{f}\rv^p\rm{d}t\ge\int_{[3\pi,4\pi]}1\,\rm{d}t=\pi,
 $$
 
-故 $\lVert{}h-\tilde{f}\rVert_p\ge\pi^{1/p}>0$ 对一切 $\tilde{f}\in{}Z$ 成立, 即 $h$ 不在 $Z$ 的闭包中. 依据**定义 1.4.5 (稠密性)**, $Z$ 在 $L^p[0,4\pi]$ 中不稠密.
+故 $\lV{}h-\tilde{f}\rV_p\ge\pi^{1/p}>0$ 对一切 $\tilde{f}\in{}Z$ 成立, 即 $h$ 不在 $Z$ 的闭包中. 依据**定义 1.4.5 (稠密性)**, $Z$ 在 $L^p[0,4\pi]$ 中不稠密.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-12 ($C_{0}$ 可分而 $C_{b}$ 不可分)
 
-令 $C_b(\mathbb{R})$ 为 $\mathbb{R}$ 上有界的连续函数全体构成的 Banach 空间, 它的范数 $\lVert{}x\rVert=\sup_{t\in\mathbb{R}}\lvert{}x(t)\rvert$. 令 $C_0(\mathbb{R})=\{f\in{}C_b(\mathbb{R}):\lim_{t\to\pm\infty}x(t)=0\}$ 为 $C_b(\mathbb{R})$ 的线性子空间. 证明:
+令 $C_b(\bb{R})$ 为 $\bb{R}$ 上有界的连续函数全体构成的 Banach 空间, 它的范数 $\lV{}x\rV=\sup_{t\in\bb{R}}\lv{}x(t)\rv$. 令 $C_0(\bb{R})=\{f\in{}C_b(\bb{R}):\lim_{t\to\pm\infty}x(t)=0\}$ 为 $C_b(\bb{R})$ 的线性子空间. 证明:
 
-(i) $C_0(\mathbb{R})$ 是可分的.
+(i) $C_0(\bb{R})$ 是可分的.
 
-(ii) $C_b(\mathbb{R})$ 不是可分的.
+(ii) $C_b(\bb{R})$ 不是可分的.
 
 ### 解答 1.4-12
 
-(i) $C_0(\mathbb{R})$ 可分.
+(i) $C_0(\bb{R})$ 可分.
 
-先证紧支撑连续函数 $C_c(\mathbb{R})$ 在 $C_0(\mathbb{R})$ 中稠密. 设 $f\in{}C_0(\mathbb{R})$, $\varepsilon>0$. 因 $\lim_{t\to\pm\infty}f(t)=0$, 存在 $M>0$ 使 $\lvert{}t\rvert\ge{}M$ 时 $\lvert{}f(t)\rvert<\varepsilon$. 取连续函数 $\varphi$ 满足 $0\le\varphi\le1$, $\varphi\equiv1$ 于 $[-M,M]$, $\varphi\equiv0$ 于 $\left(-\infty,-M-1\right]\cup\left[M+1,\infty\right)$ (例如分段线性函数). 令 $g=f\varphi$, 则 $g\in{}C_c(\mathbb{R})$, 且
+先证紧支撑连续函数 $C_c(\bb{R})$ 在 $C_0(\bb{R})$ 中稠密. 设 $f\in{}C_0(\bb{R})$, $\ep>0$. 因 $\lim_{t\to\pm\infty}f(t)=0$, 存在 $M>0$ 使 $\lv{}t\rv\ge{}M$ 时 $\lv{}f(t)\rv<\ep$. 取连续函数 $\varphi$ 满足 $0\le\varphi\le1$, $\varphi\equiv1$ 于 $[-M,M]$, $\varphi\equiv0$ 于 $\left(-\infty,-M-1\right]\cup\left[M+1,\infty\right)$ (例如分段线性函数). 令 $g=f\varphi$, 则 $g\in{}C_c(\bb{R})$, 且
 
 $$
-\lVert{}f-g\rVert_\infty=\sup_t\lvert{}f(t)\rvert\lvert1-\varphi(t)\rvert<\varepsilon,
+\lV{}f-g\rV_\infty=\sup_t\lv{}f(t)\rv\lv1-\varphi(t)\rv<\ep,
 $$
 
-因为在 $[-M,M]$ 上 $1-\varphi=0$, 在 $\lvert{}t\rvert\ge{}M$ 上 $\lvert{}f(t)\rvert<\varepsilon$. 依据**定义 1.4.5 (稠密性)**, $C_c(\mathbb{R})$ 在 $C_0(\mathbb{R})$ 中稠密.
+因为在 $[-M,M]$ 上 $1-\varphi=0$, 在 $\lv{}t\rv\ge{}M$ 上 $\lv{}f(t)\rv<\ep$. 依据**定义 1.4.5 (稠密性)**, $C_c(\bb{R})$ 在 $C_0(\bb{R})$ 中稠密.
 
-再证 $C_c(\mathbb{R})$ 可分. 记 $C_c([-n,n])=\{f\in{}C[-n,n]:\text{支集}\subset[-n,n]\}$, 则 $C_c(\mathbb{R})=\bigcup_{n=1}^{\infty}C_c([-n,n])$. 依据**例 1.4.9 ($C$ 与 $L^{p}$ 的可分性)**, $C[-n,n]$ 可分; 依据**命题 1.4.1 (可分空间的子空间可分)**, 其子空间 $C_c([-n,n])$ 可分. 因可数多个可分空间之并仍可分, 故 $C_c(\mathbb{R})$ 可分.
+再证 $C_c(\bb{R})$ 可分. 记 $C_c([-n,n])=\{f\in{}C[-n,n]:\text{支集}\subset[-n,n]\}$, 则 $C_c(\bb{R})=\bigcup_{n=1}^{\infty}C_c([-n,n])$. 依据**例 1.4.9 ($C$ 与 $L^{p}$ 的可分性)**, $C[-n,n]$ 可分; 依据**命题 1.4.1 (可分空间的子空间可分)**, 其子空间 $C_c([-n,n])$ 可分. 因可数多个可分空间之并仍可分, 故 $C_c(\bb{R})$ 可分.
 
-最后合成 $C_0(\mathbb{R})$ 的可分性. 上面已证 $C_c(\mathbb{R})$ 在 $C_0(\mathbb{R})$ 中稠密, 且 $C_c(\mathbb{R})$ 可分, 依据稠密关系的传递性, 稠密于 $C_0(\mathbb{R})$ 中的可分空间 $C_c(\mathbb{R})$ 的可数稠密子集也是 $C_0(\mathbb{R})$ 的可数稠密子集, 故 $C_0(\mathbb{R})$ 可分.
+最后合成 $C_0(\bb{R})$ 的可分性. 上面已证 $C_c(\bb{R})$ 在 $C_0(\bb{R})$ 中稠密, 且 $C_c(\bb{R})$ 可分, 依据稠密关系的传递性, 稠密于 $C_0(\bb{R})$ 中的可分空间 $C_c(\bb{R})$ 的可数稠密子集也是 $C_0(\bb{R})$ 的可数稠密子集, 故 $C_0(\bb{R})$ 可分.
 
-$\blacksquare$
+$\bq$
 
-(ii) $C_b(\mathbb{R})$ 不可分.
+(ii) $C_b(\bb{R})$ 不可分.
 
-先证 $l^\infty$ 等距嵌入 $C_b(\mathbb{R})$. 对 $a=(a_n)_{n\in\mathbb{Z}}\in{}l^\infty$, 定义 $f_a\in{}C_b(\mathbb{R})$ 为分片线性函数: $f_a(n)=a_n$ ($n\in\mathbb{Z}$), 且 $f_a$ 在每个区间 $[n,n+1]$ 上为线性. 则 $f_a$ 连续且有界. 依据分片线性延拓保最大模, $\lVert{}f_a\rVert_\infty=\sup_{t\in\mathbb{R}}\lvert{}f_a(t)\rvert=\sup_{n\in\mathbb{Z}}\lvert{}a_n\rvert=\lVert{}a\rVert_{l^\infty}$, 故 $a\mapsto{}f_a$ 是 $l^\infty$ 到 $C_b(\mathbb{R})$ 的某个子空间的等距映射.
+先证 $l^\infty$ 等距嵌入 $C_b(\bb{R})$. 对 $a=(a_n)_{n\in\bb{Z}}\in{}l^\infty$, 定义 $f_a\in{}C_b(\bb{R})$ 为分片线性函数: $f_a(n)=a_n$ ($n\in\bb{Z}$), 且 $f_a$ 在每个区间 $[n,n+1]$ 上为线性. 则 $f_a$ 连续且有界. 依据分片线性延拓保最大模, $\lV{}f_a\rV_\infty=\sup_{t\in\bb{R}}\lv{}f_a(t)\rv=\sup_{n\in\bb{Z}}\lv{}a_n\rv=\lV{}a\rV_{l^\infty}$, 故 $a\mapsto{}f_a$ 是 $l^\infty$ 到 $C_b(\bb{R})$ 的某个子空间的等距映射.
 
-再反证推出矛盾. 若 $C_b(\mathbb{R})$ 可分, 则依据**命题 1.4.1 (可分空间的子空间可分)**, 其上述子空间 (即 $l^\infty$ 的等距像) 也可分, 从而 $l^\infty$ 可分. 但依据**例 1.4.10 ($l^{\infty}$ 不可分)**, $l^\infty$ 不可分, 矛盾. 故 $C_b(\mathbb{R})$ 不可分.
+再反证推出矛盾. 若 $C_b(\bb{R})$ 可分, 则依据**命题 1.4.1 (可分空间的子空间可分)**, 其上述子空间 (即 $l^\infty$ 的等距像) 也可分, 从而 $l^\infty$ 可分. 但依据**例 1.4.10 ($l^{\infty}$ 不可分)**, $l^\infty$ 不可分, 矛盾. 故 $C_b(\bb{R})$ 不可分.
 
-$\blacksquare$
+$\bq$
 
-> $C_b(\mathbb{R})$ 相较于 $C_0(\mathbb{R})$, 放宽了边界条件, 这导致了 $C_b(\mathbb{R})$ 中可以嵌入任意有界的数列, 从而导致其不可分; 反观 $C_0(\mathbb{R})$ 中当然嵌入不进去.
+> $C_b(\bb{R})$ 相较于 $C_0(\bb{R})$, 放宽了边界条件, 这导致了 $C_b(\bb{R})$ 中可以嵌入任意有界的数列, 从而导致其不可分; 反观 $C_0(\bb{R})$ 中当然嵌入不进去.
 
 ## 1.4-13 (Hilbert 空间可分等价于可数正交基)
 
@@ -464,128 +464,128 @@ $\blacksquare$
 
 ### 解答 1.4-13
 
-先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\mathrm{span}\{e_n\}}=H$. 令
+先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cd\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\rm{span}\{e_n\}}=H$. 令
 
 $$
-D=\{\sum_{k=1}^m(a_k+\mathrm{i}b_k)e_k:m\ge1,a_k,b_k\in\mathbb{Q}\}.
+D=\{\sum_{k=1}^m(a_k+\rm{i}b_k)e_k:m\ge1,a_k,b_k\in\bb{Q}\}.
 $$
 
-因 $\mathbb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\varepsilon>0$, 由 $\mathrm{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lVert{}x-y\rVert<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+\mathrm{i}b_k$ ($a_k,b_k\in\mathbb{Q}$) 使 $\lvert{}c_k-c'_k\rvert$ 充分小, 从而
+因 $\bb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\ep>0$, 由 $\rm{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lV{}x-y\rV<\fr{\ep}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+\rm{i}b_k$ ($a_k,b_k\in\bb{Q}$) 使 $\lv{}c_k-c'_k\rv$ 充分小, 从而
 
 $$
-\lVert{}y-\sum_{k=1}^mc'_ke_k\rVert=\lVert\sum_{k=1}^m(c_k-c'_k)e_k\rVert\le\sum_{k=1}^m\lvert{}c_k-c'_k\rvert<\frac{\varepsilon}{2},
+\lV{}y-\sum_{k=1}^mc'_ke_k\rV=\lV\sum_{k=1}^m(c_k-c'_k)e_k\rV\le\sum_{k=1}^m\lv{}c_k-c'_k\rv<\fr{\ep}{2},
 $$
 
-其中不等式依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式与 $\lVert{}e_k\rVert=1$. 于是 $\lVert{}x-\sum{}c'_ke_k\rVert<\varepsilon$, 即 $D$ 在 $H$ 中稠密. 依据**定义 1.4.6 (可分性)**, $H$ 可分.
+其中不等式依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式与 $\lV{}e_k\rV=1$. 于是 $\lV{}x-\sum{}c'_ke_k\rV<\ep$, 即 $D$ 在 $H$ 中稠密. 依据**定义 1.4.6 (可分性)**, $H$ 可分.
 
-$\blacksquare$
+$\bq$
 
-再证 $\Rightarrow$ ($H$ 可分蕴含存在可数正交基). 依据**定理 1.3.3 (标准正交系可扩张为标准正交基)**, $H$ 存在一组标准正交基 $\mathcal{E}=\{e_\lambda:\lambda\in\Lambda\}$. 下面证明 $\mathcal{E}$ 可数. 对 $\lambda\ne\mu\in\Lambda$, 有 $e_\lambda\perp{}e_\mu$ 且 $\lVert{}e_\lambda\rVert=\lVert{}e_\mu\rVert=1$, 依据**定理 1.2.2 (Pythagoras 定理)**, $\lVert{}e_\lambda-e_\mu\rVert^2=\lVert{}e_\lambda\rVert^2+\lVert{}e_\mu\rVert^2=2$, 故 $\lVert{}e_\lambda-e_\mu\rVert=\sqrt2$.
+再证 $\Rightarrow$ ($H$ 可分蕴含存在可数正交基). 依据**定理 1.3.3 (标准正交系可扩张为标准正交基)**, $H$ 存在一组标准正交基 $\cal{E}=\{e_\lambda:\lambda\in\Lambda\}$. 下面证明 $\cal{E}$ 可数. 对 $\lambda\ne\mu\in\Lambda$, 有 $e_\lambda\perp{}e_\mu$ 且 $\lV{}e_\lambda\rV=\lV{}e_\mu\rV=1$, 依据**定理 1.2.2 (Pythagoras 定理)**, $\lV{}e_\lambda-e_\mu\rV^2=\lV{}e_\lambda\rV^2+\lV{}e_\mu\rV^2=2$, 故 $\lV{}e_\lambda-e_\mu\rV=\sqrt2$.
 
-因 $H$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数稠密子集 $\{x_n:n\in\mathbb{N}\}$. 对每个 $\lambda\in\Lambda$, 依据**定义 1.4.5 (稠密性)** 与 $\{x_n\}$ 的稠密性, 可取 $n(\lambda)\in\mathbb{N}$ 使 $\lVert{}e_\lambda-x_{n(\lambda)}\rVert<\frac13$. 现证映射 $\lambda\mapsto{}n(\lambda)$ 是单射: 若 $\lambda\ne\mu$ 而 $n(\lambda)=n(\mu)$, 则依据**定义 1.2.2 (半范数与范数)** (iii),
+因 $H$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数稠密子集 $\{x_n:n\in\bb{N}\}$. 对每个 $\lambda\in\Lambda$, 依据**定义 1.4.5 (稠密性)** 与 $\{x_n\}$ 的稠密性, 可取 $n(\lambda)\in\bb{N}$ 使 $\lV{}e_\lambda-x_{n(\lambda)}\rV<\fr13$. 现证映射 $\lambda\mapsto{}n(\lambda)$ 是单射: 若 $\lambda\ne\mu$ 而 $n(\lambda)=n(\mu)$, 则依据**定义 1.2.2 (半范数与范数)** (iii),
 
 $$
-\lVert{}e_\lambda-e_\mu\rVert\le\lVert{}e_\lambda-x_{n(\lambda)}\rVert+\lVert{}x_{n(\mu)}-e_\mu\rVert<\frac13+\frac13=\frac23,
+\lV{}e_\lambda-e_\mu\rV\le\lV{}e_\lambda-x_{n(\lambda)}\rV+\lV{}x_{n(\mu)}-e_\mu\rV<\fr13+\fr13=\fr23,
 $$
 
-这与 $\lVert{}e_\lambda-e_\mu\rVert=\sqrt2$ 矛盾. 故 $\Lambda$ 单射入可数集 $\mathbb{N}$, 从而 $\Lambda$ 可数, 即 $H$ 存在一组可数 (标准) 正交基.
+这与 $\lV{}e_\lambda-e_\mu\rV=\sqrt2$ 矛盾. 故 $\Lambda$ 单射入可数集 $\bb{N}$, 从而 $\Lambda$ 可数, 即 $H$ 存在一组可数 (标准) 正交基.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-14 (Fourier 变换的 Riemann-Lebesgue 引理)
 
-对 $f\in{}L^1(\mathbb{R})$, 证明:
+对 $f\in{}L^1(\bb{R})$, 证明:
 
 $$
-\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=0.
+\lim_{\lv{}t\rv\to\infty}\int_{\bb{R}}f(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x=0.
 $$
 
 ### 解答 1.4-14
 
-记 $F(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x$.
+记 $F(t)=\int_{\bb{R}}f(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x$.
 
 先对区间特征函数验证. 对 $f=\chi_{[a,b]}$, 直接计算
 
 $$
-F(t)=\int_a^b\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=\frac{\mathrm{e}^{-\mathrm{i}2\pi{}tb}-\mathrm{e}^{-\mathrm{i}2\pi{}ta}}{-\mathrm{i}2\pi{}t},
+F(t)=\int_a^b\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x=\fr{\rm{e}^{-\rm{i}2\pi{}tb}-\rm{e}^{-\rm{i}2\pi{}ta}}{-\rm{i}2\pi{}t},
 $$
 
-故 $\lvert{}F(t)\rvert\le\frac{2}{2\pi\lvert{}t\rvert}\to0$ ($\lvert{}t\rvert\to\infty$).
+故 $\lv{}F(t)\rv\le\fr{2}{2\pi\lv{}t\rv}\to0$ ($\lv{}t\rv\to\infty$).
 
-再对阶梯函数验证. 设 $s=\sum_{k=1}^mc_k\chi_{[a_k,b_k]}$ 是有限个区间特征函数的线性组合 (阶梯函数). 由上面的计算及积分关于被积函数的线性性, $\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=\sum_kc_k\int_{a_k}^{b_k}\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\to0$ ($\lvert{}t\rvert\to\infty$).
+再对阶梯函数验证. 设 $s=\sum_{k=1}^mc_k\chi_{[a_k,b_k]}$ 是有限个区间特征函数的线性组合 (阶梯函数). 由上面的计算及积分关于被积函数的线性性, $\int_{\bb{R}}s(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x=\sum_kc_k\int_{a_k}^{b_k}\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x\to0$ ($\lv{}t\rv\to\infty$).
 
-最后对一般 $f\in{}L^1(\mathbb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, 阶梯函数全体在 $L^1(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在阶梯函数 $s$ 使 $\lVert{}f-s\rVert_1<\varepsilon$. 依据积分三角不等式,
+最后对一般 $f\in{}L^1(\bb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, 阶梯函数全体在 $L^1(\bb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\ep>0$ 存在阶梯函数 $s$ 使 $\lV{}f-s\rV_1<\ep$. 依据积分三角不等式,
 
 $$
-\lvert{}F(t)\rvert\le\int_{\mathbb{R}}\lvert{}f-s\rvert\mathrm{d}x+\lvert\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\rvert<\varepsilon+\lvert\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\rvert.
+\lv{}F(t)\rv\le\int_{\bb{R}}\lv{}f-s\rv\rm{d}x+\lv\int_{\bb{R}}s(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x\rv<\ep+\lv\int_{\bb{R}}s(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x\rv.
 $$
 
-由上面的阶梯函数情形, 右端第二项当 $\lvert{}t\rvert\to\infty$ 时趋于 $0$, 故 $\limsup_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert\le\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert=0$, 即 $\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=0$.
+由上面的阶梯函数情形, 右端第二项当 $\lv{}t\rv\to\infty$ 时趋于 $0$, 故 $\limsup_{\lv{}t\rv\to\infty}\lv{}F(t)\rv\le\ep$. 因 $\ep>0$ 任意, 令 $\ep\to0$ 得 $\lim_{\lv{}t\rv\to\infty}\lv{}F(t)\rv=0$, 即 $\lim_{\lv{}t\rv\to\infty}\int_{\bb{R}}f(x)\rm{e}^{-\rm{i}2\pi{}tx}\rm{d}x=0$.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-15 (平均连续性)
 
-对 $f\in{}L^p(\mathbb{R})$, $1\le{}p<\infty$, 证明:
+对 $f\in{}L^p(\bb{R})$, $1\le{}p<\infty$, 证明:
 
 $$
-\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^p\mathrm{d}x=0.
+\lim_{\lv{}h\rv\to0}\int_{\bb{R}}\lv{}f(x+h)-f(x)\rv^p\rm{d}x=0.
 $$
 
 ### 解答 1.4-15
 
-记平移算子 $(\tau_hf)(x)=f(x+h)$, 并记 $\lVert{}g\rVert_p=(\int_{\mathbb{R}}\lvert{}g\rvert^p\mathrm{d}x)^{1/p}$.
+记平移算子 $(\tau_hf)(x)=f(x+h)$, 并记 $\lV{}g\rV_p=(\int_{\bb{R}}\lv{}g\rv^p\rm{d}x)^{1/p}$.
 
-先对 $C_c^\infty$ 函数验证. 设 $\varphi\in{}C_c^\infty(\mathbb{R})$, 其支集含于 $[-M,M]$. 不妨设 $\lvert{}h\rvert<1$, 则 $\varphi$ 在紧集 $[-M-1,M+1]$ 上连续; 依据紧区间上连续函数一致连续, $\varphi$ 在 $[-M-1,M+1]$ 上一致连续, 即对任意 $\varepsilon>0$ 存在 $\delta>0$, 当 $\lvert{}h\rvert<\delta$ 时 $\sup_x\lvert\varphi(x+h)-\varphi(x)\rvert<\varepsilon$. 对 $\lvert{}h\rvert<1$, 被积函数仅在 $[-M-1,M+1]$ 上可能非零, 故
-
-$$
-\lVert\tau_h\varphi-\varphi\rVert_p^p=\int_{\mathbb{R}}\lvert\varphi(x+h)-\varphi(x)\rvert^p\mathrm{d}x\le(2M+2)\varepsilon^p\to0.
-$$
-
-即 $\lim_{h\to0}\lVert\tau_h\varphi-\varphi\rVert_p=0$.
-
-再对一般 $f\in{}L^p(\mathbb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f-\varphi\rVert_p<\varepsilon$. 依据 Lebesgue 测度平移不变性, $\lVert\tau_h(f-\varphi)\rVert_p=\lVert{}f-\varphi\rVert_p$. 再依据 Minkowski 不等式,
+先对 $C_c^\infty$ 函数验证. 设 $\varphi\in{}C_c^\infty(\bb{R})$, 其支集含于 $[-M,M]$. 不妨设 $\lv{}h\rv<1$, 则 $\varphi$ 在紧集 $[-M-1,M+1]$ 上连续; 依据紧区间上连续函数一致连续, $\varphi$ 在 $[-M-1,M+1]$ 上一致连续, 即对任意 $\ep>0$ 存在 $\delta>0$, 当 $\lv{}h\rv<\delta$ 时 $\sup_x\lv\varphi(x+h)-\varphi(x)\rv<\ep$. 对 $\lv{}h\rv<1$, 被积函数仅在 $[-M-1,M+1]$ 上可能非零, 故
 
 $$
-\lVert\tau_hf-f\rVert_p\le\lVert\tau_hf-\tau_h\varphi\rVert_p+\lVert\tau_h\varphi-\varphi\rVert_p+\lVert\varphi-f\rVert_p=2\lVert{}f-\varphi\rVert_p+\lVert\tau_h\varphi-\varphi\rVert_p.
+\lV\tau_h\varphi-\varphi\rV_p^p=\int_{\bb{R}}\lv\varphi(x+h)-\varphi(x)\rv^p\rm{d}x\le(2M+2)\ep^p\to0.
 $$
 
-令 $h\to0$, 由上面的 $C_c^\infty$ 情形 $\lim_{h\to0}\lVert\tau_h\varphi-\varphi\rVert_p=0$, 故 $\limsup_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p\le2\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p=0$, 即 $\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^p\mathrm{d}x=0$.
+即 $\lim_{h\to0}\lV\tau_h\varphi-\varphi\rV_p=0$.
 
-$\blacksquare$
+再对一般 $f\in{}L^p(\bb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\bb{R})$ 在 $L^p(\bb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\ep>0$ 存在 $\varphi\in{}C_c^\infty(\bb{R})$ 使 $\lV{}f-\varphi\rV_p<\ep$. 依据 Lebesgue 测度平移不变性, $\lV\tau_h(f-\varphi)\rV_p=\lV{}f-\varphi\rV_p$. 再依据 Minkowski 不等式,
+
+$$
+\lV\tau_hf-f\rV_p\le\lV\tau_hf-\tau_h\varphi\rV_p+\lV\tau_h\varphi-\varphi\rV_p+\lV\varphi-f\rV_p=2\lV{}f-\varphi\rV_p+\lV\tau_h\varphi-\varphi\rV_p.
+$$
+
+令 $h\to0$, 由上面的 $C_c^\infty$ 情形 $\lim_{h\to0}\lV\tau_h\varphi-\varphi\rV_p=0$, 故 $\limsup_{\lv{}h\rv\to0}\lV\tau_hf-f\rV_p\le2\ep$. 因 $\ep>0$ 任意, 令 $\ep\to0$ 得 $\lim_{\lv{}h\rv\to0}\lV\tau_hf-f\rV_p=0$, 即 $\lim_{\lv{}h\rv\to0}\int_{\bb{R}}\lv{}f(x+h)-f(x)\rv^p\rm{d}x=0$.
+
+$\bq$
 
 ## 1.4-16 (完备性等价于绝对收敛级数收敛)
 
-对赋范线性空间 $X$, 证明: $X$ 是完备的当且仅当对任意 $X$ 中点列 $\{x_n\}$, 当 $\sum_{n=1}^{\infty}\lVert{}x_n\rVert<\infty$ 时, $\sum_{n=1}^{\infty}x_n$ 在 $X$ 中收敛.
+对赋范线性空间 $X$, 证明: $X$ 是完备的当且仅当对任意 $X$ 中点列 $\{x_n\}$, 当 $\sum_{n=1}^{\infty}\lV{}x_n\rV<\infty$ 时, $\sum_{n=1}^{\infty}x_n$ 在 $X$ 中收敛.
 
 ### 解答 1.4-16
 
-先证 $\Rightarrow$ (完备则 $\sum\lVert{}x_n\rVert<\infty$ 蕴含级数收敛). 设 $\{x_n\}$ 满足 $\sum_{n=1}^{\infty}\lVert{}x_n\rVert<\infty$, 记部分和 $S_n=\sum_{k=1}^nx_k$. 对 $m>n$, 依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式,
+先证 $\Rightarrow$ (完备则 $\sum\lV{}x_n\rV<\infty$ 蕴含级数收敛). 设 $\{x_n\}$ 满足 $\sum_{n=1}^{\infty}\lV{}x_n\rV<\infty$, 记部分和 $S_n=\sum_{k=1}^nx_k$. 对 $m>n$, 依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式,
 
 $$
-\lVert{}S_m-S_n\rVert=\lVert\sum_{k=n+1}^mx_k\rVert\le\sum_{k=n+1}^m\lVert{}x_k\rVert\le\sum_{k=n+1}^{\infty}\lVert{}x_k\rVert\to0\quad(n\to\infty),
+\lV{}S_m-S_n\rV=\lV\sum_{k=n+1}^mx_k\rV\le\sum_{k=n+1}^m\lV{}x_k\rV\le\sum_{k=n+1}^{\infty}\lV{}x_k\rV\to0\quad(n\to\infty),
 $$
 
 因为正项级数收敛时其余项趋于零. 故 $\{S_n\}$ 是基本点列 (依据**定义 1.4.7 (完备性)** (i)). 因 $X$ 完备 (依据**定义 1.4.7 (完备性)** (ii)), $\{S_n\}$ 收敛, 即 $\sum_{n=1}^{\infty}x_n$ 收敛.
 
-$\blacksquare$
+$\bq$
 
-再证 $\Leftarrow$ (绝对收敛级数恒收敛蕴含 $X$ 完备). 设 $\{y_n\}$ 是 $X$ 中的基本点列. 由**定义 1.4.7 (完备性)** (i), 对 $\varepsilon=\frac{1}{2^k}$ 依次归纳选取下标 $n_1<{}n_2<\cdots$: 取 $n_1=1$; 已取 $n_k$, 由基本点列定义存在 $N_k$ 使 $n,m\ge{}N_k$ 时 $\lVert{}y_n-y_m\rVert<\frac{1}{2^k}$, 取 $n_{k+1}>\max\{n_k,N_k\}$, 则
+再证 $\Leftarrow$ (绝对收敛级数恒收敛蕴含 $X$ 完备). 设 $\{y_n\}$ 是 $X$ 中的基本点列. 由**定义 1.4.7 (完备性)** (i), 对 $\ep=\fr{1}{2^k}$ 依次归纳选取下标 $n_1<{}n_2<\cd$: 取 $n_1=1$; 已取 $n_k$, 由基本点列定义存在 $N_k$ 使 $n,m\ge{}N_k$ 时 $\lV{}y_n-y_m\rV<\fr{1}{2^k}$, 取 $n_{k+1}>\max\{n_k,N_k\}$, 则
 
 $$
-\lVert{}y_{n_{k+1}}-y_{n_k}\rVert<\frac{1}{2^k},\quad{}k=1,2,\cdots.
+\lV{}y_{n_{k+1}}-y_{n_k}\rV<\fr{1}{2^k},\quad{}k=1,2,\cd.
 $$
 
-令 $z_1=y_{n_1}$, $z_k=y_{n_k}-y_{n_{k-1}}$ ($k\ge2$), 则 $\sum_{k=1}^{\infty}\lVert{}z_k\rVert\le\lVert{}y_{n_1}\rVert+\sum_{k=1}^{\infty}\frac1{2^k}<\infty$ (几何级数收敛). 由题设条件, 级数 $\sum_{k=1}^{\infty}z_k$ 在 $X$ 中收敛; 而其部分和恰为 $\sum_{k=1}^mz_k=y_{n_m}$, 故子列 $\{y_{n_m}\}$ 收敛于某点 $x\in{}X$. 依据**引理 1.4.1 (基本点列与完备性)** (ii), 基本点列若有收敛子列则自身收敛于同一极限, 故 $\{y_n\}$ 收敛于 $x$. 由 $\{y_n\}$ 任取, $X$ 中每个基本点列都收敛, 依据**定义 1.4.7 (完备性)** (ii), $X$ 完备.
+令 $z_1=y_{n_1}$, $z_k=y_{n_k}-y_{n_{k-1}}$ ($k\ge2$), 则 $\sum_{k=1}^{\infty}\lV{}z_k\rV\le\lV{}y_{n_1}\rV+\sum_{k=1}^{\infty}\fr1{2^k}<\infty$ (几何级数收敛). 由题设条件, 级数 $\sum_{k=1}^{\infty}z_k$ 在 $X$ 中收敛; 而其部分和恰为 $\sum_{k=1}^mz_k=y_{n_m}$, 故子列 $\{y_{n_m}\}$ 收敛于某点 $x\in{}X$. 依据**引理 1.4.1 (基本点列与完备性)** (ii), 基本点列若有收敛子列则自身收敛于同一极限, 故 $\{y_n\}$ 收敛于 $x$. 由 $\{y_n\}$ 任取, $X$ 中每个基本点列都收敛, 依据**定义 1.4.7 (完备性)** (ii), $X$ 完备.
 
-$\blacksquare$
+$\bq$
 
 ## 1.4-18 (Sobolev 型空间 $H$ 是 Hilbert 空间)
 
 设 $H$ 是直线上 Lebesgue 平方可积, 且导函数也平方可积的绝对连续函数全体. 按通常的线性运算及范数
 
 $$
-\lVert{}f\rVert=\sqrt{\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\mathrm{d}t+\int_{\mathbb{R}}\lvert{}f'(t)\rvert^2\mathrm{d}t},
+\lV{}f\rV=\sqrt{\int_{\bb{R}}\lv{}f(t)\rv^2\rm{d}t+\int_{\bb{R}}\lv{}f'(t)\rv^2\rm{d}t},
 $$
 
 $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
@@ -595,43 +595,43 @@ $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
 先验证 $H$ 是内积空间. 对 $f,g\in{}H$, 定义
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\mathrm{d}t+\int_{\mathbb{R}}f'(t)\bar{g'(t)}\mathrm{d}t.
+\lang{}f,g\rang=\int_{\bb{R}}f(t)\bar{g(t)}\rm{d}t+\int_{\bb{R}}f'(t)\bar{g'(t)}\rm{d}t.
 $$
 
-由 $f,f'\in{}L^2(\mathbb{R})$ 及 $g,g'\in{}L^2(\mathbb{R})$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\lang{}f,g\rang$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\lang{}f,f\rang=0$ 蕴含 $\int\lvert{}f\rvert^2=0$ 与 $\int\lvert{}f'\rvert^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2(\mathbb{R})$ 迫使该常数为零, 即 $f\equiv0$. 又 $\lang{}f,f\rang^{1/2}=\lVert{}f\rVert$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
+由 $f,f'\in{}L^2(\bb{R})$ 及 $g,g'\in{}L^2(\bb{R})$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\lang{}f,g\rang$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\lang{}f,f\rang=0$ 蕴含 $\int\lv{}f\rv^2=0$ 与 $\int\lv{}f'\rv^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2(\bb{R})$ 迫使该常数为零, 即 $f\equiv0$. 又 $\lang{}f,f\rang^{1/2}=\lV{}f\rV$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
 
-再把 $H$ 等距嵌入 $L^2(\mathbb{R})\times{}L^2(\mathbb{R})$. 令乘积空间的范数为 $\lVert(u,v)\rVert=\sqrt{\lVert{}u\rVert_2^2+\lVert{}v\rVert_2^2}$. 依据**例 1.4.13 ($L^{p}(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 是 Hilbert 空间; 依据**习题 1.2 第 13 题 (内积空间的可数直和)** (取 $R_1=R_2=L^2(\mathbb{R})$), $L^2(\mathbb{R})\times{}L^2(\mathbb{R})$ 是 Hilbert 空间. 作映射
-
-$$
-T\colon{}H\to{}L^2(\mathbb{R})\times{}L^2(\mathbb{R}),\quad{}f\mapsto(f,f').
-$$
-
-由 $\lVert{}Tf\rVert^2=\lVert{}f\rVert_2^2+\lVert{}f'\rVert_2^2=\lVert{}f\rVert^2$, $T$ 是保范线性映射, $T(H)$ 是 $L^2\times{}L^2$ 的线性子空间.
-
-然后证 $T(H)$ 是闭子空间. 设 $(f_n,f'_n)\to(g,h)$ 于 $L^2\times{}L^2$, 即 $f_n\to{}g$, $f'_n\to{}h$ 于 $L^2(\mathbb{R})$. 对任意 $\varphi\in{}C_c^\infty(\mathbb{R})$, 因每个 $f_n$ 绝对连续, 分部积分给出
+再把 $H$ 等距嵌入 $L^2(\bb{R})\times{}L^2(\bb{R})$. 令乘积空间的范数为 $\lV(u,v)\rV=\sqrt{\lV{}u\rV_2^2+\lV{}v\rV_2^2}$. 依据**例 1.4.13 ($L^{p}(E)$ 是 Banach 空间)**, $L^2(\bb{R})$ 是 Hilbert 空间; 依据**习题 1.2 第 13 题 (内积空间的可数直和)** (取 $R_1=R_2=L^2(\bb{R})$), $L^2(\bb{R})\times{}L^2(\bb{R})$ 是 Hilbert 空间. 作映射
 
 $$
-\int_{\mathbb{R}}f_n\varphi'\mathrm{d}t=-\int_{\mathbb{R}}f'_n\varphi\mathrm{d}t.
+T\colon{}H\to{}L^2(\bb{R})\times{}L^2(\bb{R}),\quad{}f\mapsto(f,f').
 $$
 
-令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'\mathrm{d}t$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphi\mathrm{d}t$. 故
+由 $\lV{}Tf\rV^2=\lV{}f\rV_2^2+\lV{}f'\rV_2^2=\lV{}f\rV^2$, $T$ 是保范线性映射, $T(H)$ 是 $L^2\times{}L^2$ 的线性子空间.
+
+然后证 $T(H)$ 是闭子空间. 设 $(f_n,f'_n)\to(g,h)$ 于 $L^2\times{}L^2$, 即 $f_n\to{}g$, $f'_n\to{}h$ 于 $L^2(\bb{R})$. 对任意 $\varphi\in{}C_c^\infty(\bb{R})$, 因每个 $f_n$ 绝对连续, 分部积分给出
 
 $$
-\int_{\mathbb{R}}g\varphi'\mathrm{d}t=-\int_{\mathbb{R}}h\varphi\mathrm{d}t,\quad\forall\varphi\in{}C_c^\infty(\mathbb{R}).
+\int_{\bb{R}}f_n\varphi'\rm{d}t=-\int_{\bb{R}}f'_n\varphi\rm{d}t.
+$$
+
+令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\bb{R}}g\varphi'\rm{d}t$; 同理右端趋于 $-\int_{\bb{R}}h\varphi\rm{d}t$. 故
+
+$$
+\int_{\bb{R}}g\varphi'\rm{d}t=-\int_{\bb{R}}h\varphi\rm{d}t,\quad\forall\varphi\in{}C_c^\infty(\bb{R}).
 $$
 
 依据弱导数定义, $g$ 的弱导数为 $h\in{}L^2$. 依据弱导数绝对连续, $g$ 绝对连续且 $g'=h$ 几乎处处, 故 $g\in{}H$ 且 $(g,h)=T(g)\in{}T(H)$. 因此 $T(H)$ 是 $L^2\times{}L^2$ 的闭线性子空间.
 
 最后收尾. $L^2\times{}L^2$ 是 Hilbert 空间 (完备), $T(H)$ 是它的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), 完备度量空间的闭子集是完备子空间, 故 $T(H)$ 完备. 又 $T$ 是保范线性同构: 其单射性由 $T(f)=0$ 即 $f=f'=0$ 几乎处处推出 $f\equiv0$ (与上面的论证相同), 故 $H$ 与完备空间 $T(H)$ 等距同构, 从而 $H$ 完备. 依据**定义 1.4.7 (完备性)** (iv), $H$ 是 Hilbert 空间.
 
-$\blacksquare$
+$\bq$
 
 ## 1.5-2 ($\alpha_{n}$ 条件下的迭代收敛)
 
 设 $X$ 为完备度量空间, $\varphi$ 是 $X$ 到自身的映射, 记
 
 $$
-\alpha_n=\sup_{x\ne{}y}\frac{d(\varphi^n(x),\varphi^n(y))}{d(x,y)}.
+\alpha_n=\sup_{x\ne{}y}\fr{d(\varphi^n(x),\varphi^n(y))}{d(x,y)}.
 $$
 
 (i) 若级数 $\sum_{n=1}^{\infty}\alpha_n<\infty$, 则对任何一个初值 $x_0$, 迭代程序 $\{\varphi^n(x_0)\}$ 收敛于映射 $\varphi$ 的唯一不动点, 并求出第 $n$ 次近似解与准确解 $\varphi(x)=x$ 的逼近程度.
@@ -674,7 +674,7 @@ $$
 
 即第 $n$ 次近似 $x_n=\varphi^n(x_0)$ 与准确解 $x^*$ 的逼近程度为上式.
 
-$\blacksquare$
+$\bq$
 
 (ii) $\inf_n\alpha_n<1$ 的情形.
 
@@ -683,76 +683,76 @@ $\blacksquare$
 再给出迭代程序与逼近程度. 取迭代程序 $x_{n+1}=\varphi^N(x_n)$, 即考察子列 $\{\varphi^{Nk}(x_0)\}$. 因 $\varphi^N$ 是以 $\alpha_N<1$ 为压缩系数的压缩映射, 且 $X$ 完备, 依据**定理 1.5.1 (Banach 不动点定理)** 与**注 1.5.1 (迭代法的误差估计)** 的式 (1.25), 迭代 $\{(\varphi^N)^k(x_0)\}=\{\varphi^{Nk}(x_0)\}$ 收敛于 $x^*$, 且
 
 $$
-d(x^*,\varphi^{Nk}(x_0))\le\frac{\alpha_N^k}{1-\alpha_N}d(\varphi^N(x_0),x_0).
+d(x^*,\varphi^{Nk}(x_0))\le\fr{\alpha_N^k}{1-\alpha_N}d(\varphi^N(x_0),x_0).
 $$
 
 故 $\{\varphi^{Nk}(x_0)\}$ 即是一种收敛于准确解 $\varphi(x)=x$ 的迭代程序, 其 $k$ 次近似与准确解的逼近程度由上式给出.
 
-$\blacksquare$
+$\bq$
 
 ## 1.5-4 (常微分方程组解的存在唯一性)
 
 写出并利用不动点原理证明, 关于方程组
 
 $$
-\frac{\mathrm{d}y_k}{\mathrm{d}x}=f_k(x,y_1,y_2,\cdots,y_n),\quad{}k=1,2,\cdots,n
+\fr{\rm{d}y_k}{\rm{d}x}=f_k(x,y_1,y_2,\cd,y_n),\quad{}k=1,2,\cd,n
 $$
 
 的解的存在性与唯一性定理.
 
 ### 解答 1.5-4
 
-本题要求写出并证明方程组初值问题解的存在唯一性定理, 其陈述如下: 设 $f_k(x,y_1,\cdots,y_n)$ ($k=1,\cdots,n$) 在 $\mathbb{R}^{n+1}$ 的某区域上连续, 且关于 $(y_1,\cdots,y_n)$ 满足 Lipschitz 条件, 即存在常数 $L>0$, 使当 $(x,y),(x,z)$ 在该区域中时,
+本题要求写出并证明方程组初值问题解的存在唯一性定理, 其陈述如下: 设 $f_k(x,y_1,\cd,y_n)$ ($k=1,\cd,n$) 在 $\bb{R}^{n+1}$ 的某区域上连续, 且关于 $(y_1,\cd,y_n)$ 满足 Lipschitz 条件, 即存在常数 $L>0$, 使当 $(x,y),(x,z)$ 在该区域中时,
 
 $$
-\sum_{k=1}^n\lvert{}f_k(x,y_1,\cdots,y_n)-f_k(x,z_1,\cdots,z_n)\rvert\le{}L\sum_{k=1}^n\lvert{}y_k-z_k\rvert,
+\sum_{k=1}^n\lv{}f_k(x,y_1,\cd,y_n)-f_k(x,z_1,\cd,z_n)\rv\le{}L\sum_{k=1}^n\lv{}y_k-z_k\rv,
 $$
 
 则初值问题
 
 $$
-\frac{\mathrm{d}y_k}{\mathrm{d}x}=f_k(x,y_1,\cdots,y_n),\quad{}y_k(x_0)=y_k^0,\quad{}k=1,\cdots,n
+\fr{\rm{d}y_k}{\rm{d}x}=f_k(x,y_1,\cd,y_n),\quad{}y_k(x_0)=y_k^0,\quad{}k=1,\cd,n
 $$
 
-在 $x_0$ 的某个邻域上有唯一解 $y(x)=(y_1(x),\cdots,y_n(x))$.
+在 $x_0$ 的某个邻域上有唯一解 $y(x)=(y_1(x),\cd,y_n(x))$.
 
 证明. 取 $h>0$ 充分小, 考虑空间
 
 $$
-C_D=\{y=(y_1,\cdots,y_n)\in{}C([x_0-h,x_0+h],\mathbb{R}^n):\lvert{}y_k(x)-y_k^0\rvert\le\lambda,\forall{}x,y(x_0)=y_0\},
+C_D=\{y=(y_1,\cd,y_n)\in{}C([x_0-h,x_0+h],\bb{R}^n):\lv{}y_k(x)-y_k^0\rv\le\lambda,\forall{}x,y(x_0)=y_0\},
 $$
 
-其中范数 $\lVert{}y\rVert=\max_{1\le{}k\le{}n}\max_{x\in[x_0-h,x_0+h]}\lvert{}y_k(x)\rvert$, $y_0=(y_1^0,\cdots,y_n^0)$.
+其中范数 $\lV{}y\rV=\max_{1\le{}k\le{}n}\max_{x\in[x_0-h,x_0+h]}\lv{}y_k(x)\rv$, $y_0=(y_1^0,\cd,y_n^0)$.
 
 先把问题化为积分方程. 依据微积分基本定理, 初值问题等价于积分方程组
 
 $$
-y_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))\mathrm{d}t,\quad{}k=1,\cdots,n.
+y_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cd,y_n(t))\rm{d}t,\quad{}k=1,\cd,n.
 $$
 
 再在 $C_D$ 上构造压缩映射. 依据**定理 1.5.3 (初值问题解的存在唯一性)** 的思路, 记
 
 $$
-M=\max\{\lvert{}f_k(x,y)\rvert:1\le{}k\le{}n,\lvert{}x-x_0\rvert\le{}h,\lvert{}y_k-y_k^0\rvert\le\lambda\},
+M=\max\{\lv{}f_k(x,y)\rv:1\le{}k\le{}n,\lv{}x-x_0\rv\le{}h,\lv{}y_k-y_k^0\rv\le\lambda\},
 $$
 
 因 $f_k$ 连续故在紧集上有界, $M<\infty$. 定义
 
 $$
-(Ay)_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))\mathrm{d}t.
+(Ay)_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cd,y_n(t))\rm{d}t.
 $$
 
-取 $h<\min\{\frac{\lambda}{M},\frac1L\}$, 则当 $\lvert{}x-x_0\rvert\le{}h$ 时 $\lvert(Ay)_k(x)-y_k^0\rvert\le{}Mh<\lambda$, 且 $(Ay)_k(x_0)=y_k^0$, 故 $Ay\in{}C_D$, 即 $A:C_D\to{}C_D$. 对 $y,z\in{}C_D$, 由 Lipschitz 条件,
+取 $h<\min\{\fr{\lambda}{M},\fr1L\}$, 则当 $\lv{}x-x_0\rv\le{}h$ 时 $\lv(Ay)_k(x)-y_k^0\rv\le{}Mh<\lambda$, 且 $(Ay)_k(x_0)=y_k^0$, 故 $Ay\in{}C_D$, 即 $A:C_D\to{}C_D$. 对 $y,z\in{}C_D$, 由 Lipschitz 条件,
 
 $$
-\lVert{}Ay-Az\rVert=\max_k\max_x\lvert\int_{x_0}^x(f_k(t,y)-f_k(t,z))\mathrm{d}t\rvert\le{}Lh\lVert{}y-z\rVert.
+\lV{}Ay-Az\rV=\max_k\max_x\lv\int_{x_0}^x(f_k(t,y)-f_k(t,z))\rm{d}t\rv\le{}Lh\lV{}y-z\rV.
 $$
 
 因 $Lh<1$, 依据**定义 1.5.2 (压缩映射)**, $A$ 是 $C_D$ 上的压缩映射.
 
-最后应用不动点原理. 由**例 1.2.12 ($C[a,b]$ 是 Banach 空间)**, $C([x_0-h,x_0+h],\mathbb{R}^n)$ 按最大范数是完备的; 而 $C_D$ 由闭条件 $\lvert{}y_k(x)-y_k^0\rvert\le\lambda$ 与 $y(x_0)=y_0$ 定义, 是该 Banach 空间的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), $C_D$ 是完备度量空间. 依据**定理 1.5.1 (Banach 不动点定理)**, $A$ 在 $C_D$ 中有唯一不动点 $y$, 即 $Ay=y$. 由上面的转化, 该 $y$ 满足积分方程组, 从而是初值问题的解; 唯一性亦由不动点唯一性得到.
+最后应用不动点原理. 由**例 1.2.12 ($C[a,b]$ 是 Banach 空间)**, $C([x_0-h,x_0+h],\bb{R}^n)$ 按最大范数是完备的; 而 $C_D$ 由闭条件 $\lv{}y_k(x)-y_k^0\rv\le\lambda$ 与 $y(x_0)=y_0$ 定义, 是该 Banach 空间的闭子集. 依据**引理 1.4.1 (基本点列与完备性)** (iii), $C_D$ 是完备度量空间. 依据**定理 1.5.1 (Banach 不动点定理)**, $A$ 在 $C_D$ 中有唯一不动点 $y$, 即 $Ay=y$. 由上面的转化, 该 $y$ 满足积分方程组, 从而是初值问题的解; 唯一性亦由不动点唯一性得到.
 
-$\blacksquare$
+$\bq$
 
 ## 1.5-5 (开球内压缩的不动点)
 
@@ -778,7 +778,7 @@ $$
 
 (i) 条件为 $\alpha<1-\theta$.
 
-先选取闭子球. 设 $\alpha<1-\theta$, 则 $\frac{\alpha{}r}{1-\theta}<{}r$. 取实数 $\rho$ 使 $\frac{\alpha{}r}{1-\theta}<\rho<{}r$, 作闭球 $B(x_0,\rho)$. 由 $\rho<{}r$ 有 $B(x_0,\rho)\subset{}O(x_0,r)$.
+先选取闭子球. 设 $\alpha<1-\theta$, 则 $\fr{\alpha{}r}{1-\theta}<{}r$. 取实数 $\rho$ 使 $\fr{\alpha{}r}{1-\theta}<\rho<{}r$, 作闭球 $B(x_0,\rho)$. 由 $\rho<{}r$ 有 $B(x_0,\rho)\subset{}O(x_0,r)$.
 
 再证 $T$ 把 $B(x_0,\rho)$ 映入自身. 对任意 $x\in{}B(x_0,\rho)$, 依据**定义 1.1.1 (度量空间)** (iii) 的三角不等式, 并注意 $x,x_0\in{}O(x_0,r)$ 故压缩条件适用,
 
@@ -790,7 +790,7 @@ $$
 
 最后得到不动点. 由上面的估计, $T$ 是完备度量空间 $B(x_0,\rho)$ 到自身的映射, 且压缩条件 $d(Tx,Tx')\le\theta{}d(x,x')$ 在其上成立, 依据**定义 1.5.2 (压缩映射)** 与**定理 1.5.1 (Banach 不动点定理)**, $T$ 在 $B(x_0,\rho)$ 内有唯一不动点, 从而在 $O(x_0,r)$ 内存在不动点. 唯一性还可直接看出: 若 $x',x''\in{}O(x_0,r)$ 都是不动点且 $x'\ne{}x''$, 则 $d(x',x'')=d(Tx',Tx'')<\theta{}d(x',x'')<{}d(x',x'')$, 矛盾. 故 $T$ 在 $O(x_0,r)$ 内不动点唯一.
 
-$\blacksquare$
+$\bq$
 
 (ii) 当 $\alpha\le1-\theta$ 且 $T$ 在 $B(x_0,r)$ 上连续时, $T$ 在 $B(x_0,r)$ 内有不动点, 且唯一性成立.
 
@@ -806,11 +806,11 @@ $$
 
 最后应用不动点原理. $B(x_0,r)$ 是完备空间 $X$ 的闭子集 (依据**例 1.4.2 (闭球是闭集)**), 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B(x_0,r)$ 完备; 由上面的包含关系, $T$ 把它映入自身. 依据**定理 1.5.1 (Banach 不动点定理)**, $T$ 在 $B(x_0,r)$ 内有唯一不动点, 即唯一性成立.
 
-$\blacksquare$
+$\bq$
 
 ## 1.5-6 (紧集上严格压缩映射的不动点)
 
-设 $F$ 是 $n$ 维 Euclid 空间 $\mathbb{R}^n$ 中的有界闭集, $\varphi$ 是 $F$ 到自身的映射并且满足如下条件: 对于任何 $x,y\in{}F$ ($x\ne{}y$), 有
+设 $F$ 是 $n$ 维 Euclid 空间 $\bb{R}^n$ 中的有界闭集, $\varphi$ 是 $F$ 到自身的映射并且满足如下条件: 对于任何 $x,y\in{}F$ ($x\ne{}y$), 有
 
 $$
 d(\varphi(x),\varphi(y))<{}d(x,y),\quad{}x\ne{}y.
@@ -820,7 +820,7 @@ $$
 
 ### 解答 1.5-6
 
-先证 $F$ 是紧集, $\varphi$ 连续. 由**例 1.6.1 (有限维空间中相对列紧等价于有界)**, $\mathbb{R}^n$ 中有界集相对列紧; 而 $F$ 是有界闭集, 相对列紧的闭集即紧集, 故 $F$ 是紧集. 由题设 $d(\varphi(x),\varphi(y))<{}d(x,y)$, 对任意 $x_m\to{}x$ 于 $F$, 有 $d(\varphi(x_m),\varphi(x))<{}d(x_m,x)\to0$, 依据**定义 1.1.2 (极限)**, $\varphi(x_m)\to\varphi(x)$, 故 $\varphi$ 连续.
+先证 $F$ 是紧集, $\varphi$ 连续. 由**例 1.6.1 (有限维空间中相对列紧等价于有界)**, $\bb{R}^n$ 中有界集相对列紧; 而 $F$ 是有界闭集, 相对列紧的闭集即紧集, 故 $F$ 是紧集. 由题设 $d(\varphi(x),\varphi(y))<{}d(x,y)$, 对任意 $x_m\to{}x$ 于 $F$, 有 $d(\varphi(x_m),\varphi(x))<{}d(x_m,x)\to0$, 依据**定义 1.1.2 (极限)**, $\varphi(x_m)\to\varphi(x)$, 故 $\varphi$ 连续.
 
 再在紧集 $F$ 上定义连续函数 $g$ 并取最小值. 令 $g(x)=d(x,\varphi(x))$ ($x\in{}F$). 依据**例 1.4.3 (距离函数连续)**, 距离函数连续; 又 $\varphi$ 连续, 故 $g$ 是紧集 $F$ 上的连续函数. 依据**推论 1.6.3 (连续函数达到上下确界)**, $g$ 在 $F$ 上达到下确界, 即存在 $x_0\in{}F$ 使 $g(x_0)=\min_{x\in{}F}g(x)$.
 
@@ -834,11 +834,11 @@ $$
 
 最后证唯一性. 若 $x,y\in{}F$ 都是不动点且 $x\ne{}y$, 则由题设 $d(x,y)=d(\varphi(x),\varphi(y))<{}d(x,y)$, 矛盾. 故不动点唯一.
 
-$\blacksquare$
+$\bq$
 
-关于不闭的有界集: 该事实不成立. 取 $F=\left(0,1\right]$ ($\mathbb{R}$ 中的有界非闭集), 定义 $\varphi(x)=\frac{x}{2}$. 对任意 $x\ne{}y\in{}F$, $d(\varphi(x),\varphi(y))=\frac{\lvert{}x-y\rvert}{2}<{}d(x,y)$, 满足题设严格压缩条件; 但方程 $\frac{x}{2}=x$ 的解为 $x=0\notin{}F$, 故 $\varphi$ 在 $F$ 中无不动点. 因而对不闭的有界集, 该结论不成立.
+关于不闭的有界集: 该事实不成立. 取 $F=\left(0,1\right]$ ($\bb{R}$ 中的有界非闭集), 定义 $\varphi(x)=\fr{x}{2}$. 对任意 $x\ne{}y\in{}F$, $d(\varphi(x),\varphi(y))=\fr{\lv{}x-y\rv}{2}<{}d(x,y)$, 满足题设严格压缩条件; 但方程 $\fr{x}{2}=x$ 的解为 $x=0\notin{}F$, 故 $\varphi$ 在 $F$ 中无不动点. 因而对不闭的有界集, 该结论不成立.
 
-$\blacksquare$
+$\bq$
 
 > 不闭自然不完备, 因此多次压缩后的点很容易溜出定义域.
 
@@ -847,37 +847,37 @@ $\blacksquare$
 (Newton 迭代法) 设 $f$ 是定义在 $[a,b]$ 上的二次连续可微实函数, $[a,b]$ 中点 $\bar{x}$ 满足 $f(\bar{x})=0$, $f'(\bar{x})\ne0$. 证明: 存在点 $\bar{x}$ 的一个邻域 $U$, 使得对任意 $x_0\in{}U$, 迭代序列
 
 $$
-x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)},\quad{}n=0,1,2,\cdots
+x_{n+1}=x_n-\fr{f(x_n)}{f'(x_n)},\quad{}n=0,1,2,\cd
 $$
 
 都收敛于 $\bar{x}$.
 
 ### 解答 1.5-7
 
-先写出 Newton 映射及其在根点处的导数. 令 $N(x)=x-\frac{f(x)}{f'(x)}$, 其定义域为使 $f'(x)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'(\bar{x})\ne0$, $N$ 在 $\bar{x}$ 的某邻域内连续可微, 且
+先写出 Newton 映射及其在根点处的导数. 令 $N(x)=x-\fr{f(x)}{f'(x)}$, 其定义域为使 $f'(x)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'(\bar{x})\ne0$, $N$ 在 $\bar{x}$ 的某邻域内连续可微, 且
 
 $$
-N'(x)=1-\frac{f'(x)^2-f(x)f''(x)}{f'(x)^2}=\frac{f(x)f''(x)}{f'(x)^2}.
+N'(x)=1-\fr{f'(x)^2-f(x)f''(x)}{f'(x)^2}=\fr{f(x)f''(x)}{f'(x)^2}.
 $$
 
-代入 $x=\bar{x}$ 并利用 $f(\bar{x})=0$, 得 $N'(\bar{x})=\frac{f(\bar{x})f''(\bar{x})}{f'(\bar{x})^2}=0$.
+代入 $x=\bar{x}$ 并利用 $f(\bar{x})=0$, 得 $N'(\bar{x})=\fr{f(\bar{x})f''(\bar{x})}{f'(\bar{x})^2}=0$.
 
-再选取压缩区间. 因 $N'$ 连续且 $N'(\bar{x})=0$, 存在 $\delta>0$, 使当 $\lvert{}x-\bar{x}\rvert\le\delta$ 时 $\lvert{}N'(x)\rvert\le\frac12<1$. 对任意 $x,y\in[\bar{x}-\delta,\bar{x}+\delta]$, 依据微分中值定理, 存在 $\xi$ 介于 $x,y$ 之间使
-
-$$
-\lvert{}N(x)-N(y)\rvert=\lvert{}N'(\xi)\rvert\lvert{}x-y\rvert\le\frac12\lvert{}x-y\rvert.
-$$
-
-故 $N$ 在闭区间 $[\bar{x}-\delta,\bar{x}+\delta]$ 上以 $\frac12$ 为压缩系数, 依据**定义 1.5.2 (压缩映射)**, $N$ 是该闭区间上的压缩映射.
-
-最后取不变闭区间并应用不动点定理. 记 $B=[\bar{x}-\delta,\bar{x}+\delta]$. 因 $N(\bar{x})=\bar{x}-\frac{f(\bar{x})}{f'(\bar{x})}=\bar{x}$, 对任意 $x\in{}B$, 由上面的压缩估计,
+再选取压缩区间. 因 $N'$ 连续且 $N'(\bar{x})=0$, 存在 $\delta>0$, 使当 $\lv{}x-\bar{x}\rv\le\delta$ 时 $\lv{}N'(x)\rv\le\fr12<1$. 对任意 $x,y\in[\bar{x}-\delta,\bar{x}+\delta]$, 依据微分中值定理, 存在 $\xi$ 介于 $x,y$ 之间使
 
 $$
-\lvert{}N(x)-\bar{x}\rvert=\lvert{}N(x)-N(\bar{x})\rvert\le\frac12\lvert{}x-\bar{x}\rvert\le\frac{\delta}{2}<\delta,
+\lv{}N(x)-N(y)\rv=\lv{}N'(\xi)\rv\lv{}x-y\rv\le\fr12\lv{}x-y\rv.
 $$
 
-故 $N(B)\subset{}B$. 又 $B$ 是完备度量空间 $\mathbb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (Banach 不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N(\bar{x})=\bar{x}$, 故该不动点即为 $\bar{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N(x_n)$ 收敛于 $\bar{x}$.
+故 $N$ 在闭区间 $[\bar{x}-\delta,\bar{x}+\delta]$ 上以 $\fr12$ 为压缩系数, 依据**定义 1.5.2 (压缩映射)**, $N$ 是该闭区间上的压缩映射.
 
-故取 $U=B(\bar{x},\delta)$ ($\bar{x}$ 的邻域), 对任意 $x_0\in{}U$, Newton 迭代序列 $x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}$ 收敛于 $\bar{x}$.
+最后取不变闭区间并应用不动点定理. 记 $B=[\bar{x}-\delta,\bar{x}+\delta]$. 因 $N(\bar{x})=\bar{x}-\fr{f(\bar{x})}{f'(\bar{x})}=\bar{x}$, 对任意 $x\in{}B$, 由上面的压缩估计,
 
-$\blacksquare$
+$$
+\lv{}N(x)-\bar{x}\rv=\lv{}N(x)-N(\bar{x})\rv\le\fr12\lv{}x-\bar{x}\rv\le\fr{\delta}{2}<\delta,
+$$
+
+故 $N(B)\subset{}B$. 又 $B$ 是完备度量空间 $\bb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (Banach 不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N(\bar{x})=\bar{x}$, 故该不动点即为 $\bar{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N(x_n)$ 收敛于 $\bar{x}$.
+
+故取 $U=B(\bar{x},\delta)$ ($\bar{x}$ 的邻域), 对任意 $x_0\in{}U$, Newton 迭代序列 $x_{n+1}=x_n-\fr{f(x_n)}{f'(x_n)}$ 收敛于 $\bar{x}$.
+
+$\bq$
