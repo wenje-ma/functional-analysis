@@ -97,7 +97,7 @@
 设 $X$ 是赋范线性空间, $M$ 是 $X$ 中的线性子空间. 证明:
 
 $$
-{}^{\perp}(M^{\perp})=\overline{M}.
+{}^{\perp}(M^{\perp})=\bar{M}.
 $$
 
 ### 解答 2.5-10
@@ -114,15 +114,15 @@ $$
 {}^{\perp}(M^{\perp})=\bigcap_{f\in{}M^{\perp}}f^{-1}(0)
 $$
 
-是闭集. 于是 $\overline{M}\subset{}^{\perp}(M^{\perp})$.
+是闭集. 于是 $\bar{M}\subset{}^{\perp}(M^{\perp})$.
 
-反之设 $x_0\notin\overline{M}$. $M$ 是线性子空间, 故 $\overline{M}$ 是 $X$ 的闭线性子空间. 距离函数 $\rho(x)=d(x,M)$ 连续, 故 $d(x_0,\overline{M})=d(x_0,M)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)** (用于闭子空间 $\overline{M}$), 存在 $f\in{}X^*$ 使得 $\lVert{}f\rVert=1$, $f(\overline{M})=0$, $f(x_0)=d(x_0,\overline{M})>0$. 因 $M\subset\overline{M}$, 有 $f(M)=0$, 即 $f\in{}M^{\perp}$; 而 $f(x_0)\ne0$, 故 $x_0\notin{}^{\perp}(M^{\perp})$. 于是
+反之设 $x_0\notin\bar{M}$. $M$ 是线性子空间, 故 $\bar{M}$ 是 $X$ 的闭线性子空间. 距离函数 $\rho(x)=d(x,M)$ 连续, 故 $d(x_0,\bar{M})=d(x_0,M)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)** (用于闭子空间 $\bar{M}$), 存在 $f\in{}X^*$ 使得 $\lVert{}f\rVert=1$, $f(\bar{M})=0$, $f(x_0)=d(x_0,\bar{M})>0$. 因 $M\subset\bar{M}$, 有 $f(M)=0$, 即 $f\in{}M^{\perp}$; 而 $f(x_0)\ne0$, 故 $x_0\notin{}^{\perp}(M^{\perp})$. 于是
 
 $$
-{}^{\perp}(M^{\perp})\subset\overline{M}.
+{}^{\perp}(M^{\perp})\subset\bar{M}.
 $$
 
-两式合并即得 ${}^{\perp}(M^{\perp})=\overline{M}$.
+两式合并即得 ${}^{\perp}(M^{\perp})=\bar{M}$.
 
 $\blacksquare$
 
@@ -283,26 +283,26 @@ $$
 对三角多项式 $p(t)=\sum_{k=-N}^Na_k\mathrm{e}^{\mathrm{i}kt}$,
 
 $$
-\frac1{2\pi}\int_0^{2\pi}f(t)\overline{p(t)}\,\mathrm{d}t=\sum_{k=-N}^N\overline{a_k}\hat{f}(k)=0.
+\frac1{2\pi}\int_0^{2\pi}f(t)\bar{p(t)}\,\mathrm{d}t=\sum_{k=-N}^N\bar{a_k}\hat{f}(k)=0.
 $$
 
 由**定理 1.6.11 (Weierstrass 第二逼近定理)**, 三角多项式在 $C(T)$ 中稠密, 故对任意 $g\in{}C(T)$, 取 $p$ 使 $\lVert{}g-p\rVert_\infty<\varepsilon$, 得
 
 $$
-\lvert\frac1{2\pi}\int_0^{2\pi}f(t)\overline{g(t)}\,\mathrm{d}t\rvert\le\lVert{}f\rVert_1\lVert{}g-p\rVert_\infty\to0,
+\lvert\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,\mathrm{d}t\rvert\le\lVert{}f\rVert_1\lVert{}g-p\rVert_\infty\to0,
 $$
 
-即 $\frac1{2\pi}\int{}f\overline{g}=0$ 对一切 $g\in{}C(T)$ 成立.
+即 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}C(T)$ 成立.
 
-任给 $g\in{}L^\infty(T)$. 连续函数在 $L^1(T)$ 中稠密 (由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** 与 $T$ 上函数的周期延拓得到), 与 (i) 的论证相同 (把 $[a,b]$ 换成 $T$), 存在 $g_n\in{}C(T)$ 使 $\lVert{}g_n\rVert_\infty\le\lVert{}g\rVert_\infty$, $\lVert{}g_n-g\rVert_1\to0$, 且对一切 $h\in{}L^1(T)$ 有 $\frac1{2\pi}\int(g_n-g)\overline{h}\to0$. 取 $h=f$ 得
+任给 $g\in{}L^\infty(T)$. 连续函数在 $L^1(T)$ 中稠密 (由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** 与 $T$ 上函数的周期延拓得到), 与 (i) 的论证相同 (把 $[a,b]$ 换成 $T$), 存在 $g_n\in{}C(T)$ 使 $\lVert{}g_n\rVert_\infty\le\lVert{}g\rVert_\infty$, $\lVert{}g_n-g\rVert_1\to0$, 且对一切 $h\in{}L^1(T)$ 有 $\frac1{2\pi}\int(g_n-g)\bar{h}\to0$. 取 $h=f$ 得
 
 $$
-\frac1{2\pi}\int_0^{2\pi}f(t)\overline{g_n(t)}\,\mathrm{d}t\to\frac1{2\pi}\int_0^{2\pi}f(t)\overline{g(t)}\,\mathrm{d}t.
+\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g_n(t)}\,\mathrm{d}t\to\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,\mathrm{d}t.
 $$
 
-而 $g_n\in{}C(T)$, 由上一段 $\frac1{2\pi}\int{}f\overline{g_n}=0$, 故 $\frac1{2\pi}\int{}f\overline{g}=0$ 对一切 $g\in{}L^\infty(T)$ 成立.
+而 $g_n\in{}C(T)$, 由上一段 $\frac1{2\pi}\int{}f\bar{g_n}=0$, 故 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}L^\infty(T)$ 成立.
 
-取 $g=\operatorname{sgn}f$ ($f(t)\ne0$ 时取值 $f(t)/\lvert{}f(t)\rvert$, 否则取值 $0$), 则 $g\in{}L^\infty(T)$ 且 $\frac1{2\pi}\int{}f\overline{g}=\lVert{}f\rVert_1$. 于是 $\lVert{}f\rVert_1=0$, 即 $f=0$ 几乎处处.
+取 $g=\operatorname{sgn}f$ ($f(t)\ne0$ 时取值 $f(t)/\lvert{}f(t)\rvert$, 否则取值 $0$), 则 $g\in{}L^\infty(T)$ 且 $\frac1{2\pi}\int{}f\bar{g}=\lVert{}f\rVert_1$. 于是 $\lVert{}f\rVert_1=0$, 即 $f=0$ 几乎处处.
 
 $\blacksquare$
 
@@ -396,15 +396,15 @@ $$
 
 $\ker{}T=T^{-1}(0)$ 是 $X$ 的闭线性子空间. 按**例 1.4.14 (商空间)**, $X/\ker{}T$ 是 Banach 空间, 且 $\lVert[x]\rVert=d(x,\ker{}T)$.
 
-令 $\widetilde{T}([x])=Tx$. 若 $[x]=[x']$, 则 $x-x'\in\ker{}T$, $Tx=Tx'$, 故 $\widetilde{T}$ 良定义; 它显然线性, 且 $\lVert\widetilde{T}([x])\rVert=\lVert{}Tx\rVert$. 又 $T$ 在 $\ker{}T$ 上为零, 故 $\lVert{}Tx\rVert=\lVert{}T(x+y)\rVert\le\lVert{}T\rVert\lVert{}x+y\rVert$ 对一切 $y\in\ker{}T$ 成立, 取 $y$ 使 $\lVert{}x+y\rVert$ 接近 $d(x,\ker{}T)$, 得 $\lVert{}Tx\rVert\le\lVert{}T\rVert{}d(x,\ker{}T)=\lVert{}T\rVert\lVert[x]\rVert$, 故 $\widetilde{T}$ 有界. 于是 $\widetilde{T}\in{}B(X/\ker{}T,Y)$, $R(\widetilde{T})=R(T)$. 又 $\widetilde{T}([x])=0$ 蕴含 $Tx=0$, 即 $x\in\ker{}T$, $[x]=0$, 故 $\widetilde{T}$ 是单射.
+令 $\tilde{T}([x])=Tx$. 若 $[x]=[x']$, 则 $x-x'\in\ker{}T$, $Tx=Tx'$, 故 $\tilde{T}$ 良定义; 它显然线性, 且 $\lVert\tilde{T}([x])\rVert=\lVert{}Tx\rVert$. 又 $T$ 在 $\ker{}T$ 上为零, 故 $\lVert{}Tx\rVert=\lVert{}T(x+y)\rVert\le\lVert{}T\rVert\lVert{}x+y\rVert$ 对一切 $y\in\ker{}T$ 成立, 取 $y$ 使 $\lVert{}x+y\rVert$ 接近 $d(x,\ker{}T)$, 得 $\lVert{}Tx\rVert\le\lVert{}T\rVert{}d(x,\ker{}T)=\lVert{}T\rVert\lVert[x]\rVert$, 故 $\tilde{T}$ 有界. 于是 $\tilde{T}\in{}B(X/\ker{}T,Y)$, $R(\tilde{T})=R(T)$. 又 $\tilde{T}([x])=0$ 蕴含 $Tx=0$, 即 $x\in\ker{}T$, $[x]=0$, 故 $\tilde{T}$ 是单射.
 
-由**定理 3.2.4 (单射算子的值域闭性与下有界性)**, $R(\widetilde{T})$ 闭当且仅当存在 $c_0>0$ 使 $\lVert\widetilde{T}([x])\rVert\ge{}c_0\lVert[x]\rVert$ 对一切 $[x]$ 成立, 即
+由**定理 3.2.4 (单射算子的值域闭性与下有界性)**, $R(\tilde{T})$ 闭当且仅当存在 $c_0>0$ 使 $\lVert\tilde{T}([x])\rVert\ge{}c_0\lVert[x]\rVert$ 对一切 $[x]$ 成立, 即
 
 $$
 \lVert{}Tx\rVert\ge{}c_0d(x,\ker{}T),\quad\forall{}x\in{}X.
 $$
 
-因 $R(\widetilde{T})=R(T)$, 上式等价于 $R(T)$ 闭; 取 $c=\frac1{c_0}$ 即得所证形式.
+因 $R(\tilde{T})=R(T)$, 上式等价于 $R(T)$ 闭; 取 $c=\frac1{c_0}$ 即得所证形式.
 
 $\blacksquare$
 

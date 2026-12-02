@@ -10,7 +10,7 @@
 >
 > (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$;
 >
-> (ii) $\overline{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$;
+> (ii) $\bar{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$;
 >
 > (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$;
 >
@@ -20,7 +20,7 @@
 
 > **推论 1.3.3 (正交补与稠密性)**
 > 
-> 设 $H$ 是 Hilbert 空间, $M$ 是 $H$ 的线性子空间, 那么 $\overline{M}=(M^\perp)^\perp$. 特别地, $M^\perp=\{0\}$ 的充要条件是 $M$ 在 $H$ 中稠密.
+> 设 $H$ 是 Hilbert 空间, $M$ 是 $H$ 的线性子空间, 那么 $\bar{M}=(M^\perp)^\perp$. 特别地, $M^\perp=\{0\}$ 的充要条件是 $M$ 在 $H$ 中稠密.
 
 > **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
@@ -34,7 +34,7 @@
 
 > **定义 1.4.5 (稠密性)**
 > 
-> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\overline{A}$ (即 $\overline{A}=X$).
+> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\bar{A}$ (即 $\bar{A}=X$).
 
 > **定义 1.4.7 (完备性)**
 > 
@@ -72,7 +72,7 @@
 
 > **例 2.1.6 (Fourier 变换)**
 > 
-> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\widehat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\widehat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\widehat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\hat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
 > **例 2.1.8 (有限维赋范空间上的线性算子连续)**
 > 
@@ -84,7 +84,7 @@
 
 > **例 2.2.1 (线性泛函的核 (iv))**
 > 
-> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\overline{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函, 且 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$. 它的核 $\ker{}F_\varphi=\{\psi\in{}L^p[0,1]:\,\int_0^1\psi(t)\overline{\varphi(t)}\,\mathrm{d}t=0\}$.
+> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函, 且 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$. 它的核 $\ker{}F_\varphi=\{\psi\in{}L^p[0,1]:\,\int_0^1\psi(t)\bar{\varphi(t)}\,\mathrm{d}t=0\}$.
 
 > **定义 2.2.2 (保范算子与同构)**
 > 
@@ -108,9 +108,9 @@
 > 
 > 设 $H$ 是内积空间, $\varphi(x,y)$ 是 $H$ 上的二元泛函.
 >
-> (i) 如果对于任何 $x,y,z\in{}H$ 及 $\alpha,\beta\in\mathbb{C}$, 都成立 $\varphi(\alpha{}x+\beta{}y,z)=\alpha\varphi(x,z)+\beta\varphi(y,z)$, $\varphi(z,\alpha{}x+\beta{}y)=\overline\alpha\varphi(z,x)+\overline\beta\varphi(z,y)$, 那么称 $\varphi(\cdot,\cdot)$ 是 $H$ 上的共轭双线性泛函.
+> (i) 如果对于任何 $x,y,z\in{}H$ 及 $\alpha,\beta\in\mathbb{C}$, 都成立 $\varphi(\alpha{}x+\beta{}y,z)=\alpha\varphi(x,z)+\beta\varphi(y,z)$, $\varphi(z,\alpha{}x+\beta{}y)=\bar\alpha\varphi(z,x)+\bar\beta\varphi(z,y)$, 那么称 $\varphi(\cdot,\cdot)$ 是 $H$ 上的共轭双线性泛函.
 >
-> (ii) 如果对于任何 $x,y\in{}H$ 成立 $\varphi(x,y)=\overline{\varphi(y,x)}$, 那么称 $\varphi(x,y)$ 是 $H$ 上的 Hermite 泛函.
+> (ii) 如果对于任何 $x,y\in{}H$ 成立 $\varphi(x,y)=\bar{\varphi(y,x)}$, 那么称 $\varphi(x,y)$ 是 $H$ 上的 Hermite 泛函.
 >
 > (iii) 对共轭双线性泛函 $\varphi$, 如果有正常数 $c$ 使得 $\lvert\varphi(x,y)\rvert\le{}c\lVert{}x\rVert\lVert{}y\rVert$, $\forall{}x,y\in{}H$, 那么称 $\varphi$ 是 $H$ 上有界的共轭双线性泛函, $\lVert\varphi\rVert=\sup_{\lVert{}x\rVert=\lVert{}y\rVert=1}\lvert\varphi(x,y)\rvert$ 称为泛函 $\varphi$ 的范数.
 
@@ -160,7 +160,7 @@ $$
 \lvert\lang{}Tx_0,y_0\rang\rvert>\lVert{}T\rVert-\varepsilon.\tag{2.1-2-1}
 $$
 
-由 $E$ 在 $H$ 中稠密, 依据**定义 1.4.5 (稠密性)**, 存在 $\{x_n\},\{y_n\}\subset{}E$ 使 $\lVert{}x_n-x_0\rVert\to0$, $\lVert{}y_n-y_0\rVert\to0$. 令 $\widetilde{x}_n=x_n/\lVert{}x_n\rVert$, $\widetilde{y}_n=y_n/\lVert{}y_n\rVert$; 则 $\widetilde{x}_n,\widetilde{y}_n\in{}E$, $\lVert\widetilde{x}_n\rVert=\lVert\widetilde{y}_n\rVert=1$, 得 $\lang{}T\widetilde{x}_n,\widetilde{y}_n\rang\to\lang{}Tx_0,y_0\rang$. 结合 (2.1-2-1), 当 $n$ 充分大时 $\lvert\lang{}T\widetilde{x}_n,\widetilde{y}_n\rang\rvert>\lVert{}T\rVert-\varepsilon$. 因 $\widetilde{x}_n,\widetilde{y}_n$ 是 $E$ 中的单位向量, 故左侧取上确界有 $S\ge\lVert{}T\rVert-\varepsilon$; 令 $\varepsilon\to0$ 得 $S\ge\lVert{}T\rVert$.
+由 $E$ 在 $H$ 中稠密, 依据**定义 1.4.5 (稠密性)**, 存在 $\{x_n\},\{y_n\}\subset{}E$ 使 $\lVert{}x_n-x_0\rVert\to0$, $\lVert{}y_n-y_0\rVert\to0$. 令 $\tilde{x}_n=x_n/\lVert{}x_n\rVert$, $\tilde{y}_n=y_n/\lVert{}y_n\rVert$; 则 $\tilde{x}_n,\tilde{y}_n\in{}E$, $\lVert\tilde{x}_n\rVert=\lVert\tilde{y}_n\rVert=1$, 得 $\lang{}T\tilde{x}_n,\tilde{y}_n\rang\to\lang{}Tx_0,y_0\rang$. 结合 (2.1-2-1), 当 $n$ 充分大时 $\lvert\lang{}T\tilde{x}_n,\tilde{y}_n\rang\rvert>\lVert{}T\rVert-\varepsilon$. 因 $\tilde{x}_n,\tilde{y}_n$ 是 $E$ 中的单位向量, 故左侧取上确界有 $S\ge\lVert{}T\rVert-\varepsilon$; 令 $\varepsilon\to0$ 得 $S\ge\lVert{}T\rVert$.
 
 $\blacksquare$
 
@@ -191,7 +191,7 @@ $\blacksquare$
 下界: 取指标 $j_0$ 使 $\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert=\max_j\sum_i\lvert{}t_{ji}\rvert$, 并令
 
 $$
-x_i=\begin{cases}\overline{t_{j_0i}}/\lvert{}t_{j_0i}\rvert,&t_{j_0i}\neq0,\\1,&t_{j_0i}=0.\end{cases}
+x_i=\begin{cases}\bar{t_{j_0i}}/\lvert{}t_{j_0i}\rvert,&t_{j_0i}\neq0,\\1,&t_{j_0i}=0.\end{cases}
 $$
 
 则 $\lvert{}x_i\rvert=1$ ($\forall{}i$), 故 $\lVert{}x\rVert=1$, 且 $t_{j_0i}x_i=\lvert{}t_{j_0i}\rvert$, 于是 $(Tx)_{j_0}=\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert$. 因而
@@ -222,10 +222,10 @@ $$
 
 $\blacksquare$
 
-下界: 取指标 $j_0$ 使 $\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2=\max_{1\le{}j\le{}n}\sum_{i=1}^{n}\lvert{}t_{ji}\rvert^2$, 并令 $x_i=\overline{t_{j_0i}}$. 则
+下界: 取指标 $j_0$ 使 $\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2=\max_{1\le{}j\le{}n}\sum_{i=1}^{n}\lvert{}t_{ji}\rvert^2$, 并令 $x_i=\bar{t_{j_0i}}$. 则
 
 $$
-\lVert{}x\rVert=(\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2)^{\frac12},\quad(Tx)_{j_0}=\sum_{i=1}^{n}t_{j_0i}\overline{t_{j_0i}}=\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2,
+\lVert{}x\rVert=(\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2)^{\frac12},\quad(Tx)_{j_0}=\sum_{i=1}^{n}t_{j_0i}\bar{t_{j_0i}}=\sum_{i=1}^{n}\lvert{}t_{j_0i}\rvert^2,
 $$
 
 于是
@@ -404,63 +404,63 @@ $\blacksquare$
 
 ## 2.1-8 (阶梯函数的 Fourier 变换与 $L^{2}$ 上的等距延拓)
 
-令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\widehat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\widehat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\widehat{f}(t)\to0$; 因此 $T:f\mapsto\widehat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\hat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $T:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
-(i) 证明: 存在有界线性算子 $T:L^2(\mathbb{R})\to{}L^2(\mathbb{R})$, 使得 $T$ 是等距的: 即 $\lVert{}Tf\rVert=\lVert{}f\rVert$, 且对于 $f\in{}A$ 有 $T(f)=\widehat{f}$.
+(i) 证明: 存在有界线性算子 $T:L^2(\mathbb{R})\to{}L^2(\mathbb{R})$, 使得 $T$ 是等距的: 即 $\lVert{}Tf\rVert=\lVert{}f\rVert$, 且对于 $f\in{}A$ 有 $T(f)=\hat{f}$.
 
-(ii) 对 $L^2(\mathbb{R})$ 中函数 $f$, 如何合理定义 $\widehat{f}$?
+(ii) 对 $L^2(\mathbb{R})$ 中函数 $f$, 如何合理定义 $\hat{f}$?
 
 ### 解答 2.1-8
 
-(i) $f\mapsto\widehat{f}$ 在 $A$ 上线性且保范. 线性由积分对 $f$ 的线性性得到. 因 $A$ 中每个函数是有限个区间指示函数的线性组合, 因此保范性只需对 $f=\chi_{[\alpha,\beta]}$ 验证. 对 $t\neq0$,
+(i) $f\mapsto\hat{f}$ 在 $A$ 上线性且保范. 线性由积分对 $f$ 的线性性得到. 因 $A$ 中每个函数是有限个区间指示函数的线性组合, 因此保范性只需对 $f=\chi_{[\alpha,\beta]}$ 验证. 对 $t\neq0$,
 
 $$
-\widehat{f}(t)=\int_\alpha^\beta\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x=\mathrm{e}^{-\pi\mathrm{i}t(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
+\hat{f}(t)=\int_\alpha^\beta\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x=\mathrm{e}^{-\pi\mathrm{i}t(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
 $$
 
 故
 
 $$
-\lvert\widehat{f}(t)\rvert^2=\frac{\sin^2(\pi{}tL)}{\pi^2t^2},\quad{}L=\beta-\alpha>0.
+\lvert\hat{f}(t)\rvert^2=\frac{\sin^2(\pi{}tL)}{\pi^2t^2},\quad{}L=\beta-\alpha>0.
 $$
 
 令 $u=\pi{}tL$, 则 $\mathrm{d}t=\mathrm{d}u/(\pi{}L)$, $\pi^2t^2=u^2/L^2$, 于是
 
 $$
-\int_{\mathbb{R}}\lvert\widehat{f}(t)\rvert^2\mathrm{d}t=\int_{\mathbb{R}}\frac{L\sin^2u}{\pi{}u^2}\,\mathrm{d}u=\frac{L}{\pi}\cdot\pi=L=\lVert{}f\rVert_2^2.
+\int_{\mathbb{R}}\lvert\hat{f}(t)\rvert^2\mathrm{d}t=\int_{\mathbb{R}}\frac{L\sin^2u}{\pi{}u^2}\,\mathrm{d}u=\frac{L}{\pi}\cdot\pi=L=\lVert{}f\rVert_2^2.
 $$
 
 其中用了 $\int_{\mathbb{R}}\frac{\sin^2u}{u^2}\,\mathrm{d}u=\pi$ 与 $\lVert{}f\rVert_2^2=m([\alpha,\beta])=L$.
 
 $\blacksquare$
 
-把 $f\mapsto\widehat{f}$ 延拓到 $L^2(\mathbb{R})$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=2$), 阶梯函数全体在 $L^2(\mathbb{R})$ 中稠密. 任取 $f\in{}L^2(\mathbb{R})$, 由**例 1.4.13 ($L^{p}(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故它收敛. 定义
+把 $f\mapsto\hat{f}$ 延拓到 $L^2(\mathbb{R})$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=2$), 阶梯函数全体在 $L^2(\mathbb{R})$ 中稠密. 任取 $f\in{}L^2(\mathbb{R})$, 由**例 1.4.13 ($L^{p}(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故它收敛. 定义
 
 $$
-Tf=\lim_{n\to\infty}\widehat{f}_n\quad\text{于~}L^2(\mathbb{R}).
+Tf=\lim_{n\to\infty}\hat{f}_n\quad\text{于~}L^2(\mathbb{R}).
 $$
 
 由极限的线性性可知 $T$ 线性; 又
 
 $$
-\lVert{}Tf\rVert_2=\lim_n\lVert\widehat{f}_n\rVert_2=\lim_n\lVert{}f_n\rVert_2=\lVert{}f\rVert_2,
+\lVert{}Tf\rVert_2=\lim_n\lVert\hat{f}_n\rVert_2=\lim_n\lVert{}f_n\rVert_2=\lVert{}f\rVert_2,
 $$
 
 故 $T$ 是等距的
 
 $\blacksquare$
 
-(ii) 对 $f\in{}L^2(\mathbb{R})$, 定义 $\widehat{f}:=Tf$, 即取 $\{f_n\}\subset{}A$ 使 $\lVert{}f_n-f\rVert_2\to0$ 后令 $\widehat{f}$ 为 $\widehat{f}_n$ 在 $L^2(\mathbb{R})$ 中的极限.
+(ii) 对 $f\in{}L^2(\mathbb{R})$, 定义 $\hat{f}:=Tf$, 即取 $\{f_n\}\subset{}A$ 使 $\lVert{}f_n-f\rVert_2\to0$ 后令 $\hat{f}$ 为 $\hat{f}_n$ 在 $L^2(\mathbb{R})$ 中的极限.
 
 $\blacksquare$
 
 ## 2.2-1 ($L^{q}$ 诱导的有界线性泛函的范数)
 
-设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\overline{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函. 证明 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$.
+设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函. 证明 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$.
 
 ### 解答 2.2-1
 
-记 $F=F_\varphi$, 即 $F(\psi)=\int_a^b\psi(t)\overline{\varphi(t)}\,\mathrm{d}t$.
+记 $F=F_\varphi$, 即 $F(\psi)=\int_a^b\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$.
 
 情形 $1<{}q<\infty$ (此时 $p=\frac{q}{q-1}$): 上界: 对任意 $\psi\in{}L^p[a,b]$, 由 Hölder 不等式,
 
@@ -478,7 +478,7 @@ $$
 \psi(t)=\lvert\varphi(t)\rvert^{q-2}\varphi(t)\quad(\text{在~}\varphi(t)=0\text{~处取~}0).
 $$
 
-则 $\lvert\psi\rvert=\lvert\varphi\rvert^{q-1}$, $g\overline\varphi=\lvert\varphi\rvert^{q-2}\varphi\overline\varphi=\lvert\varphi\rvert^{q}$. 由 $(q-1)p=q$ 得
+则 $\lvert\psi\rvert=\lvert\varphi\rvert^{q-1}$, $g\bar\varphi=\lvert\varphi\rvert^{q-2}\varphi\bar\varphi=\lvert\varphi\rvert^{q}$. 由 $(q-1)p=q$ 得
 
 $$
 \lVert\psi\rVert_p^p=\int_a^b\lvert\varphi\rvert^{(q-1)p}\mathrm{d}t=\int_a^b\lvert\varphi\rvert^q\mathrm{d}t=\lVert\varphi\rVert_q^q,\quad{}F(\psi)=\int_a^b\lvert\varphi\rvert^q\mathrm{d}t=\lVert\varphi\rVert_q^q.
@@ -504,7 +504,7 @@ $$
 \psi(t)=\begin{cases}\varphi(t)/\lvert\varphi(t)\rvert,&\varphi(t)\neq0,\\0,&\varphi(t)=0,\end{cases}
 $$
 
-则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\overline\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvert\mathrm{d}t=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
+则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\bar\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvert\mathrm{d}t=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
 
 $\blacksquare$
 
@@ -554,10 +554,10 @@ $$
 g(\Lambda(\alpha{}x+\beta{}y))=f(\alpha{}x+\beta{}y)=\alpha{}f(x)+\beta{}f(y)=\alpha{}g(\Lambda{}x)+\beta{}g(\Lambda{}y).
 $$
 
-把 $g$ 延拓为 $\mathbb{K}^n$ 上的线性泛函 $\widetilde{g}$, 则有 $\widetilde{g}|_M=g$. 由于 $\mathbb{K}^n$ 上每个线性泛函都有 $\widetilde{g}(y)=\sum_{k=1}^{n}a_ky_k$ 的形式, 于是对一切 $x\in{}L$,
+把 $g$ 延拓为 $\mathbb{K}^n$ 上的线性泛函 $\tilde{g}$, 则有 $\tilde{g}|_M=g$. 由于 $\mathbb{K}^n$ 上每个线性泛函都有 $\tilde{g}(y)=\sum_{k=1}^{n}a_ky_k$ 的形式, 于是对一切 $x\in{}L$,
 
 $$
-f(x)=g(\Lambda{}x)=\widetilde{g}(\Lambda{}x)=\sum_{k=1}^{n}a_k(\Lambda{}x)_k=\sum_{k=1}^{n}a_kf_k(x),
+f(x)=g(\Lambda{}x)=\tilde{g}(\Lambda{}x)=\sum_{k=1}^{n}a_k(\Lambda{}x)_k=\sum_{k=1}^{n}a_kf_k(x),
 $$
 
 $\blacksquare$

@@ -26,7 +26,7 @@
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\overline{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
@@ -38,7 +38,7 @@
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **定理 1.3.3 (标准正交系可扩张为标准正交基)**
 > 
@@ -78,7 +78,7 @@
 
 > **定义 1.4.3 (极限点, 导集, 闭包与闭集)**
 > 
-> (i) 若存在异于 $x_0$ 的点列 $x_n\to{}x_0$, 则 $x_0$ 是 $A$ 的极限点; (ii) 极限点全体记为导集 $A'$, 闭包 $\overline{A}=A\cup{}A'$; (iii) 若 $A'\subset{}A$, 则称 $A$ 是闭集.
+> (i) 若存在异于 $x_0$ 的点列 $x_n\to{}x_0$, 则 $x_0$ 是 $A$ 的极限点; (ii) 极限点全体记为导集 $A'$, 闭包 $\bar{A}=A\cup{}A'$; (iii) 若 $A'\subset{}A$, 则称 $A$ 是闭集.
 
 > **例 1.4.3 (距离函数连续)**
 > 
@@ -86,7 +86,7 @@
 
 > **定义 1.4.5 (稠密性)**
 > 
-> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\overline{A}$ (即 $\overline{A}=X$).
+> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\bar{A}$ (即 $\bar{A}=X$).
 
 > **例 1.4.5 (Weierstrass 第一逼近定理)**
 > 
@@ -298,9 +298,9 @@ $\blacksquare$
 
 ### 解答 1.4-7
 
-先取可数稠密子集. 因 $X$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数子集 $D=\{x_1,x_2,\cdots\}$ 在 $X$ 中稠密, 即依据**定义 1.4.5 (稠密性)**, $\overline{D}=X$.
+先取可数稠密子集. 因 $X$ 可分, 依据**定义 1.4.6 (可分性)**, 存在可数子集 $D=\{x_1,x_2,\cdots\}$ 在 $X$ 中稠密, 即依据**定义 1.4.5 (稠密性)**, $\bar{D}=X$.
 
-再证明可数开球族构成开基. 断言: 对任意开集 $G\subset{}X$ 及任意 $x\in{}G$, 存在 $x_n\in{}D$ 与正有理数 $r$ 使 $x\in{}O(x_n,r)\subset{}G$. 事实上, 由 $G$ 是开集及**定义 1.4.1 (内点, 内部与开集)**, 存在 $\varepsilon>0$ 使 $O(x,\varepsilon)\subset{}G$. 由 $\overline{D}=X$ 及 $x\in{}X$, $x$ 是 $D$ 的闭包中的点, 故存在 $x_n\in{}D$ 使 $d(x,x_n)<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取有理数 $r$ 使 $d(x,x_n)<{}r<\frac{\varepsilon}{2}$. 对任意 $y\in{}O(x_n,r)$, 依据**定义 1.1.1 (度量空间)** (iii) 的三角不等式,
+再证明可数开球族构成开基. 断言: 对任意开集 $G\subset{}X$ 及任意 $x\in{}G$, 存在 $x_n\in{}D$ 与正有理数 $r$ 使 $x\in{}O(x_n,r)\subset{}G$. 事实上, 由 $G$ 是开集及**定义 1.4.1 (内点, 内部与开集)**, 存在 $\varepsilon>0$ 使 $O(x,\varepsilon)\subset{}G$. 由 $\bar{D}=X$ 及 $x\in{}X$, $x$ 是 $D$ 的闭包中的点, 故存在 $x_n\in{}D$ 使 $d(x,x_n)<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取有理数 $r$ 使 $d(x,x_n)<{}r<\frac{\varepsilon}{2}$. 对任意 $y\in{}O(x_n,r)$, 依据**定义 1.1.1 (度量空间)** (iii) 的三角不等式,
 
 $$
 d(y,x)\le{}d(y,x_n)+d(x_n,x)<{}r+\frac{\varepsilon}{2}<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon,
@@ -412,13 +412,13 @@ $\blacksquare$
 
 $\blacksquare$
 
-(iii) 零延拓不稠密. 记 $Z=\{\widetilde{f}:f\in{}C_{2\pi}\}$, 其中 $\widetilde{f}$ 是 $f$ 零延拓到 $[0,4\pi]$ 所得, 故 $\widetilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$. 取 $h=\chi_{[3\pi,4\pi]}\in{}L^p[0,4\pi]$. 对任意 $\widetilde{f}\in{}Z$, 因 $\widetilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$,
+(iii) 零延拓不稠密. 记 $Z=\{\tilde{f}:f\in{}C_{2\pi}\}$, 其中 $\tilde{f}$ 是 $f$ 零延拓到 $[0,4\pi]$ 所得, 故 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$. 取 $h=\chi_{[3\pi,4\pi]}\in{}L^p[0,4\pi]$. 对任意 $\tilde{f}\in{}Z$, 因 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$,
 
 $$
-\lVert{}h-\widetilde{f}\rVert_p^p\ge\int_{[3\pi,4\pi]}\lvert1-\widetilde{f}\rvert^p\mathrm{d}t\ge\int_{[3\pi,4\pi]}1\,\mathrm{d}t=\pi,
+\lVert{}h-\tilde{f}\rVert_p^p\ge\int_{[3\pi,4\pi]}\lvert1-\tilde{f}\rvert^p\mathrm{d}t\ge\int_{[3\pi,4\pi]}1\,\mathrm{d}t=\pi,
 $$
 
-故 $\lVert{}h-\widetilde{f}\rVert_p\ge\pi^{1/p}>0$ 对一切 $\widetilde{f}\in{}Z$ 成立, 即 $h$ 不在 $Z$ 的闭包中. 依据**定义 1.4.5 (稠密性)**, $Z$ 在 $L^p[0,4\pi]$ 中不稠密.
+故 $\lVert{}h-\tilde{f}\rVert_p\ge\pi^{1/p}>0$ 对一切 $\tilde{f}\in{}Z$ 成立, 即 $h$ 不在 $Z$ 的闭包中. 依据**定义 1.4.5 (稠密性)**, $Z$ 在 $L^p[0,4\pi]$ 中不稠密.
 
 $\blacksquare$
 
@@ -464,7 +464,7 @@ $\blacksquare$
 
 ### 解答 1.4-13
 
-先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\overline{\mathrm{span}\{e_n\}}=H$. 令
+先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\mathrm{span}\{e_n\}}=H$. 令
 
 $$
 D=\{\sum_{k=1}^m(a_k+\mathrm{i}b_k)e_k:m\ge1,a_k,b_k\in\mathbb{Q}\}.
@@ -595,7 +595,7 @@ $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
 先验证 $H$ 是内积空间. 对 $f,g\in{}H$, 定义
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\overline{g(t)}\mathrm{d}t+\int_{\mathbb{R}}f'(t)\overline{g'(t)}\mathrm{d}t.
+\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\mathrm{d}t+\int_{\mathbb{R}}f'(t)\bar{g'(t)}\mathrm{d}t.
 $$
 
 由 $f,f'\in{}L^2(\mathbb{R})$ 及 $g,g'\in{}L^2(\mathbb{R})$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\lang{}f,g\rang$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\lang{}f,f\rang=0$ 蕴含 $\int\lvert{}f\rvert^2=0$ 与 $\int\lvert{}f'\rvert^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2(\mathbb{R})$ 迫使该常数为零, 即 $f\equiv0$. 又 $\lang{}f,f\rang^{1/2}=\lVert{}f\rVert$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
@@ -844,40 +844,40 @@ $\blacksquare$
 
 ## 1.5-7 (Newton 迭代法的局部收敛性)
 
-(Newton 迭代法) 设 $f$ 是定义在 $[a,b]$ 上的二次连续可微实函数, $[a,b]$ 中点 $\overline{x}$ 满足 $f(\overline{x})=0$, $f'(\overline{x})\ne0$. 证明: 存在点 $\overline{x}$ 的一个邻域 $U$, 使得对任意 $x_0\in{}U$, 迭代序列
+(Newton 迭代法) 设 $f$ 是定义在 $[a,b]$ 上的二次连续可微实函数, $[a,b]$ 中点 $\bar{x}$ 满足 $f(\bar{x})=0$, $f'(\bar{x})\ne0$. 证明: 存在点 $\bar{x}$ 的一个邻域 $U$, 使得对任意 $x_0\in{}U$, 迭代序列
 
 $$
 x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)},\quad{}n=0,1,2,\cdots
 $$
 
-都收敛于 $\overline{x}$.
+都收敛于 $\bar{x}$.
 
 ### 解答 1.5-7
 
-先写出 Newton 映射及其在根点处的导数. 令 $N(x)=x-\frac{f(x)}{f'(x)}$, 其定义域为使 $f'(x)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'(\overline{x})\ne0$, $N$ 在 $\overline{x}$ 的某邻域内连续可微, 且
+先写出 Newton 映射及其在根点处的导数. 令 $N(x)=x-\frac{f(x)}{f'(x)}$, 其定义域为使 $f'(x)\ne0$ 的开集. 因 $f$ 二次连续可微且 $f'(\bar{x})\ne0$, $N$ 在 $\bar{x}$ 的某邻域内连续可微, 且
 
 $$
 N'(x)=1-\frac{f'(x)^2-f(x)f''(x)}{f'(x)^2}=\frac{f(x)f''(x)}{f'(x)^2}.
 $$
 
-代入 $x=\overline{x}$ 并利用 $f(\overline{x})=0$, 得 $N'(\overline{x})=\frac{f(\overline{x})f''(\overline{x})}{f'(\overline{x})^2}=0$.
+代入 $x=\bar{x}$ 并利用 $f(\bar{x})=0$, 得 $N'(\bar{x})=\frac{f(\bar{x})f''(\bar{x})}{f'(\bar{x})^2}=0$.
 
-再选取压缩区间. 因 $N'$ 连续且 $N'(\overline{x})=0$, 存在 $\delta>0$, 使当 $\lvert{}x-\overline{x}\rvert\le\delta$ 时 $\lvert{}N'(x)\rvert\le\frac12<1$. 对任意 $x,y\in[\overline{x}-\delta,\overline{x}+\delta]$, 依据微分中值定理, 存在 $\xi$ 介于 $x,y$ 之间使
+再选取压缩区间. 因 $N'$ 连续且 $N'(\bar{x})=0$, 存在 $\delta>0$, 使当 $\lvert{}x-\bar{x}\rvert\le\delta$ 时 $\lvert{}N'(x)\rvert\le\frac12<1$. 对任意 $x,y\in[\bar{x}-\delta,\bar{x}+\delta]$, 依据微分中值定理, 存在 $\xi$ 介于 $x,y$ 之间使
 
 $$
 \lvert{}N(x)-N(y)\rvert=\lvert{}N'(\xi)\rvert\lvert{}x-y\rvert\le\frac12\lvert{}x-y\rvert.
 $$
 
-故 $N$ 在闭区间 $[\overline{x}-\delta,\overline{x}+\delta]$ 上以 $\frac12$ 为压缩系数, 依据**定义 1.5.2 (压缩映射)**, $N$ 是该闭区间上的压缩映射.
+故 $N$ 在闭区间 $[\bar{x}-\delta,\bar{x}+\delta]$ 上以 $\frac12$ 为压缩系数, 依据**定义 1.5.2 (压缩映射)**, $N$ 是该闭区间上的压缩映射.
 
-最后取不变闭区间并应用不动点定理. 记 $B=[\overline{x}-\delta,\overline{x}+\delta]$. 因 $N(\overline{x})=\overline{x}-\frac{f(\overline{x})}{f'(\overline{x})}=\overline{x}$, 对任意 $x\in{}B$, 由上面的压缩估计,
+最后取不变闭区间并应用不动点定理. 记 $B=[\bar{x}-\delta,\bar{x}+\delta]$. 因 $N(\bar{x})=\bar{x}-\frac{f(\bar{x})}{f'(\bar{x})}=\bar{x}$, 对任意 $x\in{}B$, 由上面的压缩估计,
 
 $$
-\lvert{}N(x)-\overline{x}\rvert=\lvert{}N(x)-N(\overline{x})\rvert\le\frac12\lvert{}x-\overline{x}\rvert\le\frac{\delta}{2}<\delta,
+\lvert{}N(x)-\bar{x}\rvert=\lvert{}N(x)-N(\bar{x})\rvert\le\frac12\lvert{}x-\bar{x}\rvert\le\frac{\delta}{2}<\delta,
 $$
 
-故 $N(B)\subset{}B$. 又 $B$ 是完备度量空间 $\mathbb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (Banach 不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N(\overline{x})=\overline{x}$, 故该不动点即为 $\overline{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N(x_n)$ 收敛于 $\overline{x}$.
+故 $N(B)\subset{}B$. 又 $B$ 是完备度量空间 $\mathbb{R}$ 的闭子集, 依据**引理 1.4.1 (基本点列与完备性)** (iii), $B$ 完备. 依据**定理 1.5.1 (Banach 不动点定理)**, $N$ 在 $B$ 内有唯一不动点; 而 $N(\bar{x})=\bar{x}$, 故该不动点即为 $\bar{x}$. 依据**注 1.5.1 (迭代法的误差估计)**, 从任意初值 $x_0\in{}B$ 出发的迭代 $x_{n+1}=N(x_n)$ 收敛于 $\bar{x}$.
 
-故取 $U=B(\overline{x},\delta)$ ($\overline{x}$ 的邻域), 对任意 $x_0\in{}U$, Newton 迭代序列 $x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}$ 收敛于 $\overline{x}$.
+故取 $U=B(\bar{x},\delta)$ ($\bar{x}$ 的邻域), 对任意 $x_0\in{}U$, Newton 迭代序列 $x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}$ 收敛于 $\bar{x}$.
 
 $\blacksquare$

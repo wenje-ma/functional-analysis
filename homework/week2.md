@@ -14,7 +14,7 @@
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\overline{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
@@ -38,11 +38,11 @@
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\overline{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **例 1.3.3 (三角多项式标准正交系)**
 > 
-> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\frac{1}{2\pi}\int_0^{2\pi}f(x)\overline{g(x)}\,\mathrm{d}x$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
+> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\frac{1}{2\pi}\int_0^{2\pi}f(x)\bar{g(x)}\,\mathrm{d}x$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
 
 > **例 1.3.7 ($e^{inx}$ 构成标准正交基)**
 > 
@@ -54,7 +54,7 @@
 
 > **定义 1.4.5 (稠密性)**
 > 
-> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\overline{A}$ (即 $\overline{A}=X$).
+> 在度量空间 $(X,d)$ 中, 对于 $X$ 中一个子集 $A$, 称 $A$ 在 $X$ 中稠密是指 $X\subset\bar{A}$ (即 $\bar{A}=X$).
 
 > **例 1.4.6 ($L^p$ 中的稠密子集)**
 > 
@@ -267,7 +267,7 @@ $\blacksquare$
 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 的标准正交基. 证明: 对任何 $x,y\in{}H$,
 
 $$
-\lang{}x,y\rang=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang\overline{\lang{}y,e_\lambda\rang}.
+\lang{}x,y\rang=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang\bar{\lang{}y,e_\lambda\rang}.
 $$
 
 ### 解答 1.3-1
@@ -281,13 +281,13 @@ $$
 由**引理 1.2.4 (内积的连续性)**, 内积可换入级数. 再由**定义 1.2.3 (内积空间)** (ii) 对第一变元的线性性与 (i) 共轭对称性,
 
 $$
-\lang{}x,y\rang=\lang\sum_{\lambda}\lang{}x,e_\lambda\rang{}e_\lambda,\sum_{\mu}\lang{}y,e_\mu\rang{}e_\mu\rang=\sum_{\lambda,\mu}\lang{}x,e_\lambda\rang\overline{\lang{}y,e_\mu\rang}\lang{}e_\lambda,e_\mu\rang.
+\lang{}x,y\rang=\lang\sum_{\lambda}\lang{}x,e_\lambda\rang{}e_\lambda,\sum_{\mu}\lang{}y,e_\mu\rang{}e_\mu\rang=\sum_{\lambda,\mu}\lang{}x,e_\lambda\rang\bar{\lang{}y,e_\mu\rang}\lang{}e_\lambda,e_\mu\rang.
 $$
 
 由 $\mathfrak{F}$ 是标准正交系 (**定义 1.3.1 (正交系与标准正交系)**), $\lang{}e_\lambda,e_\mu\rang=\delta_{\lambda\mu}$, 故上式中仅 $\lambda=\mu$ 的项保留, 得
 
 $$
-\lang{}x,y\rang=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang\overline{\lang{}y,e_\lambda\rang}.
+\lang{}x,y\rang=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang\bar{\lang{}y,e_\lambda\rang}.
 $$
 
 $\blacksquare$
@@ -297,7 +297,7 @@ $\blacksquare$
 令 $L^2([0,2\pi]\times[0,2\pi])$ 上的内积为
 
 $$
-\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\overline{g(x,y)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
+\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\bar{g(x,y)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
 $$
 
 证明: $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 构成 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
@@ -341,10 +341,10 @@ $\blacksquare$
 (ii) $h_n$ 是 $n$ 次多项式. 由 Gram-Schmidt 过程不改变张成空间, $\operatorname{span}\{h_0,\cdots,h_N\}=\operatorname{span}\{g_0,\cdots,g_N\}=\operatorname{span}\{1,x,\cdots,x^N\}$. 令 $N\to\infty$ 得
 
 $$
-\overline{\operatorname{span}\{h_n:n=0,1,\cdots\}}=\overline{\operatorname{span}\{1,x,x^2,\cdots\}}=\overline{P},
+\bar{\operatorname{span}\{h_n:n=0,1,\cdots\}}=\bar{\operatorname{span}\{1,x,x^2,\cdots\}}=\bar{P},
 $$
 
-其中 $P$ 是多项式全体. 由**例 1.4.6 ($L^p$ 中的稠密子集)**, 多项式全体 $P$ 在 $L^2[-1,1]$ 中稠密, 故 $\overline{\operatorname{span}\{h_n\}}=L^2[-1,1]$. 由**定理 1.3.2 (标准正交基的等价条件)** (ii), $\{h_n:n=0,1,\cdots\}$ 是 $L^2[-1,1]$ 的一组标准正交基.
+其中 $P$ 是多项式全体. 由**例 1.4.6 ($L^p$ 中的稠密子集)**, 多项式全体 $P$ 在 $L^2[-1,1]$ 中稠密, 故 $\bar{\operatorname{span}\{h_n\}}=L^2[-1,1]$. 由**定理 1.3.2 (标准正交基的等价条件)** (ii), $\{h_n:n=0,1,\cdots\}$ 是 $L^2[-1,1]$ 的一组标准正交基.
 
 $\blacksquare$
 
@@ -359,7 +359,7 @@ $$
 证明: $H$ 按通常函数的线性运算以及内积
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\overline{g(t)}\omega(t)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
+\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\omega(t)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
 $$
 
 成为 Hilbert 空间.
@@ -379,7 +379,7 @@ $$
 内积的三条公理由**定义 1.2.3 (内积空间)** 逐条验证. (i) 共轭对称性:
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f\overline{g}\,\omega=\overline{\int_{\mathbb{R}}g\overline{f}\,\omega}=\overline{\lang{}g,f\rang}.
+\lang{}f,g\rang=\int_{\mathbb{R}}f\bar{g}\,\omega=\bar{\int_{\mathbb{R}}g\bar{f}\,\omega}=\bar{\lang{}g,f\rang}.
 $$
 
 $\blacksquare$
@@ -440,7 +440,7 @@ $$
 \lang{}S',e_j\rang=\lim_{n\to\infty}\sum_{k=1}^n\lang{}x,e_k'\rang\lang{}e_k',e_j\rang=\lang{}x,e_j\rang.
 $$
 
-两式相减得 $\lang{}S-S',e_j\rang=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\lang{}S-S',z\rang=0$ 对一切 $z\in\overline{\operatorname{span}\{e_k\}}$ 成立. 而每个 $S_n\in\operatorname{span}\{e_k\}$, 故 $S\in\overline{\operatorname{span}\{e_k\}}$; 同理 $S'\in\overline{\operatorname{span}\{e_k\}}$. 于是 $S-S'\in\overline{\operatorname{span}\{e_k\}}$, 特别地 $\lang{}S-S',S-S'\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
+两式相减得 $\lang{}S-S',e_j\rang=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\lang{}S-S',z\rang=0$ 对一切 $z\in\bar{\operatorname{span}\{e_k\}}$ 成立. 而每个 $S_n\in\operatorname{span}\{e_k\}$, 故 $S\in\bar{\operatorname{span}\{e_k\}}$; 同理 $S'\in\bar{\operatorname{span}\{e_k\}}$. 于是 $S-S'\in\bar{\operatorname{span}\{e_k\}}$, 特别地 $\lang{}S-S',S-S'\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
 
 $\blacksquare$
 

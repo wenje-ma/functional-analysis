@@ -86,7 +86,7 @@ $$
 
 $\blacksquare$
 
-(ii) 固定 $\alpha\in\Lambda$, 记 $M_\alpha=\overline{\operatorname{span}\{x_\beta:\beta\neq\alpha,\beta\in\Lambda\}}$, 它是 $X$ 的闭线性子空间. 由题设 $x_\alpha\notin{}M_\alpha$; 因 $M_\alpha$ 闭, 距离 $d(x_\alpha,M_\alpha)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $g_\alpha\in{}X^{*}$, 使 $\lVert{}g_\alpha\rVert=1$, $g_\alpha(M_\alpha)=0$, $g_\alpha(x_\alpha)=d(x_\alpha,M_\alpha)$. 令 $f_\alpha=g_\alpha/d(x_\alpha,M_\alpha)$. 则 $f_\alpha\in{}X^{*}$, $f_\alpha(x_\alpha)=1$; 而对 $\beta\neq\alpha$, 因 $x_\beta\in{}M_\alpha$, 有 $g_\alpha(x_\beta)=0$, 故 $f_\alpha(x_\beta)=0$. 于是 $f_\alpha(x_\beta)=\delta_{\alpha\beta}$ ($\forall\alpha,\beta\in\Lambda$), $\{x_\alpha\}$ 与 $\{f_\alpha\}$ 是对偶族.
+(ii) 固定 $\alpha\in\Lambda$, 记 $M_\alpha=\bar{\operatorname{span}\{x_\beta:\beta\neq\alpha,\beta\in\Lambda\}}$, 它是 $X$ 的闭线性子空间. 由题设 $x_\alpha\notin{}M_\alpha$; 因 $M_\alpha$ 闭, 距离 $d(x_\alpha,M_\alpha)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)**, 存在 $g_\alpha\in{}X^{*}$, 使 $\lVert{}g_\alpha\rVert=1$, $g_\alpha(M_\alpha)=0$, $g_\alpha(x_\alpha)=d(x_\alpha,M_\alpha)$. 令 $f_\alpha=g_\alpha/d(x_\alpha,M_\alpha)$. 则 $f_\alpha\in{}X^{*}$, $f_\alpha(x_\alpha)=1$; 而对 $\beta\neq\alpha$, 因 $x_\beta\in{}M_\alpha$, 有 $g_\alpha(x_\beta)=0$, 故 $f_\alpha(x_\beta)=0$. 于是 $f_\alpha(x_\beta)=\delta_{\alpha\beta}$ ($\forall\alpha,\beta\in\Lambda$), $\{x_\alpha\}$ 与 $\{f_\alpha\}$ 是对偶族.
 
 $\blacksquare$
 
@@ -199,11 +199,11 @@ $\blacksquare$
 
 ## 2.3-6 ($l^{\infty}$ 值算子的保范延拓)
 
-设 $L$ 是赋范线性空间 $X$ 的子空间, $T\in\mathfrak{B}(L,l^{\infty})$, 证明: 存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\lVert\widetilde{T}\rVert=\lVert{}T\rVert$.
+设 $L$ 是赋范线性空间 $X$ 的子空间, $T\in\mathfrak{B}(L,l^{\infty})$, 证明: 存在线性延拓 $\tilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\tilde{T}|_L=T$ 且 $\lVert\tilde{T}\rVert=\lVert{}T\rVert$.
 
 ### 解答 2.3-6
 
-将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (Hahn-Banach 延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\widetilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\widetilde{T}|_L=T$ 且 $\lVert\widetilde{T}\rVert=\lVert{}T\rVert$.
+将 $l^\infty$ 中每个元 $y$ 中的第 $i$ 个元素看作 $\mathbb{K}$ 中的元素, 则对每个 $L\to\mathbb{K}$ 使用**定理 2.3.1 (Hahn-Banach 延拓定理)**, 再拼接得到 $l^\infty$ 中元素, 则的确存在线性延拓 $\tilde{T}\in\mathfrak{B}(X,l^{\infty})$, 使得 $\tilde{T}|_L=T$ 且 $\lVert\tilde{T}\rVert=\lVert{}T\rVert$.
 
 $\blacksquare$
 
@@ -249,7 +249,7 @@ $$
 \begin{cases}\Delta{}u(x)=0,&x\in\Omega,\\u|_{\partial\Omega}=f,\end{cases}
 $$
 
-一个重要的解法是寻找 $\overline{\Omega}$ 上的一类 Green 函数 $G(x,y)$, 使得
+一个重要的解法是寻找 $\bar{\Omega}$ 上的一类 Green 函数 $G(x,y)$, 使得
 
 $$
 \int_{\Omega}h(x)G(x,y)\mathrm{d}m(x)=h(y);\quad{}G(x,y)=0,\quad\forall{}y\in\partial\Omega.
@@ -279,7 +279,7 @@ $$
 
 (iv) 令 $k_P((a,b))=\frac{1}{2\pi}l_P(\psi_{(a,b)})$. 证明: $k_P((a,b))$ 在 $\partial\Omega$ 的补集上是调和函数.
 
-(v) 当 $(a,b)\notin\overline{\Omega}$ 即在 $\Omega$ 外时, 计算 $k_P((a,b))$.
+(v) 当 $(a,b)\notin\bar{\Omega}$ 即在 $\Omega$ 外时, 计算 $k_P((a,b))$.
 
 对于 $\Omega$ 中离边界足够近的点 $Q=(a,b)$, 我们承认: $Q$ 关于边界上到它最近的那一点处的切线的对称点 $Q'$ 在 $\Omega$ 外. 并且当 $Q$ 到边界的距离趋于 $0$ 时,
 
@@ -291,15 +291,15 @@ $$
 
 (vi) 证明: 当 $Q$ 到边界的距离趋于 $0$ 时, $\lVert\psi_Q-\psi_{Q'}\rVert$ 趋于 $0$, 且 $k_P(Q)-k_P(Q')$ 趋于 $0$.
 
-(vii) 证明: $k_P(Q)$ 是一个 $\Omega$ 上的调和函数, 并且在 $\overline{\Omega}$ 上连续, 在边界上的值为 $\frac{1}{2\pi}\ln{}d(P,Q)$.
+(vii) 证明: $k_P(Q)$ 是一个 $\Omega$ 上的调和函数, 并且在 $\bar{\Omega}$ 上连续, 在边界上的值为 $\frac{1}{2\pi}\ln{}d(P,Q)$.
 
-实际上, 由边界的光滑性我们能得到 $k_P(Q)$ 在 $\overline{\Omega}$ 上二阶连续可微. 记 $g_0(P,Q)=k_P(Q)$, 令
+实际上, 由边界的光滑性我们能得到 $k_P(Q)$ 在 $\bar{\Omega}$ 上二阶连续可微. 记 $g_0(P,Q)=k_P(Q)$, 令
 
 $$
 G(P,Q)=-\frac{1}{2\pi}\ln{}d(P,Q)+g_0(P,Q).
 $$
 
-(viii) 若 $h$ 在 $\overline{\Omega}$ 上二阶连续可微, 且在 $\Omega$ 内 $\Delta{}h=0$, 证明: $h(P)=\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial{}n}\mathrm{d}Q$ ($\forall{}P\in\Omega$), 其中 $\frac{\partial{}G}{\partial{}n}$ 是沿外法线方向的方向导数.
+(viii) 若 $h$ 在 $\bar{\Omega}$ 上二阶连续可微, 且在 $\Omega$ 内 $\Delta{}h=0$, 证明: $h(P)=\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial{}n}\mathrm{d}Q$ ($\forall{}P\in\Omega$), 其中 $\frac{\partial{}G}{\partial{}n}$ 是沿外法线方向的方向导数.
 
 ### 解答 2.3-12
 
@@ -353,7 +353,7 @@ $$
 
 $\blacksquare$
 
-(v) 设 $(a,b)\notin\overline{\Omega}$. 则对 $z\in\overline{\Omega}$ 有 $z\neq(a,b)$, 由 (iii) $\psi_{(a,b)}$ 在 $\overline{\Omega}$ 上调和. 于是 $\psi_{(a,b)}|_{\partial\Omega}\in{}B_0$, 且边值为 $\psi_{(a,b)}|_{\partial\Omega}$ 的 Dirichlet 问题的解就是 $\psi_{(a,b)}$ 本身 (由 $B_0$ 上解的唯一性). 故由延拓后的 $l_P$ 在 $B_0$ 上的取值,
+(v) 设 $(a,b)\notin\bar{\Omega}$. 则对 $z\in\bar{\Omega}$ 有 $z\neq(a,b)$, 由 (iii) $\psi_{(a,b)}$ 在 $\bar{\Omega}$ 上调和. 于是 $\psi_{(a,b)}|_{\partial\Omega}\in{}B_0$, 且边值为 $\psi_{(a,b)}|_{\partial\Omega}$ 的 Dirichlet 问题的解就是 $\psi_{(a,b)}$ 本身 (由 $B_0$ 上解的唯一性). 故由延拓后的 $l_P$ 在 $B_0$ 上的取值,
 
 $$
 k_P((a,b))=\frac{1}{2\pi}l_P(\psi_{(a,b)})=\frac{1}{2\pi}\psi_{(a,b)}(P)=\frac{1}{2\pi}\ln{}d(P,(a,b)).
@@ -383,7 +383,7 @@ $\blacksquare$
 
 (vii)
 
-连续性与边界值. 设 $Q_n\in\Omega$, $Q_n\to{}Q_0\in\partial\Omega$, 并设 $Q_n$ 按所承认的方式配对称点 $Q_n'\notin\overline{\Omega}$. 当 $Q_n\to{}Q_0$ 时最近点趋于 $Q_0$, 且 $Q_n$ 到边界的距离趋于 $0$, 故 $Q_n'\to{}Q_0$. 由 (v),
+连续性与边界值. 设 $Q_n\in\Omega$, $Q_n\to{}Q_0\in\partial\Omega$, 并设 $Q_n$ 按所承认的方式配对称点 $Q_n'\notin\bar{\Omega}$. 当 $Q_n\to{}Q_0$ 时最近点趋于 $Q_0$, 且 $Q_n$ 到边界的距离趋于 $0$, 故 $Q_n'\to{}Q_0$. 由 (v),
 
 $$
 k_P(Q_n')=\frac{1}{2\pi}\ln{}d(P,Q_n')\to\frac{1}{2\pi}\ln{}d(P,Q_0),
@@ -395,7 +395,7 @@ $$
 \lim_{n\to\infty}k_P(Q_n)=\frac{1}{2\pi}\ln{}d(P,Q_0).
 $$
 
-该极限只与 $Q_0$ 有关而与 $\{Q_n\}$ 的取法无关, 故 $k_P$ 在 $\Omega$ 上连续并可连续延拓到 $\overline{\Omega}$, 在 $\partial\Omega$ 上的值为 $\frac{1}{2\pi}\ln{}d(P,Q)$.
+该极限只与 $Q_0$ 有关而与 $\{Q_n\}$ 的取法无关, 故 $k_P$ 在 $\Omega$ 上连续并可连续延拓到 $\bar{\Omega}$, 在 $\partial\Omega$ 上的值为 $\frac{1}{2\pi}\ln{}d(P,Q)$.
 
 $\blacksquare$
 
@@ -405,7 +405,7 @@ $$
 G(P,Q)=-\frac{1}{2\pi}\ln{}d(P,Q)+\frac{1}{2\pi}\ln{}d(P,Q)=0,\quad\forall{}Q\in\partial\Omega.
 $$
 
-固定 $P\in\Omega$ 与 $\varepsilon>0$ 使闭球 $\overline{B(P,\varepsilon)}\subset\Omega$, 记 $\Omega_\varepsilon=\Omega\setminus\overline{B(P,\varepsilon)}$. 在 $\Omega_\varepsilon$ 上 $h$ 与 $G(P,\cdot)$ 都二阶连续可微且 $\Delta{}h=0$; 又 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上调和 (由 (vii) $k_P$ 在 $\Omega$ 上调和, 而 $-\frac{1}{2\pi}\ln{}d(P,\cdot)$ 在 $Q\neq{}P$ 处调和). 对 $h$ 与 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上用 Green 第二公式,
+固定 $P\in\Omega$ 与 $\varepsilon>0$ 使闭球 $\bar{B(P,\varepsilon)}\subset\Omega$, 记 $\Omega_\varepsilon=\Omega\setminus\bar{B(P,\varepsilon)}$. 在 $\Omega_\varepsilon$ 上 $h$ 与 $G(P,\cdot)$ 都二阶连续可微且 $\Delta{}h=0$; 又 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上调和 (由 (vii) $k_P$ 在 $\Omega$ 上调和, 而 $-\frac{1}{2\pi}\ln{}d(P,\cdot)$ 在 $Q\neq{}P$ 处调和). 对 $h$ 与 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上用 Green 第二公式,
 
 $$
 \int_{\Omega_\varepsilon}(h\Delta{}G-G\Delta{}h)\mathrm{d}m=\int_{\partial\Omega_\varepsilon}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})\mathrm{d}s,
@@ -423,16 +423,16 @@ $$
 \frac{\partial{}G}{\partial\nu}=\frac{1}{2\pi{}r}+\frac{\partial{}k_P}{\partial\nu},\quad\lvert{}G(P,Q)\rvert\le\frac{1}{2\pi}\lvert\ln{}r\rvert+C,
 $$
 
-其中 $C=\sup_{\overline{\Omega}}\lvert{}k_P\rvert$. 于是
+其中 $C=\sup_{\bar{\Omega}}\lvert{}k_P\rvert$. 于是
 
 $$
 \int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s=\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s.
 $$
 
-因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon\max_{\overline{\Omega}}\lvert{}h\rvert{M}_1\to0$. 又
+因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon\max_{\bar{\Omega}}\lvert{}h\rvert{M}_1\to0$. 又
 
 $$
-\lvert\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon(\frac{\lvert\ln\varepsilon\rvert}{2\pi}+C)\max_{\overline{\Omega}}\lvert\nabla{}h\rvert\to0.
+\lvert\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon(\frac{\lvert\ln\varepsilon\rvert}{2\pi}+C)\max_{\bar{\Omega}}\lvert\nabla{}h\rvert\to0.
 $$
 
 于是 $0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s+h(P)$, 即
@@ -457,7 +457,7 @@ $$
 
 易证 $A$ 闭.
 
-下证 $(0,1)\in\overline{\operatorname{co}(A)}$, 但 $(0,1)\not\in\operatorname{co}(A)$. 对 $t\in\left(0,1\right]$, $t(t,\frac1t)+(1-t)(0,0)=(t^2,1)\in\operatorname{co}(A)$, 令 $t\to0^+$ 得 $(0,1)$ 是 $\operatorname{co}(A)$ 的聚点, 故 $(0,1)\in\overline{\operatorname{co}(A)}$; 若 $x=0$, 则 $y=0\ne1$. 故 $(0,1)\notin\operatorname{co}(A)$, $\operatorname{co}(A)$ 不是闭集.
+下证 $(0,1)\in\bar{\operatorname{co}(A)}$, 但 $(0,1)\not\in\operatorname{co}(A)$. 对 $t\in\left(0,1\right]$, $t(t,\frac1t)+(1-t)(0,0)=(t^2,1)\in\operatorname{co}(A)$, 令 $t\to0^+$ 得 $(0,1)$ 是 $\operatorname{co}(A)$ 的聚点, 故 $(0,1)\in\bar{\operatorname{co}(A)}$; 若 $x=0$, 则 $y=0\ne1$. 故 $(0,1)\notin\operatorname{co}(A)$, $\operatorname{co}(A)$ 不是闭集.
 
 $\blacksquare$
 
@@ -549,7 +549,7 @@ $\blacksquare$
 
 (i) $x\in{}M^{\circ}\Leftrightarrow{}p(x)<1$;
 
-(ii) $\overline{M^{\circ}}=\overline{M}$.
+(ii) $\bar{M^{\circ}}=\bar{M}$.
 
 ### 解答 2.4-4
 
@@ -561,12 +561,12 @@ $\blacksquare$
 
 $\blacksquare$
 
-(ii) 由 $M^{\circ}\subset{}M$ 得 $\overline{M^{\circ}}\subset\overline{M}$. 反之设 $x\in{}M$. 由 (i), 对 $n\ge2$, 取 $x_n=(1-\frac1n)x$, 则
+(ii) 由 $M^{\circ}\subset{}M$ 得 $\bar{M^{\circ}}\subset\bar{M}$. 反之设 $x\in{}M$. 由 (i), 对 $n\ge2$, 取 $x_n=(1-\frac1n)x$, 则
 
 $$
 p(x_n)\le(1-\frac1n)p(x)\le1-\frac1n<1,
 $$
 
-故 $x_n\in{}M^{\circ}$; 又 $x_n\to{}x$, 故 $x\in\overline{M^{\circ}}$. 于是 $\overline{M}\subset\overline{M^{\circ}}$, 结合上面的结果得 $\overline{M^{\circ}}=\overline{M}$.
+故 $x_n\in{}M^{\circ}$; 又 $x_n\to{}x$, 故 $x\in\bar{M^{\circ}}$. 于是 $\bar{M}\subset\bar{M^{\circ}}$, 结合上面的结果得 $\bar{M^{\circ}}=\bar{M}$.
 
 $\blacksquare$

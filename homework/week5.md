@@ -152,7 +152,7 @@ $$
 
 $\blacksquare$
 
-再证第二句. 设度量空间 $A$ 具有所述有限交性质, 证明 $A$ 是紧的. 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, 只须证明 $A$ 是列紧的, 即 $A$ 中任意点列都有收敛子列. 用反证法, 设存在点列 $\{x_n\}\subset{}A$ 没有收敛子列. 令 $F_n=\overline{\{x_k:k\ge{}n\}}$ ($A$ 中从第 $n$ 项起的尾集的闭包). 则每个 $F_n$ 是闭集, 且 $F_1\supset{}F_2\supset\cdots$, 故任意有限个 $F_{n_1},\dots,F_{n_m}$ (设 $n=\max\{n_i\}$) 的交 $\bigcap_{i=1}^{m}F_{n_i}=F_n\neq\emptyset$ (因为 $x_n\in{}F_n$). 由有限交性质, $\bigcap_{n=1}^{\infty}F_n\neq\emptyset$. 取 $x\in\bigcap_{n=1}^{\infty}F_n$. 由 $x\in{}F_n=\overline{\{x_k:k\ge{}n\}}$ 及闭包的邻域刻画, 对每个 $n$ 与 $\varepsilon=\frac1m$, 存在 $k_m\ge{}n$ 使 $d(x_{k_m},x)<\frac1m$, 于是取子列 $k_1<{}k_2<\cdots$ 即得 $x_{k_m}\to{}x$, 这与 $\{x_n\}$ 没有收敛子列矛盾. 故 $A$ 列紧, 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, $A$ 是紧的.
+再证第二句. 设度量空间 $A$ 具有所述有限交性质, 证明 $A$ 是紧的. 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, 只须证明 $A$ 是列紧的, 即 $A$ 中任意点列都有收敛子列. 用反证法, 设存在点列 $\{x_n\}\subset{}A$ 没有收敛子列. 令 $F_n=\bar{\{x_k:k\ge{}n\}}$ ($A$ 中从第 $n$ 项起的尾集的闭包). 则每个 $F_n$ 是闭集, 且 $F_1\supset{}F_2\supset\cdots$, 故任意有限个 $F_{n_1},\dots,F_{n_m}$ (设 $n=\max\{n_i\}$) 的交 $\bigcap_{i=1}^{m}F_{n_i}=F_n\neq\emptyset$ (因为 $x_n\in{}F_n$). 由有限交性质, $\bigcap_{n=1}^{\infty}F_n\neq\emptyset$. 取 $x\in\bigcap_{n=1}^{\infty}F_n$. 由 $x\in{}F_n=\bar{\{x_k:k\ge{}n\}}$ 及闭包的邻域刻画, 对每个 $n$ 与 $\varepsilon=\frac1m$, 存在 $k_m\ge{}n$ 使 $d(x_{k_m},x)<\frac1m$, 于是取子列 $k_1<{}k_2<\cdots$ 即得 $x_{k_m}\to{}x$, 这与 $\{x_n\}$ 没有收敛子列矛盾. 故 $A$ 列紧, 由**定理 1.6.2 (列紧 $\Leftrightarrow$ 覆盖紧)**, $A$ 是紧的.
 
 $\blacksquare$
 
@@ -342,7 +342,7 @@ $$
 \max_{\lvert{}x\rvert\le{}N}\lvert{}f(x)-g_k(x)\rvert<\frac{\varepsilon}{3}.
 $$
 
-把每个 $g_k$ 线性延拓为 $\widetilde{g}_k\in{}C_0(\mathbb{R})$: $\widetilde{g}_k=g_k$ 于 $[-N,N]$, 在 $[N,N+1]$ 与 $[-N-1,-N]$ 上从 $g_k(\pm{}N)$ 线性过渡到 $0$, 在 $\lvert{}x\rvert\ge{}N+1$ 上取 $0$. 则 $\{\widetilde{g}_1,\dots,\widetilde{g}_K\}\subset{}C_0(\mathbb{R})$. 当 $\lvert{}x\rvert\le{}N$ 时 $\lvert{}f(x)-\widetilde{g}_k(x)\rvert=\lvert{}f(x)-g_k(x)\rvert<\frac{\varepsilon}{3}$; 当 $\lvert{}x\rvert>N$ 时 $\lvert{}f(x)\rvert\le\frac{\varepsilon}{3}$, 且 $\lvert\widetilde{g}_k(x)\rvert\le\max\{\lvert{}g_k(N)\rvert,\lvert{}g_k(-N)\rvert\}$, 而 $\lvert{}g_k(\pm{}N)\rvert\le\lvert{}f(\pm{}N)-g_k(\pm{}N)\rvert+\lvert{}f(\pm{}N)\rvert<\frac{\varepsilon}{3}+\frac{\varepsilon}{3}=\frac{2\varepsilon}{3}$, 故 $\lvert{}f(x)-\widetilde{g}_k(x)\rvert\le\lvert{}f(x)\rvert+\lvert\widetilde{g}_k(x)\rvert<\frac{\varepsilon}{3}+\frac{2\varepsilon}{3}=\varepsilon$. 于是 $\lVert{}f-\widetilde{g}_k\rVert<\varepsilon$, 故 $\{\widetilde{g}_1,\dots,\widetilde{g}_K\}$ 是 $A$ 的有限 $\varepsilon$-网. 由 $\varepsilon$ 的任意性, $A$ 完全有界, 从而相对列紧.
+把每个 $g_k$ 线性延拓为 $\tilde{g}_k\in{}C_0(\mathbb{R})$: $\tilde{g}_k=g_k$ 于 $[-N,N]$, 在 $[N,N+1]$ 与 $[-N-1,-N]$ 上从 $g_k(\pm{}N)$ 线性过渡到 $0$, 在 $\lvert{}x\rvert\ge{}N+1$ 上取 $0$. 则 $\{\tilde{g}_1,\dots,\tilde{g}_K\}\subset{}C_0(\mathbb{R})$. 当 $\lvert{}x\rvert\le{}N$ 时 $\lvert{}f(x)-\tilde{g}_k(x)\rvert=\lvert{}f(x)-g_k(x)\rvert<\frac{\varepsilon}{3}$; 当 $\lvert{}x\rvert>N$ 时 $\lvert{}f(x)\rvert\le\frac{\varepsilon}{3}$, 且 $\lvert\tilde{g}_k(x)\rvert\le\max\{\lvert{}g_k(N)\rvert,\lvert{}g_k(-N)\rvert\}$, 而 $\lvert{}g_k(\pm{}N)\rvert\le\lvert{}f(\pm{}N)-g_k(\pm{}N)\rvert+\lvert{}f(\pm{}N)\rvert<\frac{\varepsilon}{3}+\frac{\varepsilon}{3}=\frac{2\varepsilon}{3}$, 故 $\lvert{}f(x)-\tilde{g}_k(x)\rvert\le\lvert{}f(x)\rvert+\lvert\tilde{g}_k(x)\rvert<\frac{\varepsilon}{3}+\frac{2\varepsilon}{3}=\varepsilon$. 于是 $\lVert{}f-\tilde{g}_k\rVert<\varepsilon$, 故 $\{\tilde{g}_1,\dots,\tilde{g}_K\}$ 是 $A$ 的有限 $\varepsilon$-网. 由 $\varepsilon$ 的任意性, $A$ 完全有界, 从而相对列紧.
 
 $\blacksquare$
 
@@ -394,10 +394,10 @@ $$
 \lVert{}z_k-z_{k-1}\rVert\to0,\quad\sum_{k=2}^{\infty}\lVert{}z_k-z_{k-1}\rVert<\infty.\tag{1}
 $$
 
-若有必要, 在每层网间插入更细的有限点使 (1) 成立, 这不改变 $B$ 的稠密性. 因 $B$ 在 $K$ 中稠密, 故 $B$ 在 $\overline{K}$ 中稠密, 于是
+若有必要, 在每层网间插入更细的有限点使 (1) 成立, 这不改变 $B$ 的稠密性. 因 $B$ 在 $K$ 中稠密, 故 $B$ 在 $\bar{K}$ 中稠密, 于是
 
 $$
-\overline{K}\subset\overline{B}\subset\overline{\operatorname{co}}(B)=\overline{\operatorname{co}}\{z_k\}.\tag{2}
+\bar{K}\subset\bar{B}\subset\bar{\operatorname{co}}(B)=\bar{\operatorname{co}}\{z_k\}.\tag{2}
 $$
 
 定义点列 $\{x_n\}$:
@@ -408,7 +408,7 @@ $$
 
 由 (1), $\lVert{}x_n\rVert=\lVert{}z_n-z_{n-1}\rVert\to0$, 故 $\lim_{n\to\infty}x_n=0$; 且 $\sum_{n=1}^{\infty}\lVert{}x_n\rVert\le\lVert{}z_1\rVert+\sum_{n=2}^{\infty}\lVert{}z_n-z_{n-1}\rVert<\infty$, 即 $\{x_n\}$ 绝对可和.
 
-下面证明 $K\subset\overline{\operatorname{co}}\{\pm{}x_n\}$. 任取 $w\in\overline{K}$, 由 (2), 存在 $w^{(m)}\in\operatorname{co}\{z_k\}$ 使 $w^{(m)}\to{}w$. 每个 $w^{(m)}$ 形如有限凸组合 $w^{(m)}=\sum_{k=1}^{p_m}\lambda_k^{(m)}z_k$, 其中 $\lambda_k^{(m)}\ge0$, $\sum_k\lambda_k^{(m)}=1$. 由于 $z_k=\sum_{i=1}^{k}x_i$ (望远镜求和), 故
+下面证明 $K\subset\bar{\operatorname{co}}\{\pm{}x_n\}$. 任取 $w\in\bar{K}$, 由 (2), 存在 $w^{(m)}\in\operatorname{co}\{z_k\}$ 使 $w^{(m)}\to{}w$. 每个 $w^{(m)}$ 形如有限凸组合 $w^{(m)}=\sum_{k=1}^{p_m}\lambda_k^{(m)}z_k$, 其中 $\lambda_k^{(m)}\ge0$, $\sum_k\lambda_k^{(m)}=1$. 由于 $z_k=\sum_{i=1}^{k}x_i$ (望远镜求和), 故
 
 $$
 w^{(m)}=\sum_{k=1}^{p_m}\lambda_k^{(m)}\sum_{i=1}^{k}x_i=\sum_{i=1}^{p_m}(\sum_{k=i}^{p_m}\lambda_k^{(m)})x_i.
@@ -417,15 +417,15 @@ $$
 记 $c_i^{(m)}=\sum_{k=i}^{p_m}\lambda_k^{(m)}$, 则 $0\le{}c_i^{(m)}\le\sum_k\lambda_k^{(m)}=1$, 故 $c_i^{(m)}\in[0,1]$. 于是每个 $w^{(m)}$ 是 $\{\pm{}x_i\}$ 的有限凸组合 (系数在 $[-1,1]$ 内), 即
 
 $$
-w^{(m)}\in\operatorname{co}\{\pm{}x_1,\dots,\pm{}x_{p_m}\}\subset\overline{\operatorname{co}}\{\pm{}x_n\}.
+w^{(m)}\in\operatorname{co}\{\pm{}x_1,\dots,\pm{}x_{p_m}\}\subset\bar{\operatorname{co}}\{\pm{}x_n\}.
 $$
 
-因 $w^{(m)}\to{}w$ 且 $\overline{\operatorname{co}}\{\pm{}x_n\}$ 是闭集, 故 $w\in\overline{\operatorname{co}}\{\pm{}x_n\}$. 所以 $\overline{K}\subset\overline{\operatorname{co}}\{\pm{}x_n\}$, 特别地 $K\subset\overline{\operatorname{co}}\{\pm{}x_n\}$.
+因 $w^{(m)}\to{}w$ 且 $\bar{\operatorname{co}}\{\pm{}x_n\}$ 是闭集, 故 $w\in\bar{\operatorname{co}}\{\pm{}x_n\}$. 所以 $\bar{K}\subset\bar{\operatorname{co}}\{\pm{}x_n\}$, 特别地 $K\subset\bar{\operatorname{co}}\{\pm{}x_n\}$.
 
-最后说明 $\overline{\operatorname{co}}\{\pm{}x_n\}=\{\sum_{n=1}^{\infty}a_nx_n:\,\lvert{}a_n\rvert\le1\}$. 一方面, $\{\pm{}x_n\}$ 的每个有限凸组合 $\sum\varepsilon_i\lambda_ix_i$ ($\lambda_i\ge0,\sum\lambda_i=1,\varepsilon_i\in\{\pm1\}$) 满足 $\lvert\varepsilon_i\lambda_i\rvert\le1$, 且由绝对收敛级数必收敛, $\sum\lVert{}x_n\rVert<\infty$ 保证级数绝对收敛, 故 $\overline{\operatorname{co}}\{\pm{}x_n\}\subset\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$. 另一方面, $\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$ 是闭集 (若 $u^{(m)}=\sum{}a_n^{(m)}x_n\to{}u$, $\lvert{}a_n^{(m)}\rvert\le1$, 则由对角抽取与有界数列的收敛子列可选取子列 $m_k$ 使对每个 $n$, $a_n^{(m_k)}\to{}a_n$ ($\lvert{}a_n\rvert\le1$); 再由绝对收敛级数必收敛(级数被 $\sum\lVert{}x_n\rVert$ 一致控制) 逐项取极限得 $u=\sum{}a_nx_n$), 且含 $\{\pm{}x_n\}$ 的凸包, 故 $\overline{\operatorname{co}}\{\pm{}x_n\}\supset\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$. 两方向合起来得等号. 于是
+最后说明 $\bar{\operatorname{co}}\{\pm{}x_n\}=\{\sum_{n=1}^{\infty}a_nx_n:\,\lvert{}a_n\rvert\le1\}$. 一方面, $\{\pm{}x_n\}$ 的每个有限凸组合 $\sum\varepsilon_i\lambda_ix_i$ ($\lambda_i\ge0,\sum\lambda_i=1,\varepsilon_i\in\{\pm1\}$) 满足 $\lvert\varepsilon_i\lambda_i\rvert\le1$, 且由绝对收敛级数必收敛, $\sum\lVert{}x_n\rVert<\infty$ 保证级数绝对收敛, 故 $\bar{\operatorname{co}}\{\pm{}x_n\}\subset\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$. 另一方面, $\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$ 是闭集 (若 $u^{(m)}=\sum{}a_n^{(m)}x_n\to{}u$, $\lvert{}a_n^{(m)}\rvert\le1$, 则由对角抽取与有界数列的收敛子列可选取子列 $m_k$ 使对每个 $n$, $a_n^{(m_k)}\to{}a_n$ ($\lvert{}a_n\rvert\le1$); 再由绝对收敛级数必收敛(级数被 $\sum\lVert{}x_n\rVert$ 一致控制) 逐项取极限得 $u=\sum{}a_nx_n$), 且含 $\{\pm{}x_n\}$ 的凸包, 故 $\bar{\operatorname{co}}\{\pm{}x_n\}\supset\{\sum{}a_nx_n:\lvert{}a_n\rvert\le1\}$. 两方向合起来得等号. 于是
 
 $$
-K\subset\overline{\operatorname{co}}\{\pm{}x_n\}=\{\sum_{n=1}^{\infty}a_nx_n:\,\lvert{}a_n\rvert\le1,n=1,2,\dots\},\quad\lim_{n\to\infty}x_n=0.
+K\subset\bar{\operatorname{co}}\{\pm{}x_n\}=\{\sum_{n=1}^{\infty}a_nx_n:\,\lvert{}a_n\rvert\le1,n=1,2,\dots\},\quad\lim_{n\to\infty}x_n=0.
 $$
 
 $\blacksquare$

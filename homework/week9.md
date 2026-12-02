@@ -70,7 +70,7 @@
 
 > **定义 3.1.1 (疏朗集)**
 > 
-> 设 $A$ 是度量空间 $X$ 的一个子集, 如果 $A$ 的闭包 $\overline{A}$ 不含有 $X$ 的非空开集, 即 $\overline{A}$ 没有内点, 则称 $A$ 在 $X$ 中是疏朗的.
+> 设 $A$ 是度量空间 $X$ 的一个子集, 如果 $A$ 的闭包 $\bar{A}$ 不含有 $X$ 的非空开集, 即 $\bar{A}$ 没有内点, 则称 $A$ 在 $X$ 中是疏朗的.
 
 > **定理 3.1.1 (Baire 纲定理)**
 > 
@@ -78,7 +78,7 @@
 
 > **注 3.1.1 (疏朗集的等价刻画)**
 > 
-> 从定义可以看出, $A$ 是疏朗集当且仅当 $\overline{A}$ 是疏朗的. 由此易得 $A$ 是疏朗集也等价于 $\overline{A}$ 的余集 $\overline{A}^c=X\setminus\overline{A}$ 是稠密的.
+> 从定义可以看出, $A$ 是疏朗集当且仅当 $\bar{A}$ 是疏朗的. 由此易得 $A$ 是疏朗集也等价于 $\bar{A}$ 的余集 $\bar{A}^c=X\setminus\bar{A}$ 是稠密的.
 
 ## 2.4-5 (有界闭凸集的上下边界函数)
 
@@ -354,7 +354,7 @@ $$
 E=\{x\in{}l^2:\exists{}N\ge1,x_N>0;\forall{}n>{N},x_n=0\}.
 $$
 
-即 $l^2$ 中只有有限个坐标非零, 且最后一个非零坐标为正的点之全体. 易知对 $\lambda>0$ 有 $\lambda{}E=E$. 又 $0\notin{}E$, $0\in\overline{E}$, 即 $E$ 不闭, 且 $d(0,E)=0$.
+即 $l^2$ 中只有有限个坐标非零, 且最后一个非零坐标为正的点之全体. 易知对 $\lambda>0$ 有 $\lambda{}E=E$. 又 $0\notin{}E$, $0\in\bar{E}$, 即 $E$ 不闭, 且 $d(0,E)=0$.
 
 由于不存在非零的 $f\in(l^2)^*$ 分离 $E$ 与 $\{0\}$; 按**定义 2.4.3 (分离与严格分离)**, 这等价于不存在非零的 $f$ 使 $f\le0$ 在 $E$ 上成立. 于是对每个 $f\ne0$ 都存在 $z\in{}E$ 使 $f(z)>0$; 又 $\lambda{}z\in{}E$ 对一切 $\lambda>0$ 成立, 故
 
@@ -462,29 +462,29 @@ $$
 
 ### 解答 2.5-4
 
-把 $\mathbb{R}$ 两端紧化为 $\overline{\mathbb{R}}=[-\infty,+\infty]$, 则 $\overline{\mathbb{R}}$ 是紧度量空间. 每个 $f\in{}C_0(\mathbb{R})$ 按 $f(\pm\infty)=0$ 延拓后属于 $C(\overline{\mathbb{R}})$, 且
+把 $\mathbb{R}$ 两端紧化为 $\bar{\mathbb{R}}=[-\infty,+\infty]$, 则 $\bar{\mathbb{R}}$ 是紧度量空间. 每个 $f\in{}C_0(\mathbb{R})$ 按 $f(\pm\infty)=0$ 延拓后属于 $C(\bar{\mathbb{R}})$, 且
 
 $$
-C_0(\overline{\mathbb{R}})=\{g\in{}C(\overline{\mathbb{R}}):g(\pm\infty)=0\}
+C_0(\bar{\mathbb{R}})=\{g\in{}C(\bar{\mathbb{R}}):g(\pm\infty)=0\}
 $$
 
-是 $C(\overline{\mathbb{R}})$ 的闭线性子空间, 两者范数相同.
+是 $C(\bar{\mathbb{R}})$ 的闭线性子空间, 两者范数相同.
 
-对实赋范线性空间 $C(\overline{\mathbb{R}})$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\lVert\operatorname{Re}F\rVert=\lVert{}F\rVert$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\widetilde{g}\in{}C(\overline{\mathbb{R}})^*$, 使 $\widetilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\lVert\widetilde{g}\rVert=\lVert{}F\rVert$. 令
-
-$$
-\widetilde{F}(g)=\widetilde{g}(g)-\mathrm{i}\widetilde{g}(\mathrm{i}g),\quad{}g\in{}C(\overline{\mathbb{R}}),
-$$
-
-则 $\widetilde{F}$ 是复线性的, 在 $C_0(\mathbb{R})$ 上与 $F$ 一致, 且 $\lVert\widetilde{F}\rVert=\lVert{}F\rVert$.
-
-由**定理 2.5.2 (Riesz 表示定理)**, 存在 $\overline{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
+对实赋范线性空间 $C(\bar{\mathbb{R}})$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\lVert\operatorname{Re}F\rVert=\lVert{}F\rVert$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\tilde{g}\in{}C(\bar{\mathbb{R}})^*$, 使 $\tilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\lVert\tilde{g}\rVert=\lVert{}F\rVert$. 令
 
 $$
-\widetilde{F}(g)=\int_{\overline{\mathbb{R}}}g\,\mathrm{d}\mu,\quad\forall{}g\in{}C(\overline{\mathbb{R}}),
+\tilde{F}(g)=\tilde{g}(g)-\mathrm{i}\tilde{g}(\mathrm{i}g),\quad{}g\in{}C(\bar{\mathbb{R}}),
 $$
 
-且 $\lVert\widetilde{F}\rVert=\lvert\mu\rvert(\overline{\mathbb{R}})$.
+则 $\tilde{F}$ 是复线性的, 在 $C_0(\mathbb{R})$ 上与 $F$ 一致, 且 $\lVert\tilde{F}\rVert=\lVert{}F\rVert$.
+
+由**定理 2.5.2 (Riesz 表示定理)**, 存在 $\bar{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
+
+$$
+\tilde{F}(g)=\int_{\bar{\mathbb{R}}}g\,\mathrm{d}\mu,\quad\forall{}g\in{}C(\bar{\mathbb{R}}),
+$$
+
+且 $\lVert\tilde{F}\rVert=\lvert\mu\rvert(\bar{\mathbb{R}})$.
 
 令
 
@@ -495,7 +495,7 @@ $$
 对 $\mathbb{R}$ 的任一分割 $x_0<{x}_1<\cdots<{x}_n$, 有
 
 $$
-\sum_{i=1}^{n}\lvert\alpha(x_i)-\alpha(x_{i-1})\rvert=\sum_{i=1}^{n}\lvert\mu(\left(x_{i-1},x_i\right])\rvert\le\lvert\mu\rvert(\left(x_0,x_n\right])\le\lVert\widetilde{F}\rVert,
+\sum_{i=1}^{n}\lvert\alpha(x_i)-\alpha(x_{i-1})\rvert=\sum_{i=1}^{n}\lvert\mu(\left(x_{i-1},x_i\right])\rvert\le\lvert\mu\rvert(\left(x_0,x_n\right])\le\lVert\tilde{F}\rVert,
 $$
 
 故 $\alpha$ 是有界变差函数, 其全变差不超过 $\lVert{}F\rVert$.
@@ -505,7 +505,7 @@ $\blacksquare$
 最后, 设 $f\in{}C_0(\mathbb{R})$. 因 $f(\pm\infty)=0$,
 
 $$
-F(f)=\widetilde{F}(f)=\int_{\overline{\mathbb{R}}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f(x)\,\mathrm{d}\alpha(x),
+F(f)=\tilde{F}(f)=\int_{\bar{\mathbb{R}}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f(x)\,\mathrm{d}\alpha(x),
 $$
 
 其中 $\mathrm{d}\alpha$ 表示 $\alpha$ 诱导的 $\mathbb{R}$ 上的广义测度, 它正是 $\mu$ 在 $\mathbb{R}$ 上的限制.
@@ -548,19 +548,19 @@ $\blacksquare$
 
 ### 解答 3.1-1
 
-按**定义 3.1.1 (疏朗集)**, $A$ 疏朗即 $\overline{A}$ 没有内点.
+按**定义 3.1.1 (疏朗集)**, $A$ 疏朗即 $\bar{A}$ 没有内点.
 
-必要性. 设 $A$ 疏朗, $U$ 是非空开集. 若 $U\subset\overline{A}$, 则 $\overline{A}$ 有内点, 矛盾; 故存在 $x\in{}U\setminus\overline{A}$. 因 $\overline{A}$ 闭, $X\setminus\overline{A}$ 开, 故
+必要性. 设 $A$ 疏朗, $U$ 是非空开集. 若 $U\subset\bar{A}$, 则 $\bar{A}$ 有内点, 矛盾; 故存在 $x\in{}U\setminus\bar{A}$. 因 $\bar{A}$ 闭, $X\setminus\bar{A}$ 开, 故
 
 $$
-V=U\cap(X\setminus\overline{A})
+V=U\cap(X\setminus\bar{A})
 $$
 
-是含 $x$ 的非空开集, 且 $V\cap{}A\subset{}V\setminus\overline{A}=\emptyset$.
+是含 $x$ 的非空开集, 且 $V\cap{}A\subset{}V\setminus\bar{A}=\emptyset$.
 
 $\blacksquare$
 
-充分性. 设对任意非空开集 $U$ 都存在非空开集 $V\subset{}U$ 使 $V\cap{}A=\emptyset$. 若 $\overline{A}$ 有内点, 即存在非空开集 $U\subset\overline{A}$, 取相应的 $V$, 但 $V\cap{}A\ne\emptyset$, 矛盾. 所以 $\overline{A}$ 没有内点, $A$ 疏朗.
+充分性. 设对任意非空开集 $U$ 都存在非空开集 $V\subset{}U$ 使 $V\cap{}A=\emptyset$. 若 $\bar{A}$ 有内点, 即存在非空开集 $U\subset\bar{A}$, 取相应的 $V$, 但 $V\cap{}A\ne\emptyset$, 矛盾. 所以 $\bar{A}$ 没有内点, $A$ 疏朗.
 
 $\blacksquare$
 
@@ -570,7 +570,7 @@ $\blacksquare$
 
 ### 解答 3.1-2
 
-由**定义 3.1.1 (疏朗集)**, 闭集 $A=\overline{A}$ 没有内点; 由**注 3.1.1 (疏朗集的等价刻画)**, $X\setminus{}A$ 是稠密集. 取 $U=X\setminus{}A$, 它是开集; 取 $V=A$, 它是闭集. 于是
+由**定义 3.1.1 (疏朗集)**, 闭集 $A=\bar{A}$ 没有内点; 由**注 3.1.1 (疏朗集的等价刻画)**, $X\setminus{}A$ 是稠密集. 取 $U=X\setminus{}A$, 它是开集; 取 $V=A$, 它是闭集. 于是
 
 $$
 A=\partial{}U=\partial{}V.
@@ -590,9 +590,9 @@ $$
 X=\bigcup_{n=1}^{\infty}K_n,
 $$
 
-其中每个 $K_n$ 是相对列紧集 (按**定义 1.6.1 (相对列紧集)**). 则 $\overline{K_n}$ 中任一点列有收敛于 $X$ 中某点的子列, 而 $\overline{K_n}$ 闭, 故极限属于 $\overline{K_n}$, 即 $\overline{K_n}$ 是紧集.
+其中每个 $K_n$ 是相对列紧集 (按**定义 1.6.1 (相对列紧集)**). 则 $\bar{K_n}$ 中任一点列有收敛于 $X$ 中某点的子列, 而 $\bar{K_n}$ 闭, 故极限属于 $\bar{K_n}$, 即 $\bar{K_n}$ 是紧集.
 
-先证每个 $\overline{K_n}$ 没有内点. 若存在球 $B(x_0,r)\subset\overline{K_n}$, $r>0$, 则 $\overline{B}(x_0,r)$ 是紧集 $\overline{K_n}$ 的闭子集, 故紧; 平移与伸缩不改变紧性, 故 $\overline{B}(0,1)$ 紧, 从而 $B(0,1)$ 相对列紧, 与**定理 1.6.1 (无限维空间的单位球不相对列紧)** 矛盾.
+先证每个 $\bar{K_n}$ 没有内点. 若存在球 $B(x_0,r)\subset\bar{K_n}$, $r>0$, 则 $\bar{B}(x_0,r)$ 是紧集 $\bar{K_n}$ 的闭子集, 故紧; 平移与伸缩不改变紧性, 故 $\bar{B}(0,1)$ 紧, 从而 $B(0,1)$ 相对列紧, 与**定理 1.6.1 (无限维空间的单位球不相对列紧)** 矛盾.
 
 $\blacksquare$
 
