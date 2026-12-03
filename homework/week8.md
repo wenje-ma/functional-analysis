@@ -429,7 +429,7 @@ $$
 \int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s=\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s.
 $$
 
-因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon\max_{\bar{\Omega}}\lvert{}h\rvert{M}_1\to0$. 又
+因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon\max_{\bar{\Omega}}\lvert{}h\rvert{}M_1\to0$. 又
 
 $$
 \lvert\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon(\frac{\lvert\ln\varepsilon\rvert}{2\pi}+C)\max_{\bar{\Omega}}\lvert\nabla{}h\rvert\to0.
