@@ -6,19 +6,19 @@
 
 > **定义 1.2.2 (半范数与范数)**
 > 
-> 记 $\bb{K}$ 是实数域 $\bb{R}$ 或复数域 $\bb{C}$. 对于 $\bb{K}$ 上的线性空间 $X$, 若每个向量 $x$ 都对应一个实数 $\lV{}x\rV$, 满足: (i) $\lV{}x\rV\ge0$; (ii) $\lV\alpha{}x\rV=\lv\alpha\rv\lV{}x\rV$; (iii) $\lV{}x+y\rV\le\lV{}x\rV+\lV{}y\rV$, 则称 $\lV\cdot\rV$ 为半范数. 若还满足 $\lV{}x\rV=0$ 当且仅当 $x=0$, 则称 $\lV\cdot\rV$ 为范数, $(X,\lV\cdot\rV)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\lV{}x-y\rV$.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $X$, 若每个向量 $x$ 都对应一个实数 $\lVert{}x\rVert$, 满足: (i) $\lVert{}x\rVert\ge0$; (ii) $\lVert\alpha{}x\rVert=\lvert\alpha\rvert\lVert{}x\rVert$; (iii) $\lVert{}x+y\rVert\le\lVert{}x\rVert+\lVert{}y\rVert$, 则称 $\lVert\cdot\rVert$ 为半范数. 若还满足 $\lVert{}x\rVert=0$ 当且仅当 $x=0$, 则称 $\lVert\cdot\rVert$ 为范数, $(X,\lVert\cdot\rVert)$ 称为赋范线性空间. 范数诱导度量 $d(x,y)=\lVert{}x-y\rVert$.
 
 > **定理 1.2.2 (勾股定理, Pythagoras 定理)**
 > 
-> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\lV{}x+y\rV^2=\lV{}x\rV^2+\lV{}y\rV^2$.
+> 对内积空间 $H$ 中两个元素 $x,y$, 若 $x\perp{}y$, 则 $\lVert{}x+y\rVert^2=\lVert{}x\rVert^2+\lVert{}y\rVert^2$.
 
 > **定义 1.2.3 (内积空间)**
 > 
-> 记 $\bb{K}$ 是实数域 $\bb{R}$ 或复数域 $\bb{C}$. 对于 $\bb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\bb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
+> 记 $\mathbb{K}$ 是实数域 $\mathbb{R}$ 或复数域 $\mathbb{C}$. 对于 $\mathbb{K}$ 上的线性空间 $H$, 如果任何两个向量 $x,y$ 都对应一个数 $\lang{}x,y\rang\in\mathbb{K}$, 满足: (i) 共轭对称性 $\lang{}x,y\rang=\bar{\lang{}y,x\rang}$; (ii) 对第一变元的线性性 $\lang\alpha{}x+\beta{}y,z\rang=\alpha\lang{}x,z\rang+\beta\lang{}y,z\rang$; (iii) 正定性 $\lang{}x,x\rang\ge0$ 且 $\lang{}x,x\rang=0$ 当且仅当 $x=0$, 则称 $\lang\cdot,\cdot\rang$ 是 $H$ 中的内积, 称 $H$ 是内积空间.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
-> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $\lv\lang{}x,y\rang\rv^2\le\lang{}x,x\rang\lang{}y,y\rang$.
+> 设 $H$ 是内积空间, $x,y\in{}H$, 则 $\lvert\lang{}x,y\rang\rvert^2\le\lang{}x,x\rang\lang{}y,y\rang$.
 
 > **引理 1.2.4 (内积的连续性)**
 > 
@@ -26,7 +26,7 @@
 
 > **例 1.2.8 ($L^p(E)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 Euclid 空间 $\bb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\lV{}f\rV_p=(\int_E\lv{}f\rv^p\,\rm{d}m)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
+> 设 $E$ 是 Euclid 空间 $\mathbb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\lVert{}f\rVert_p=(\int_E\lvert{}f\rvert^p\,\mathrm{d}m)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
 
 > **定义 1.3.1 (正交系与标准正交系)**
 > 
@@ -34,23 +34,23 @@
 
 > **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\{\lang{}x,e_\lambda\rang:\lambda\in\Lambda\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}\lv\lang{}x,e_\lambda\rang\rv^2\le\lV{}x\rV^2$.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系. 对每个 $x\in{}H$, 其 Fourier 系数 $\{\lang{}x,e_\lambda\rang:\lambda\in\Lambda\}$ 中最多只有可列个不为零, 且 $\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2\le\lVert{}x\rVert^2$.
 
 > **定理 1.3.2 (标准正交基的等价条件)**
 > 
-> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\op{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lV{}x\rV^2=\sum_{\lambda\in\Lambda}\lv\lang{}x,e_\lambda\rang\rv^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
+> 设 $\mathfrak{F}=\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 下列命题等价: (i) 对任意 $x\in{}H$, $x=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang{}e_\lambda$; (ii) $\bar{\operatorname{span}\{e_\lambda:\lambda\in\Lambda\}}=H$; (iii) $\mathfrak{F}$ 是完全的, 即若 $x\in{}H$ 满足 $x\perp{}e_\lambda$ ($\forall\lambda\in\Lambda$), 则 $x=0$; (iv) $\mathfrak{F}$ 是完备的, 即对任意 $x\in{}H$, Parseval 等式 $\lVert{}x\rVert^2=\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2$ 成立. 满足上述条件之一的标准正交系称为 $H$ 中的标准正交基.
 
 > **例 1.3.3 (三角多项式标准正交系)**
 > 
-> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\fr{1}{2\pi}\int_0^{2\pi}f(x)\bar{g(x)}\,\rm{d}x$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cd,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cd\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
+> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\frac{1}{2\pi}\int_0^{2\pi}f(x)\bar{g(x)}\,\mathrm{d}x$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
 
 > **例 1.3.7 ($e^{inx}$ 构成标准正交基)**
 > 
-> 在复空间 $L^2[0,2\pi]$ 中, $\{e^{inx}:n\in\bb{Z}\}$ 是一组标准正交基.
+> 在复空间 $L^2[0,2\pi]$ 中, $\{e^{inx}:n\in\mathbb{Z}\}$ 是一组标准正交基.
 
-> **注 1.4.1 ($L^p(\bb{R})$ 中的稠密子集)**
+> **注 1.4.1 ($L^p(\mathbb{R})$ 中的稠密子集)**
 > 
-> 类似地, 可得 $L^p(\bb{R})$ ($1\le{}p<\infty$) 中的简单函数全体, 阶梯函数全体以及 $C_c^\infty(\bb{R})$ 均是稠密子集.
+> 类似地, 可得 $L^p(\mathbb{R})$ ($1\le{}p<\infty$) 中的简单函数全体, 阶梯函数全体以及 $C_c^\infty(\mathbb{R})$ 均是稠密子集.
 
 > **定义 1.4.5 (稠密性)**
 > 
@@ -62,29 +62,29 @@
 
 ## 1.4-8 ($C_c^\infty$ 在 $L^p$ 中稠密)
 
-在直线 $\bb{R}$ 上, 证明 $C_c^\infty(\bb{R})$ 在 $L^p(\bb{R})$ ($1\le{}p<\infty$) 中稠密.
+在直线 $\mathbb{R}$ 上, 证明 $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ ($1\le{}p<\infty$) 中稠密.
 
 ### 解答 1.4-8
 
-先化归为逼近简单函数. 由**定义 1.4.5 (稠密性)**, 只需证明: 对任意 $f\in{}L^p(\bb{R})$ 与任意 $\ep>0$, 存在 $\varphi\in{}C_c^\infty(\bb{R})$ 使 $\lV{}f-\varphi\rV_p<\ep$. 由**注 1.4.1 ($L^p(\bb{R})$ 中的稠密子集)**, 简单函数全体在 $L^p(\bb{R})$ 中稠密. 于是由稠密的传递性, 只需证明每个简单函数都能被 $C_c^\infty(\bb{R})$ 中函数以任意 $L^p$ 精度逼近.
+先化归为逼近简单函数. 由**定义 1.4.5 (稠密性)**, 只需证明: 对任意 $f\in{}L^p(\mathbb{R})$ 与任意 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f-\varphi\rVert_p<\varepsilon$. 由**注 1.4.1 ($L^p(\mathbb{R})$ 中的稠密子集)**, 简单函数全体在 $L^p(\mathbb{R})$ 中稠密. 于是由稠密的传递性, 只需证明每个简单函数都能被 $C_c^\infty(\mathbb{R})$ 中函数以任意 $L^p$ 精度逼近.
 
-再用卷积磨光逼近特征函数. 设 $E\subset\bb{R}$ 是有限测度 Lebesgue 可测集. 由可测集的紧-开逼近与卷积磨光, 存在紧集 $K\subset{}E$, 开集 $U\supset{}E$ 以及 $\psi\in{}C_c^\infty(\bb{R})$, 使 $m(U\setminus{}K)<(\fr{\ep}{2})^p$, 且 $0\le\psi\le1$, $\psi\equiv1$ 于 $K$, $\op{supp}\psi\subset{}U$. 于是 $\chi_E-\psi$ 只可能在 $U\setminus{}K$ 上非零, 且 $\lv\chi_E-\psi\rv\le1$, 故
-
-$$
-\lV\chi_E-\psi\rV_p^p=\int_{U\setminus{}K}\lv\chi_E-\psi\rv^p\,\rm{d}m\le{}m(U\setminus{}K)<(\fr{\ep}{2})^p,
-$$
-
-即 $\lV\chi_E-\psi\rV_p<\fr{\ep}{2}$. 故特征函数可被 $C_c^\infty$ 函数逼近.
-
-最后用线性性逼近一般简单函数. 设 $\Phi=\sum_{i=1}^sc_i\chi_{E_i}$ 是简单函数, 其中每个 $E_i$ 有限测度. 对每个 $i$, 按上面的逼近取 $\psi_i\in{}C_c^\infty(\bb{R})$ 使 $\lV\chi_{E_i}-\psi_i\rV_p<\fr{\ep}{2s(\lv{}c_i\rv+1)}$. 令 $\varphi=\sum_{i=1}^sc_i\psi_i$, 则 $\varphi\in{}C_c^\infty(\bb{R})$ (有限个紧支集光滑函数的线性组合仍紧支光滑). 由**定义 1.2.2 (半范数与范数)** (iii) 范数的三角不等式,
+再用卷积磨光逼近特征函数. 设 $E\subset\mathbb{R}$ 是有限测度 Lebesgue 可测集. 由可测集的紧-开逼近与卷积磨光, 存在紧集 $K\subset{}E$, 开集 $U\supset{}E$ 以及 $\psi\in{}C_c^\infty(\mathbb{R})$, 使 $m(U\setminus{}K)<(\frac{\varepsilon}{2})^p$, 且 $0\le\psi\le1$, $\psi\equiv1$ 于 $K$, $\operatorname{supp}\psi\subset{}U$. 于是 $\chi_E-\psi$ 只可能在 $U\setminus{}K$ 上非零, 且 $\lvert\chi_E-\psi\rvert\le1$, 故
 
 $$
-\lV\Phi-\varphi\rV_p=\lV\sum_{i=1}^sc_i(\chi_{E_i}-\psi_i)\rV_p\le\sum_{i=1}^s\lv{}c_i\rv\lV\chi_{E_i}-\psi_i\rV_p<\fr{\ep}{2}.
+\lVert\chi_E-\psi\rVert_p^p=\int_{U\setminus{}K}\lvert\chi_E-\psi\rvert^p\,\mathrm{d}m\le{}m(U\setminus{}K)<(\frac{\varepsilon}{2})^p,
+$$
+
+即 $\lVert\chi_E-\psi\rVert_p<\frac{\varepsilon}{2}$. 故特征函数可被 $C_c^\infty$ 函数逼近.
+
+最后用线性性逼近一般简单函数. 设 $\Phi=\sum_{i=1}^sc_i\chi_{E_i}$ 是简单函数, 其中每个 $E_i$ 有限测度. 对每个 $i$, 按上面的逼近取 $\psi_i\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert\chi_{E_i}-\psi_i\rVert_p<\frac{\varepsilon}{2s(\lvert{}c_i\rvert+1)}$. 令 $\varphi=\sum_{i=1}^sc_i\psi_i$, 则 $\varphi\in{}C_c^\infty(\mathbb{R})$ (有限个紧支集光滑函数的线性组合仍紧支光滑). 由**定义 1.2.2 (半范数与范数)** (iii) 范数的三角不等式,
+
+$$
+\lVert\Phi-\varphi\rVert_p=\lVert\sum_{i=1}^sc_i(\chi_{E_i}-\psi_i)\rVert_p\le\sum_{i=1}^s\lvert{}c_i\rvert\lVert\chi_{E_i}-\psi_i\rVert_p<\frac{\varepsilon}{2}.
 $$
 
 故每个简单函数都可被 $C_c^\infty$ 函数以任意精度逼近.
 
-$\bq$
+$\blacksquare$
 
 ## 1.2-3 (乘积空间上两范数与非奇异矩阵映射的拓扑同胚)
 
@@ -97,12 +97,12 @@ $$
 成为线性空间. 在 $L\times{}L$ 上定义两个范数如下:
 
 $$
-\lV(x,y)\rV_1=\sqrt{\lV{}x\rV^2+\lV{}y\rV^2},\quad\lV(x,y)\rV_2=\max\{\lV{}x\rV,\lV{}y\rV\}.
+\lVert(x,y)\rVert_1=\sqrt{\lVert{}x\rVert^2+\lVert{}y\rVert^2},\quad\lVert(x,y)\rVert_2=\max\{\lVert{}x\rVert,\lVert{}y\rVert\}.
 $$
 
-(i) 证明: $(L\times{}L,\lV\cdot\rV_1)$ 和 $(L\times{}L,\lV\cdot\rV_2)$ 都是赋范线性空间.
+(i) 证明: $(L\times{}L,\lVert\cdot\rVert_1)$ 和 $(L\times{}L,\lVert\cdot\rVert_2)$ 都是赋范线性空间.
 
-(ii) 作 $(L\times{}L,\lV\cdot\rV_1)$ 到 $(L\times{}L,\lV\cdot\rV_2)$ 的映射:
+(ii) 作 $(L\times{}L,\lVert\cdot\rVert_1)$ 到 $(L\times{}L,\lVert\cdot\rVert_2)$ 的映射:
 
 $$
 \varphi:(x,y)\mapsto(x',y'),\quad(x',y')=(x,y)\begin{bmatrix}a&b\\c&d\end{bmatrix},
@@ -112,105 +112,105 @@ $$
 
 ### 解答 1.2-3
 
-(i) 先验证 $\lV\cdot\rV_1$. 由**定义 1.2.2 (半范数与范数)** 逐条验证. 非负性: 由 $L$ 的范数非负, $\lV(x,y)\rV_1=\sqrt{\lV{}x\rV^2+\lV{}y\rV^2}\ge0$. 正定性: $\lV(x,y)\rV_1=0$ 当且仅当 $\lV{}x\rV=\lV{}y\rV=0$, 当且仅当 $x=0$ 且 $y=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性: 由 $L$ 中范数的齐次性 (**定义 1.2.2 (半范数与范数)** (ii)),
+(i) 先验证 $\lVert\cdot\rVert_1$. 由**定义 1.2.2 (半范数与范数)** 逐条验证. 非负性: 由 $L$ 的范数非负, $\lVert(x,y)\rVert_1=\sqrt{\lVert{}x\rVert^2+\lVert{}y\rVert^2}\ge0$. 正定性: $\lVert(x,y)\rVert_1=0$ 当且仅当 $\lVert{}x\rVert=\lVert{}y\rVert=0$, 当且仅当 $x=0$ 且 $y=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性: 由 $L$ 中范数的齐次性 (**定义 1.2.2 (半范数与范数)** (ii)),
 
 $$
-\lV\alpha(x,y)\rV_1=\sqrt{\lV\alpha{}x\rV^2+\lV\alpha{}y\rV^2}=\sqrt{\lv\alpha\rv^2\lV{}x\rV^2+\lv\alpha\rv^2\lV{}y\rV^2}=\lv\alpha\rv\lV(x,y)\rV_1.
+\lVert\alpha(x,y)\rVert_1=\sqrt{\lVert\alpha{}x\rVert^2+\lVert\alpha{}y\rVert^2}=\sqrt{\lvert\alpha\rvert^2\lVert{}x\rVert^2+\lvert\alpha\rvert^2\lVert{}y\rVert^2}=\lvert\alpha\rvert\lVert(x,y)\rVert_1.
 $$
 
-三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\lV{}x+x'\rV\le\lV{}x\rV+\lV{}x'\rV$, $\lV{}y+y'\rV\le\lV{}y\rV+\lV{}y'\rV$. 由 Euclid 范数的三角不等式,
+三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\lVert{}x+x'\rVert\le\lVert{}x\rVert+\lVert{}x'\rVert$, $\lVert{}y+y'\rVert\le\lVert{}y\rVert+\lVert{}y'\rVert$. 由 Euclid 范数的三角不等式,
 
 $$
-\lV(x,y)+(x',y')\rV_1=\sqrt{\lV{}x+x'\rV^2+\lV{}y+y'\rV^2}\le\sqrt{(\lV{}x\rV+\lV{}x'\rV)^2+(\lV{}y\rV+\lV{}y'\rV)^2}\le\sqrt{\lV{}x\rV^2+\lV{}y\rV^2}+\sqrt{\lV{}x'\rV^2+\lV{}y'\rV^2}.
+\lVert(x,y)+(x',y')\rVert_1=\sqrt{\lVert{}x+x'\rVert^2+\lVert{}y+y'\rVert^2}\le\sqrt{(\lVert{}x\rVert+\lVert{}x'\rVert)^2+(\lVert{}y\rVert+\lVert{}y'\rVert)^2}\le\sqrt{\lVert{}x\rVert^2+\lVert{}y\rVert^2}+\sqrt{\lVert{}x'\rVert^2+\lVert{}y'\rVert^2}.
 $$
 
-故 $\lV\cdot\rV_1$ 满足**定义 1.2.2 (半范数与范数)** 的全部条件, 是范数.
+故 $\lVert\cdot\rVert_1$ 满足**定义 1.2.2 (半范数与范数)** 的全部条件, 是范数.
 
-再验证 $\lV\cdot\rV_2$. 非负性与正定性: $\lV(x,y)\rV_2=\max\{\lV{}x\rV,\lV{}y\rV\}\ge0$, 且它为零当且仅当 $\lV{}x\rV=\lV{}y\rV=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性:
-
-$$
-\lV\alpha(x,y)\rV_2=\max\{\lV\alpha{}x\rV,\lV\alpha{}y\rV\}=\lv\alpha\rv\max\{\lV{}x\rV,\lV{}y\rV\}=\lv\alpha\rv\lV(x,y)\rV_2.
-$$
-
-三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\lV{}x+x'\rV\le\lV{}x\rV+\lV{}x'\rV$, $\lV{}y+y'\rV\le\lV{}y\rV+\lV{}y'\rV$, 故
+再验证 $\lVert\cdot\rVert_2$. 非负性与正定性: $\lVert(x,y)\rVert_2=\max\{\lVert{}x\rVert,\lVert{}y\rVert\}\ge0$, 且它为零当且仅当 $\lVert{}x\rVert=\lVert{}y\rVert=0$, 当且仅当 $(x,y)=(0,0)$. 齐次性:
 
 $$
-\lV(x,y)+(x',y')\rV_2=\max\{\lV{}x+x'\rV,\lV{}y+y'\rV\}\le\max\{\lV{}x\rV+\lV{}x'\rV,\lV{}y\rV+\lV{}y'\rV\}\le\max\{\lV{}x\rV,\lV{}y\rV\}+\max\{\lV{}x'\rV,\lV{}y'\rV\}.
+\lVert\alpha(x,y)\rVert_2=\max\{\lVert\alpha{}x\rVert,\lVert\alpha{}y\rVert\}=\lvert\alpha\rvert\max\{\lVert{}x\rVert,\lVert{}y\rVert\}=\lvert\alpha\rvert\lVert(x,y)\rVert_2.
 $$
 
-故 $\lV\cdot\rV_2$ 也是范数. 因此 $(L\times{}L,\lV\cdot\rV_1)$ 与 $(L\times{}L,\lV\cdot\rV_2)$ 都是赋范线性空间.
+三角不等式: 由 $L$ 中范数的三角不等式 (**定义 1.2.2 (半范数与范数)** (iii)), $\lVert{}x+x'\rVert\le\lVert{}x\rVert+\lVert{}x'\rVert$, $\lVert{}y+y'\rVert\le\lVert{}y\rVert+\lVert{}y'\rVert$, 故
 
-$\bq$
+$$
+\lVert(x,y)+(x',y')\rVert_2=\max\{\lVert{}x+x'\rVert,\lVert{}y+y'\rVert\}\le\max\{\lVert{}x\rVert+\lVert{}x'\rVert,\lVert{}y\rVert+\lVert{}y'\rVert\}\le\max\{\lVert{}x\rVert,\lVert{}y\rVert\}+\max\{\lVert{}x'\rVert,\lVert{}y'\rVert\}.
+$$
+
+故 $\lVert\cdot\rVert_2$ 也是范数. 因此 $(L\times{}L,\lVert\cdot\rVert_1)$ 与 $(L\times{}L,\lVert\cdot\rVert_2)$ 都是赋范线性空间.
+
+$\blacksquare$
 
 (ii) 先证 $\varphi$ 是到上的一一对应. 记 $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}$. 由非奇异矩阵可逆, $A$ 非奇异蕴含 $A^{-1}$ 存在. 对任意 $(x',y')\in{}L\times{}L$, 令 $(x,y)=(x',y')A^{-1}$, 则 $\varphi(x,y)=(x,y)A=(x',y')A^{-1}A=(x',y')$, 故 $\varphi$ 是到上的. 又若 $\varphi(x,y)=\varphi(u,v)$, 则 $(x,y)A=(u,v)A$, 两边右乘 $A^{-1}$ 得 $(x,y)=(u,v)$, 故 $\varphi$ 是一一的.
 
-再证 $\varphi$ 连续. 由**定义 1.1.2 (极限)**, 只需证明: 若 $(x_n,y_n)\to(x,y)$ 按 $\lV\cdot\rV_1$, 则 $\varphi(x_n,y_n)\to\varphi(x,y)$ 按 $\lV\cdot\rV_2$. 由 $\lV\cdot\rV_1$ 的定义, $\lV{}x_n-x\rV\to0$ 且 $\lV{}y_n-y\rV\to0$, 故 $\delta_n=\max\{\lV{}x_n-x\rV,\lV{}y_n-y\rV\}\to0$. 由 $L$ 中范数的三角不等式与齐次性 (**定义 1.2.2 (半范数与范数)** (ii)(iii)),
+再证 $\varphi$ 连续. 由**定义 1.1.2 (极限)**, 只需证明: 若 $(x_n,y_n)\to(x,y)$ 按 $\lVert\cdot\rVert_1$, 则 $\varphi(x_n,y_n)\to\varphi(x,y)$ 按 $\lVert\cdot\rVert_2$. 由 $\lVert\cdot\rVert_1$ 的定义, $\lVert{}x_n-x\rVert\to0$ 且 $\lVert{}y_n-y\rVert\to0$, 故 $\delta_n=\max\{\lVert{}x_n-x\rVert,\lVert{}y_n-y\rVert\}\to0$. 由 $L$ 中范数的三角不等式与齐次性 (**定义 1.2.2 (半范数与范数)** (ii)(iii)),
 
 $$
-\lV\varphi(x_n,y_n)-\varphi(x,y)\rV_2=\max\{\lV{}a(x_n-x)+b(y_n-y)\rV,\lV{}c(x_n-x)+d(y_n-y)\rV\}\le\max\{(\lv{}a\rv+\lv{}b\rv)\delta_n,(\lv{}c\rv+\lv{}d\rv)\delta_n\}\to0.
+\lVert\varphi(x_n,y_n)-\varphi(x,y)\rVert_2=\max\{\lVert{}a(x_n-x)+b(y_n-y)\rVert,\lVert{}c(x_n-x)+d(y_n-y)\rVert\}\le\max\{(\lvert{}a\rvert+\lvert{}b\rvert)\delta_n,(\lvert{}c\rvert+\lvert{}d\rvert)\delta_n\}\to0.
 $$
 
 故 $\varphi$ 连续. 最后证 $\varphi^{-1}$ 连续: $\varphi^{-1}(x',y')=(x',y')A^{-1}$, 而 $A^{-1}$ 也是非奇异矩阵, 对 $\varphi^{-1}$ 重复上面 $\varphi$ 的论证即得 $\varphi^{-1}$ 连续. 综上, $\varphi$ 是到上的一一对应且 $\varphi,\varphi^{-1}$ 均连续, 故 $\varphi$ 是拓扑同胚.
 
-$\bq$
+$\blacksquare$
 
 ## 1.2-6 ($C_b\left(0,1\right]$ 上的上确界范数)
 
 设 $C_b\left(0,1\right]$ 表示在半开半闭区间 $\left(0,1\right]$ 上处处连续且有界的函数全体. 对于每个 $x\in{}C_b\left(0,1\right]$, 令
 
 $$
-\lV{}x\rV=\sup_{0<{}t\le1}\lv{}x(t)\rv.
+\lVert{}x\rVert=\sup_{0<{}t\le1}\lvert{}x(t)\rvert.
 $$
 
 证明:
 
-(i) $\lV{}x\rV$ 是空间 $C_b\left(0,1\right]$ 上的范数; $C_b\left(0,1\right]$ 按 $\lV\cdot\rV$ 成为赋范线性空间;
+(i) $\lVert{}x\rVert$ 是空间 $C_b\left(0,1\right]$ 上的范数; $C_b\left(0,1\right]$ 按 $\lVert\cdot\rVert$ 成为赋范线性空间;
 
-(ii) 在 $C_b\left(0,1\right]$ 中点列 $\{x_n\}$ 按范数 $\lV\cdot\rV$ 收敛于 $x_0$ 的充要条件是 $\{x_n\}$ 在 $\left(0,1\right]$ 上一致收敛于 $x_0$.
+(ii) 在 $C_b\left(0,1\right]$ 中点列 $\{x_n\}$ 按范数 $\lVert\cdot\rVert$ 收敛于 $x_0$ 的充要条件是 $\{x_n\}$ 在 $\left(0,1\right]$ 上一致收敛于 $x_0$.
 
 ### 解答 1.2-6
 
-(i) $C_b\left(0,1\right]$ 按通常函数的线性运算成为线性空间, 因为两个有界连续函数的线性组合仍是有界连续函数. 由**定义 1.2.2 (半范数与范数)** 逐条验证范数公理. 非负性: $\lV{}x\rV=\sup_{0<{}t\le1}\lv{}x(t)\rv\ge0$. 正定性: $\lV{}x\rV=0$ 当且仅当 $\lv{}x(t)\rv=0$ 对一切 $0<{}t\le1$ 成立, 当且仅当 $x\equiv0$. 齐次性: 由**定义 1.2.2 (半范数与范数)** (ii),
+(i) $C_b\left(0,1\right]$ 按通常函数的线性运算成为线性空间, 因为两个有界连续函数的线性组合仍是有界连续函数. 由**定义 1.2.2 (半范数与范数)** 逐条验证范数公理. 非负性: $\lVert{}x\rVert=\sup_{0<{}t\le1}\lvert{}x(t)\rvert\ge0$. 正定性: $\lVert{}x\rVert=0$ 当且仅当 $\lvert{}x(t)\rvert=0$ 对一切 $0<{}t\le1$ 成立, 当且仅当 $x\equiv0$. 齐次性: 由**定义 1.2.2 (半范数与范数)** (ii),
 
 $$
-\lV\alpha{}x\rV=\sup_{0<{}t\le1}\lv\alpha{}x(t)\rv=\lv\alpha\rv\sup_{0<{}t\le1}\lv{}x(t)\rv=\lv\alpha\rv\lV{}x\rV.
+\lVert\alpha{}x\rVert=\sup_{0<{}t\le1}\lvert\alpha{}x(t)\rvert=\lvert\alpha\rvert\sup_{0<{}t\le1}\lvert{}x(t)\rvert=\lvert\alpha\rvert\lVert{}x\rVert.
 $$
 
 三角不等式: 对任意 $x,y\in{}C_b\left(0,1\right]$ 与 $t\in\left(0,1\right]$, 由实数三角不等式,
 
 $$
-\lv{}x(t)+y(t)\rv\le\lv{}x(t)\rv+\lv{}y(t)\rv\le\lV{}x\rV+\lV{}y\rV.
+\lvert{}x(t)+y(t)\rvert\le\lvert{}x(t)\rvert+\lvert{}y(t)\rvert\le\lVert{}x\rVert+\lVert{}y\rVert.
 $$
 
-右端与 $t$ 无关, 对 $t$ 取上确界即得 $\lV{}x+y\rV\le\lV{}x\rV+\lV{}y\rV$. 故 $\lV\cdot\rV$ 是 $C_b\left(0,1\right]$ 上的范数, $C_b\left(0,1\right]$ 按 $\lV\cdot\rV$ 成为赋范线性空间.
+右端与 $t$ 无关, 对 $t$ 取上确界即得 $\lVert{}x+y\rVert\le\lVert{}x\rVert+\lVert{}y\rVert$. 故 $\lVert\cdot\rVert$ 是 $C_b\left(0,1\right]$ 上的范数, $C_b\left(0,1\right]$ 按 $\lVert\cdot\rVert$ 成为赋范线性空间.
 
-$\bq$
+$\blacksquare$
 
-(ii) 由**定义 1.1.2 (极限)**, $\{x_n\}$ 按范数 $\lV\cdot\rV$ 收敛于 $x_0$ 当且仅当
+(ii) 由**定义 1.1.2 (极限)**, $\{x_n\}$ 按范数 $\lVert\cdot\rVert$ 收敛于 $x_0$ 当且仅当
 
 $$
-\lV{}x_n-x_0\rV=\sup_{0<{}t\le1}\lv{}x_n(t)-x_0(t)\rv\to0.
+\lVert{}x_n-x_0\rVert=\sup_{0<{}t\le1}\lvert{}x_n(t)-x_0(t)\rvert\to0.
 $$
 
 而该式正是 $\{x_n\}$ 在 $\left(0,1\right]$ 上一致收敛于 $x_0$ 的定义. 故按范数收敛与一致收敛等价.
 
-$\bq$
+$\blacksquare$
 
 ## 1.2-10 (标准正交向量组线性无关)
 
-设 $H$ 是内积空间. 如果 $x_1,x_2,\cd,x_n$ 是 $H$ 中的向量, 它们满足条件 $\lang{}x_i,x_j\rang=\delta_{ij}$, 证明: $x_1,x_2,\cd,x_n$ 是一组线性无关的向量.
+设 $H$ 是内积空间. 如果 $x_1,x_2,\cdots,x_n$ 是 $H$ 中的向量, 它们满足条件 $\lang{}x_i,x_j\rang=\delta_{ij}$, 证明: $x_1,x_2,\cdots,x_n$ 是一组线性无关的向量.
 
 ### 解答 1.2-10
 
-设 $\sum_{i=1}^nc_ix_i=0$, 其中 $c_i\in\bb{K}$. 对任意固定的 $j\in\{1,2,\cd,n\}$, 两边与 $x_j$ 取内积. 由**定义 1.2.3 (内积空间)** (ii) 内积对第一变元的线性性,
+设 $\sum_{i=1}^nc_ix_i=0$, 其中 $c_i\in\mathbb{K}$. 对任意固定的 $j\in\{1,2,\cdots,n\}$, 两边与 $x_j$ 取内积. 由**定义 1.2.3 (内积空间)** (ii) 内积对第一变元的线性性,
 
 $$
 0=\lang\sum_{i=1}^nc_ix_i,x_j\rang=\sum_{i=1}^nc_i\lang{}x_i,x_j\rang=\sum_{i=1}^nc_i\delta_{ij}=c_j.
 $$
 
-因 $j$ 任意, 故 $\sum_{i=1}^nc_ix_i=0$ 蕴含一切 $c_j=0$. 由线性无关组的定义, $x_1,x_2,\cd,x_n$ 是一组线性无关的向量.
+因 $j$ 任意, 故 $\sum_{i=1}^nc_ix_i=0$ 蕴含一切 $c_j=0$. 由线性无关组的定义, $x_1,x_2,\cdots,x_n$ 是一组线性无关的向量.
 
-$\bq$
+$\blacksquare$
 
 ## 1.2-12 (正交补的性质)
 
@@ -232,9 +232,9 @@ $\bq$
 
 (i) 先证充分性: 若 $x=0$, 则对任意 $y\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\lang0,y\rang=0$, 故 $x\perp{}H$. 再证必要性: 若 $x\perp{}H$, 特别地 $x\perp{}x$, 即 $\lang{}x,x\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $x\perp{}H$ 当且仅当 $x=0$.
 
-$\bq$
+$\blacksquare$
 
-(ii) 先证 $A^\perp$ 是线性子空间: 设 $x_1,x_2\in{}A^\perp$, $\alpha,\beta\in\bb{K}$. 对任意 $y\in{}A$, 由内积对第一变元的线性性,
+(ii) 先证 $A^\perp$ 是线性子空间: 设 $x_1,x_2\in{}A^\perp$, $\alpha,\beta\in\mathbb{K}$. 对任意 $y\in{}A$, 由内积对第一变元的线性性,
 
 $$
 \lang\alpha{}x_1+\beta{}x_2,y\rang=\alpha\lang{}x_1,y\rang+\beta\lang{}x_2,y\rang=\alpha\cdot0+\beta\cdot0=0,
@@ -242,17 +242,17 @@ $$
 
 故 $\alpha{}x_1+\beta{}x_2\in{}A^\perp$, 即 $A^\perp$ 对线性组合封闭. 再证 $A^\perp$ 是闭的: 设 $x_n\in{}A^\perp$ 且 $x_n\to{}x$ (按内积诱导的范数). 对任意 $y\in{}A$, 由**引理 1.2.4 (内积的连续性)**, $\lang{}x,y\rang=\lim_{n\to\infty}\lang{}x_n,y\rang=0$, 故 $x\in{}A^\perp$. 故 $A^\perp$ 是闭的线性子空间.
 
-$\bq$
+$\blacksquare$
 
 (iii) 设 $x\in{}N^\perp$, 则 $x\perp{}y$ 对一切 $y\in{}N$ 成立. 由 $M\subset{}N$, $N$ 中每个元素都属于 $M$ 这一条件自动成立 (集合论的直接事实), 故 $x\perp{}y$ 对一切 $y\in{}M$ 也成立, 即 $x\in{}M^\perp$. 故 $N^\perp\subset{}M^\perp$, 即 $M^\perp\supset{}N^\perp$.
 
-$\bq$
+$\blacksquare$
 
 (iv) 设 $x\in{}M\cap{}M^\perp$. 则 $x\in{}M$ 且 $x\perp{}M$, 特别地 $x\perp{}x$, 即 $\lang{}x,x\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $x=0$. 故 $M\cap{}M^\perp=\{0\}$.
 
-$\bq$
+$\blacksquare$
 
-(v) 由题设 $L=\op{span}(M\cup{}N)$ 是 $M\cup{}N$ 中元素的有限线性组合全体. 对任意 $z\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\lang{}z,\cdot\rang$ 在有限线性组合上为零当且仅当它在每个基元上为零, 故
+(v) 由题设 $L=\operatorname{span}(M\cup{}N)$ 是 $M\cup{}N$ 中元素的有限线性组合全体. 对任意 $z\in{}H$, 由内积对第一变元的线性性 (**定义 1.2.3 (内积空间)** (ii)), $\lang{}z,\cdot\rang$ 在有限线性组合上为零当且仅当它在每个基元上为零, 故
 
 $$
 z\in{}L^\perp\Leftrightarrow\lang{}z,w\rang=0\quad(\forall{}w\in{}L)\Leftrightarrow\lang{}z,m\rang=0\,(\forall{}m\in{}M)\;\text{且}\;\lang{}z,n\rang=0\,(\forall{}n\in{}N)\Leftrightarrow{}z\in{}M^\perp\;\text{且}\;z\in{}N^\perp\Leftrightarrow{}z\in{}M^\perp\cap{}N^\perp.
@@ -260,7 +260,7 @@ $$
 
 故 $L^\perp=M^\perp\cap{}N^\perp$.
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-1 (标准正交基下内积的展开式)
 
@@ -290,76 +290,76 @@ $$
 \lang{}x,y\rang=\sum_{\lambda\in\Lambda}\lang{}x,e_\lambda\rang\bar{\lang{}y,e_\lambda\rang}.
 $$
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-3 (二元三角标准正交基)
 
 令 $L^2([0,2\pi]\times[0,2\pi])$ 上的内积为
 
 $$
-\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\bar{g(x,y)}\fr{\rm{d}x\rm{d}y}{4\pi^2}.
+\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\bar{g(x,y)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
 $$
 
-证明: $\{e^{imx}e^{iny}:m,n\in\bb{Z}\}$ 构成 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
+证明: $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 构成 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
 
 ### 解答 1.3-3
 
-先证标准正交性. 对任意 $m,n,m',n'\in\bb{Z}$, 被积函数在乘积测度下绝对可积, 由 Fubini 定理,
+先证标准正交性. 对任意 $m,n,m',n'\in\mathbb{Z}$, 被积函数在乘积测度下绝对可积, 由 Fubini 定理,
 
 $$
-\lang{}e^{imx}e^{iny},e^{im'x}e^{in'y}\rang=\fr{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i(m-m')x}e^{i(n-n')y}\,\rm{d}x\rm{d}y=(\fr{1}{2\pi}\int_0^{2\pi}e^{i(m-m')x}\,\rm{d}x)(\fr{1}{2\pi}\int_0^{2\pi}e^{i(n-n')y}\,\rm{d}y).
+\lang{}e^{imx}e^{iny},e^{im'x}e^{in'y}\rang=\frac{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i(m-m')x}e^{i(n-n')y}\,\mathrm{d}x\mathrm{d}y=(\frac{1}{2\pi}\int_0^{2\pi}e^{i(m-m')x}\,\mathrm{d}x)(\frac{1}{2\pi}\int_0^{2\pi}e^{i(n-n')y}\,\mathrm{d}y).
 $$
 
-由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{ikx}\}_{k\in\bb{Z}}$ 是 $L^2[0,2\pi]$ 的标准正交系, 即 $\fr{1}{2\pi}\int_0^{2\pi}e^{ikx}\,\rm{d}x=\delta_{k0}$. 故上式 $=\delta_{mm'}\delta_{nn'}$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{e^{imx}e^{iny}:m,n\in\bb{Z}\}$ 是 $L^2([0,2\pi]\times[0,2\pi])$ 的标准正交系.
+由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{ikx}\}_{k\in\mathbb{Z}}$ 是 $L^2[0,2\pi]$ 的标准正交系, 即 $\frac{1}{2\pi}\int_0^{2\pi}e^{ikx}\,\mathrm{d}x=\delta_{k0}$. 故上式 $=\delta_{mm'}\delta_{nn'}$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 是 $L^2([0,2\pi]\times[0,2\pi])$ 的标准正交系.
 
-再证完全性. 设 $f\in{}L^2([0,2\pi]\times[0,2\pi])$ 且 $f\perp{}e^{imx}e^{iny}$ 对一切 $m,n\in\bb{Z}$ 成立. 由 Fubini 定理,
-
-$$
-0=\lang{}f,e^{imx}e^{iny}\rang=\fr{1}{2\pi}\int_0^{2\pi}(\fr{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\rm{d}x)e^{-iny}\,\rm{d}y.
-$$
-
-记 $c_m(y)=\fr{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\rm{d}x$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\lv{}c_m(y)\rv^2\le\fr{1}{2\pi}\int_0^{2\pi}\lv{}f(x,y)\rv^2\,\rm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
+再证完全性. 设 $f\in{}L^2([0,2\pi]\times[0,2\pi])$ 且 $f\perp{}e^{imx}e^{iny}$ 对一切 $m,n\in\mathbb{Z}$ 成立. 由 Fubini 定理,
 
 $$
-\int_0^{2\pi}\lv{}c_m(y)\rv^2\,\rm{d}y\le\fr{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lv{}f(x,y)\rv^2\,\rm{d}x\rm{d}y<\infty,
+0=\lang{}f,e^{imx}e^{iny}\rang=\frac{1}{2\pi}\int_0^{2\pi}(\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x)e^{-iny}\,\mathrm{d}y.
+$$
+
+记 $c_m(y)=\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\lvert{}c_m(y)\rvert^2\le\frac{1}{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,\mathrm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
+
+$$
+\int_0^{2\pi}\lvert{}c_m(y)\rvert^2\,\mathrm{d}y\le\frac{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,\mathrm{d}x\mathrm{d}y<\infty,
 $$
 
 故 $c_m\in{}L^2[0,2\pi]$. 而上面的等式说明 $c_m\perp{}e^{iny}$ 于 $L^2[0,2\pi]$ 对一切 $n$ 成立. 由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{iny}\}$ 是 $L^2[0,2\pi]$ 的标准正交基, 由**定理 1.3.2 (标准正交基的等价条件)** (iii), 它完全, 故 $c_m=0$ 几乎处处成立. 此对每个 $m$ 成立. 再由**例 1.3.7 ($e^{inx}$ 构成标准正交基)** 在 $x$ 变量上的完全性 (即**定理 1.3.2 (标准正交基的等价条件)** (iii)), 对几乎处处每个 $y$, $f(\cdot,y)$ 的所有 Fourier 系数为零蕴含 $f(\cdot,y)=0$ 几乎处处于 $x$, 即 $f=0$ 几乎处处于 $[0,2\pi]\times[0,2\pi]$. 故该标准正交系完全, 由**定理 1.3.2 (标准正交基的等价条件)** 它是 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-5 (Legendre 多项式构成标准正交基)
 
-在 $L^2[-1,1]$ 中, 函数列 $g_k(x)=x^k$ ($k=0,1,2,\cd$) 是线性无关的. Legendre 多项式 $P_0(x)=1$, $P_n(x)=\fr{1}{2^nn!}\fr{\rm{d}^n}{\rm{d}x^n}(x^2-1)^n$ ($n=1,2,\cd$) 是 $L^2[-1,1]$ 中的正交多项式系. 证明: 单位化后 $h_0(x)=\fr{1}{\sqrt2}$, $h_n(x)=\fr{1}{2^nn!}\sqrt{\fr{2n+1}{2}}\fr{\rm{d}^n}{\rm{d}x^n}(x^2-1)^n$ 是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系, 且是一组标准正交基.
+在 $L^2[-1,1]$ 中, 函数列 $g_k(x)=x^k$ ($k=0,1,2,\cdots$) 是线性无关的. Legendre 多项式 $P_0(x)=1$, $P_n(x)=\frac{1}{2^nn!}\frac{\mathrm{d}^n}{\mathrm{d}x^n}(x^2-1)^n$ ($n=1,2,\cdots$) 是 $L^2[-1,1]$ 中的正交多项式系. 证明: 单位化后 $h_0(x)=\frac{1}{\sqrt2}$, $h_n(x)=\frac{1}{2^nn!}\sqrt{\frac{2n+1}{2}}\frac{\mathrm{d}^n}{\mathrm{d}x^n}(x^2-1)^n$ 是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系, 且是一组标准正交基.
 
 ### 解答 1.3-5
 
-(i) Legendre 多项式 $P_n$ 是 $L^2[-1,1]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\lang{}h_i,h_j\rang=0$, 且 $\lV{}h_i\rV=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{h_n:n=0,1,\cd,N\}$ 是 $L^2[-1,1]$ 中的标准正交系.
+(i) Legendre 多项式 $P_n$ 是 $L^2[-1,1]$ 中的正交多项式系, 而单位化后的 $h_n$ 正是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系. 故对 $i\neq{}j$, $\lang{}h_i,h_j\rang=0$, 且 $\lVert{}h_i\rVert=1$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{h_n:n=0,1,\cdots,N\}$ 是 $L^2[-1,1]$ 中的标准正交系.
 
-$\bq$
+$\blacksquare$
 
-(ii) $h_n$ 是 $n$ 次多项式. 由 Gram-Schmidt 过程不改变张成空间, $\op{span}\{h_0,\cd,h_N\}=\op{span}\{g_0,\cd,g_N\}=\op{span}\{1,x,\cd,x^N\}$. 令 $N\to\infty$ 得
+(ii) $h_n$ 是 $n$ 次多项式. 由 Gram-Schmidt 过程不改变张成空间, $\operatorname{span}\{h_0,\cdots,h_N\}=\operatorname{span}\{g_0,\cdots,g_N\}=\operatorname{span}\{1,x,\cdots,x^N\}$. 令 $N\to\infty$ 得
 
 $$
-\bar{\op{span}\{h_n:n=0,1,\cd\}}=\bar{\op{span}\{1,x,x^2,\cd\}}=\bar{P},
+\bar{\operatorname{span}\{h_n:n=0,1,\cdots\}}=\bar{\operatorname{span}\{1,x,x^2,\cdots\}}=\bar{P},
 $$
 
-其中 $P$ 是多项式全体. 由**例 1.4.6 ($L^p$ 中的稠密子集)**, 多项式全体 $P$ 在 $L^2[-1,1]$ 中稠密, 故 $\bar{\op{span}\{h_n\}}=L^2[-1,1]$. 由**定理 1.3.2 (标准正交基的等价条件)** (ii), $\{h_n:n=0,1,\cd\}$ 是 $L^2[-1,1]$ 的一组标准正交基.
+其中 $P$ 是多项式全体. 由**例 1.4.6 ($L^p$ 中的稠密子集)**, 多项式全体 $P$ 在 $L^2[-1,1]$ 中稠密, 故 $\bar{\operatorname{span}\{h_n\}}=L^2[-1,1]$. 由**定理 1.3.2 (标准正交基的等价条件)** (ii), $\{h_n:n=0,1,\cdots\}$ 是 $L^2[-1,1]$ 的一组标准正交基.
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-7 (带权 $L^2$ 空间是 Hilbert 空间)
 
-设 $\omega(t)$ 是 $\bb{R}$ 上 Lebesgue 可积的非负函数. 令
+设 $\omega(t)$ 是 $\mathbb{R}$ 上 Lebesgue 可积的非负函数. 令
 
 $$
-H=\{f\;\text{是}\;\bb{R}\;\text{上~Lebesgue~可测函数:}\int_{\bb{R}}\lv{}f(t)\rv^2\omega(t)\,\rm{d}t<\infty\}.
+H=\{f\;\text{是}\;\mathbb{R}\;\text{上~Lebesgue~可测函数:}\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\omega(t)\,\mathrm{d}t<\infty\}.
 $$
 
 证明: $H$ 按通常函数的线性运算以及内积
 
 $$
-\lang{}f,g\rang=\int_{\bb{R}}f(t)\bar{g(t)}\omega(t)\,\rm{d}t,\quad\forall{}f,g\in{}H
+\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\omega(t)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
 $$
 
 成为 Hilbert 空间.
@@ -368,49 +368,49 @@ $$
 
 以下按几乎处处相等的等价类讨论.
 
-先验证 $H$ 是线性空间. 对 $f,g\in{}H$ 与 $\alpha,\beta\in\bb{K}$, 由平方展开估计 $(\lv{}a\rv+\lv{}b\rv)^2\le2\lv{}a\rv^2+2\lv{}b\rv^2$,
+先验证 $H$ 是线性空间. 对 $f,g\in{}H$ 与 $\alpha,\beta\in\mathbb{K}$, 由平方展开估计 $(\lvert{}a\rvert+\lvert{}b\rvert)^2\le2\lvert{}a\rvert^2+2\lvert{}b\rvert^2$,
 
 $$
-\lv\alpha{}f+\beta{}g\rv^2\omega\le2\lv\alpha\rv^2\lv{}f\rv^2\omega+2\lv\beta\rv^2\lv{}g\rv^2\omega\in{}L^1(\bb{R}),
+\lvert\alpha{}f+\beta{}g\rvert^2\omega\le2\lvert\alpha\rvert^2\lvert{}f\rvert^2\omega+2\lvert\beta\rvert^2\lvert{}g\rvert^2\omega\in{}L^1(\mathbb{R}),
 $$
 
-故 $\int_{\bb{R}}\lv\alpha{}f+\beta{}g\rv^2\omega\,\rm{d}t<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
+故 $\int_{\mathbb{R}}\lvert\alpha{}f+\beta{}g\rvert^2\omega\,\mathrm{d}t<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
 
 内积的三条公理由**定义 1.2.3 (内积空间)** 逐条验证. (i) 共轭对称性:
 
 $$
-\lang{}f,g\rang=\int_{\bb{R}}f\bar{g}\,\omega=\bar{\int_{\bb{R}}g\bar{f}\,\omega}=\bar{\lang{}g,f\rang}.
+\lang{}f,g\rang=\int_{\mathbb{R}}f\bar{g}\,\omega=\bar{\int_{\mathbb{R}}g\bar{f}\,\omega}=\bar{\lang{}g,f\rang}.
 $$
 
-$\bq$
+$\blacksquare$
 
-(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\bb{R}}\lv{}f\rv^2\omega\,\rm{d}t\ge0$, 且
+(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t\ge0$, 且
 
 $$
-\lang{}f,f\rang=0\Leftrightarrow\int_{\bb{R}}\lv{}f\rv^2\omega\,\rm{d}t=0\Leftrightarrow\lv{}f\rv^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
+\lang{}f,f\rang=0\Leftrightarrow\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t=0\Leftrightarrow\lvert{}f\rvert^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
 $$
 
 其中倒数第二个等价用 Lebesgue 积分的性质. 故 $\lang\cdot,\cdot\rang$ 是 $H$ 上的内积.
 
-最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\lV{}f_n-f_m\rV_H^2=\int_{\bb{R}}\lv{}f_n-f_m\rv^2\omega\,\rm{d}t\to0$. 定义映射 $T:H\to{}L^2(\bb{R})$, $Tf=f\sqrt{\omega}$. 则
+最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\lVert{}f_n-f_m\rVert_H^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,\mathrm{d}t\to0$. 定义映射 $T:H\to{}L^2(\mathbb{R})$, $Tf=f\sqrt{\omega}$. 则
 
 $$
-\lV{}Tf_n-Tf_m\rV_{L^2}^2=\int_{\bb{R}}\lv{}f_n-f_m\rv^2\omega\,\rm{d}t=\lV{}f_n-f_m\rV_H^2\to0,
+\lVert{}Tf_n-Tf_m\rVert_{L^2}^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,\mathrm{d}t=\lVert{}f_n-f_m\rVert_H^2\to0,
 $$
 
-故 $\{Tf_n\}$ 是 $L^2(\bb{R})$ 中的基本点列. 由**例 1.2.8 ($L^p(E)$ 是 Banach 空间)**, $L^2(\bb{R})$ 完备, 故存在 $g\in{}L^2(\bb{R})$ 使 $\lV{}Tf_n-g\rV_{L^2}\to0$. 令
+故 $\{Tf_n\}$ 是 $L^2(\mathbb{R})$ 中的基本点列. 由**例 1.2.8 ($L^p(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故存在 $g\in{}L^2(\mathbb{R})$ 使 $\lVert{}Tf_n-g\rVert_{L^2}\to0$. 令
 
 $$
 f(t)=\begin{cases}g(t)/\sqrt{\omega(t)},&\omega(t)>0,\\0,&\omega(t)=0.\end{cases}
 $$
 
-则 $f$ 可测, 且 $\int_{\bb{R}}\lv{}f\rv^2\omega\,\rm{d}t=\int_{\bb{R}}\lv{}g\rv^2\,\rm{d}t<\infty$, 故 $f\in{}H$. 又 $\lV{}f_n-f\rV_H=\lV{}Tf_n-g\rV_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
+则 $f$ 可测, 且 $\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t=\int_{\mathbb{R}}\lvert{}g\rvert^2\,\mathrm{d}t<\infty$, 故 $f\in{}H$. 又 $\lVert{}f_n-f\rVert_H=\lVert{}Tf_n-g\rVert_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-8 (标准正交系重排后 Fourier 级数极限不变)
 
-设 $\mathfrak{F}=\{e_1,e_2,\cd,e_n,\cd\}$ 是 Hilbert 空间 $(H,\lang\cdot,\cdot\rang)$ 的一组标准正交系, 将 $\mathfrak{F}$ 重排成另一个序列 $\{e_1',e_2',\cd,e_n',\cd\}$. 证明: 对于 $x\in{}H$,
+设 $\mathfrak{F}=\{e_1,e_2,\cdots,e_n,\cdots\}$ 是 Hilbert 空间 $(H,\lang\cdot,\cdot\rang)$ 的一组标准正交系, 将 $\mathfrak{F}$ 重排成另一个序列 $\{e_1',e_2',\cdots,e_n',\cdots\}$. 证明: 对于 $x\in{}H$,
 
 $$
 \lim_{n\to\infty}\sum_{k=1}^n\lang{}x,e_k\rang{}e_k=\lim_{n\to\infty}\sum_{k=1}^n\lang{}x,e_k'\rang{}e_k'.
@@ -420,10 +420,10 @@ $$
 
 记 $S_n=\sum_{k=1}^n\lang{}x,e_k\rang{}e_k$, $S_n'=\sum_{k=1}^n\lang{}x,e_k'\rang{}e_k'$.
 
-先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}\lv\lang{}x,e_k\rang\rv^2\le\lV{}x\rV^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
+先证两个极限都存在. 由**定理 1.3.1 (Bessel 不等式)**, $\sum_{k=1}^{\infty}\lvert\lang{}x,e_k\rang\rvert^2\le\lVert{}x\rVert^2<\infty$. 对 $m<{}n$, 由标准正交性 (**定义 1.3.1 (正交系与标准正交系)**) 与**定理 1.2.2 (勾股定理, Pythagoras 定理)**,
 
 $$
-\lV{}S_n-S_m\rV^2=\lV\sum_{k=m+1}^n\lang{}x,e_k\rang{}e_k\rV^2=\sum_{k=m+1}^n\lv\lang{}x,e_k\rang\rv^2\to0\quad(m,n\to\infty).
+\lVert{}S_n-S_m\rVert^2=\lVert\sum_{k=m+1}^n\lang{}x,e_k\rang{}e_k\rVert^2=\sum_{k=m+1}^n\lvert\lang{}x,e_k\rang\rvert^2\to0\quad(m,n\to\infty).
 $$
 
 故 $\{S_n\}$ 是 $H$ 中的基本点列. 由 Hilbert 空间的定义 ($H$ 完备), $S_n$ 收敛, 记 $S=\lim_{n\to\infty}S_n$; 同理 $S_n'$ 收敛, 记 $S'=\lim_{n\to\infty}S_n'$.
@@ -440,56 +440,56 @@ $$
 \lang{}S',e_j\rang=\lim_{n\to\infty}\sum_{k=1}^n\lang{}x,e_k'\rang\lang{}e_k',e_j\rang=\lang{}x,e_j\rang.
 $$
 
-两式相减得 $\lang{}S-S',e_j\rang=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\lang{}S-S',z\rang=0$ 对一切 $z\in\bar{\op{span}\{e_k\}}$ 成立. 而每个 $S_n\in\op{span}\{e_k\}$, 故 $S\in\bar{\op{span}\{e_k\}}$; 同理 $S'\in\bar{\op{span}\{e_k\}}$. 于是 $S-S'\in\bar{\op{span}\{e_k\}}$, 特别地 $\lang{}S-S',S-S'\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
+两式相减得 $\lang{}S-S',e_j\rang=0$ 对一切 $j$ 成立. 由**引理 1.2.4 (内积的连续性)**, $\lang{}S-S',z\rang=0$ 对一切 $z\in\bar{\operatorname{span}\{e_k\}}$ 成立. 而每个 $S_n\in\operatorname{span}\{e_k\}$, 故 $S\in\bar{\operatorname{span}\{e_k\}}$; 同理 $S'\in\bar{\operatorname{span}\{e_k\}}$. 于是 $S-S'\in\bar{\operatorname{span}\{e_k\}}$, 特别地 $\lang{}S-S',S-S'\rang=0$. 由**定义 1.2.3 (内积空间)** (iii) 的正定性, $S-S'=0$, 即 $S=S'$.
 
-$\bq$
+$\blacksquare$
 
 ## 1.3-10 (完全但不完备的标准正交系)
 
-令 $f_0=1+\sum_{n=1}^{\infty}\fr{1}{n}(\cos{}nx+\sin{}nx)$. 设 $H$ 是 $L^2[0,2\pi]$ 中由
+令 $f_0=1+\sum_{n=1}^{\infty}\frac{1}{n}(\cos{}nx+\sin{}nx)$. 设 $H$ 是 $L^2[0,2\pi]$ 中由
 
 $$
-\{f_0,\cos{}x,\sin{}x,\cd,\cos{}nx,\sin{}nx,\cd\}
+\{f_0,\cos{}x,\sin{}x,\cdots,\cos{}nx,\sin{}nx,\cdots\}
 $$
 
 张成的线性子空间. 给出 $H$ 中的一组完全标准正交系, 但不是完备的.
 
 ### 解答 1.3-10
 
-取 $\cal{E}=\{\sqrt2\cos{}nx,\sqrt2\sin{}nx:n=1,2,\cd\}$.
+取 $\mathcal{E}=\{\sqrt2\cos{}nx,\sqrt2\sin{}nx:n=1,2,\cdots\}$.
 
-先证 $\cal{E}$ 是 $H$ 中的标准正交系. 由**例 1.3.3 (三角多项式标准正交系)**, $\{1,\sqrt2\cos{}nx,\sqrt2\sin{}nx:n\ge1\}$ 是 $L^2[0,2\pi]$ 的标准正交系. 由**定义 1.3.1 (正交系与标准正交系)**, 标准正交系的子集仍是标准正交系, 故 $\cal{E}$ 是 $L^2[0,2\pi]$ 的标准正交系. 又 $\sqrt2\cos{}nx,\sqrt2\sin{}nx\in{}H$ (因为 $\cos{}nx,\sin{}nx\in{}H$ 且 $H$ 是线性子空间), 故 $\cal{E}$ 是 $H$ 中的标准正交系.
+先证 $\mathcal{E}$ 是 $H$ 中的标准正交系. 由**例 1.3.3 (三角多项式标准正交系)**, $\{1,\sqrt2\cos{}nx,\sqrt2\sin{}nx:n\ge1\}$ 是 $L^2[0,2\pi]$ 的标准正交系. 由**定义 1.3.1 (正交系与标准正交系)**, 标准正交系的子集仍是标准正交系, 故 $\mathcal{E}$ 是 $L^2[0,2\pi]$ 的标准正交系. 又 $\sqrt2\cos{}nx,\sqrt2\sin{}nx\in{}H$ (因为 $\cos{}nx,\sin{}nx\in{}H$ 且 $H$ 是线性子空间), 故 $\mathcal{E}$ 是 $H$ 中的标准正交系.
 
-再证 $\cal{E}$ 在 $H$ 中完全. 设 $x\in{}H$ 且 $x\perp\cal{E}$. 由 $H=\op{span}\{f_0,\cos{}nx,\sin{}nx:n\ge1\}$ 是有限线性组合全体, 存在 $c_0\in\bb{K}$ 与有限个 $c_k,d_k$ 使
+再证 $\mathcal{E}$ 在 $H$ 中完全. 设 $x\in{}H$ 且 $x\perp\mathcal{E}$. 由 $H=\operatorname{span}\{f_0,\cos{}nx,\sin{}nx:n\ge1\}$ 是有限线性组合全体, 存在 $c_0\in\mathbb{K}$ 与有限个 $c_k,d_k$ 使
 
 $$
 x=c_0f_0+\sum_{k=1}^{N}(c_k\cos{}kx+d_k\sin{}kx).
 $$
 
-对 $k\ge1$, 由 $x\perp\cal{E}$ 与 $\cal{E}$ 中元素分别与 $\cos{}kx,\sin{}kx$ 只相差常数倍, 故 $x\perp\cos{}kx$ 且 $x\perp\sin{}kx$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\lang\cos{}kx,\cos{}kx\rang=\fr12$, 且 $f_0$ 展开式中 $\cos{}kx$ 的系数为 $\fr{1}{k}$, 故 $\lang{}f_0,\cos{}kx\rang=\fr{1}{k}\cdot\fr{1}{2}=\fr{1}{2k}$. 于是
+对 $k\ge1$, 由 $x\perp\mathcal{E}$ 与 $\mathcal{E}$ 中元素分别与 $\cos{}kx,\sin{}kx$ 只相差常数倍, 故 $x\perp\cos{}kx$ 且 $x\perp\sin{}kx$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\lang\cos{}kx,\cos{}kx\rang=\frac12$, 且 $f_0$ 展开式中 $\cos{}kx$ 的系数为 $\frac{1}{k}$, 故 $\lang{}f_0,\cos{}kx\rang=\frac{1}{k}\cdot\frac{1}{2}=\frac{1}{2k}$. 于是
 
 $$
-0=\lang{}x,\cos{}kx\rang=c_0\lang{}f_0,\cos{}kx\rang+c_k\lang\cos{}kx,\cos{}kx\rang=\fr{c_0}{2k}+\fr{c_k}{2},
+0=\lang{}x,\cos{}kx\rang=c_0\lang{}f_0,\cos{}kx\rang+c_k\lang\cos{}kx,\cos{}kx\rang=\frac{c_0}{2k}+\frac{c_k}{2},
 $$
 
-即 $c_k=-\fr{c_0}{k}$. 同理, $0=\lang{}x,\sin{}kx\rang$ 给出 $d_k=-\fr{c_0}{k}$. 由于 $x$ 是有限线性组合, 当 $k>N$ 时 $c_k=d_k=0$, 代入 $c_k=-c_0/k$ 得 $c_0=0$, 从而一切 $c_k=d_k=0$, 即 $x=0$. 由**定理 1.3.2 (标准正交基的等价条件)** (iii), $\cal{E}$ 在 $H$ 中完全.
+即 $c_k=-\frac{c_0}{k}$. 同理, $0=\lang{}x,\sin{}kx\rang$ 给出 $d_k=-\frac{c_0}{k}$. 由于 $x$ 是有限线性组合, 当 $k>N$ 时 $c_k=d_k=0$, 代入 $c_k=-c_0/k$ 得 $c_0=0$, 从而一切 $c_k=d_k=0$, 即 $x=0$. 由**定理 1.3.2 (标准正交基的等价条件)** (iii), $\mathcal{E}$ 在 $H$ 中完全.
 
-最后证 $\cal{E}$ 不完备. 取 $x=f_0\in{}H$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\lang1,1\rang=1$, $\lang\cos{}nx,\cos{}nx\rang=\lang\sin{}nx,\sin{}nx\rang=\fr12$, 且不同项互相正交, 故
-
-$$
-\lV{}f_0\rV^2=\lang1,1\rang+\sum_{n=1}^{\infty}\fr{1}{n^2}(\lang\cos{}nx,\cos{}nx\rang+\lang\sin{}nx,\sin{}nx\rang)=1+\sum_{n=1}^{\infty}\fr{1}{n^2}.
-$$
-
-由巴塞尔问题, $\sum_{n=1}^{\infty}\fr{1}{n^2}=\fr{\pi^2}{6}$, 故 $\lV{}f_0\rV^2=1+\fr{\pi^2}{6}$. 另一方面, $\lang{}f_0,\sqrt2\cos{}nx\rang=\fr{1}{n}\lang\cos{}nx,\sqrt2\cos{}nx\rang=\fr{\sqrt2}{2n}=\fr{1}{\sqrt2\,n}$, 同理 $\lang{}f_0,\sqrt2\sin{}nx\rang=\fr{1}{\sqrt2\,n}$, 故
+最后证 $\mathcal{E}$ 不完备. 取 $x=f_0\in{}H$. 由**例 1.3.3 (三角多项式标准正交系)** 计算得 $\lang1,1\rang=1$, $\lang\cos{}nx,\cos{}nx\rang=\lang\sin{}nx,\sin{}nx\rang=\frac12$, 且不同项互相正交, 故
 
 $$
-\sum_{e\in\cal{E}}\lv\lang{}f_0,e\rang\rv^2=\sum_{n=1}^{\infty}(\fr{1}{2n^2}+\fr{1}{2n^2})=\sum_{n=1}^{\infty}\fr{1}{n^2}=\fr{\pi^2}{6}<1+\fr{\pi^2}{6}=\lV{}f_0\rV^2.
+\lVert{}f_0\rVert^2=\lang1,1\rang+\sum_{n=1}^{\infty}\frac{1}{n^2}(\lang\cos{}nx,\cos{}nx\rang+\lang\sin{}nx,\sin{}nx\rang)=1+\sum_{n=1}^{\infty}\frac{1}{n^2}.
 $$
 
-即 Parseval 等式不成立. 由**定理 1.3.2 (标准正交基的等价条件)** (iv), $\cal{E}$ 不完备.
+由巴塞尔问题, $\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$, 故 $\lVert{}f_0\rVert^2=1+\frac{\pi^2}{6}$. 另一方面, $\lang{}f_0,\sqrt2\cos{}nx\rang=\frac{1}{n}\lang\cos{}nx,\sqrt2\cos{}nx\rang=\frac{\sqrt2}{2n}=\frac{1}{\sqrt2\,n}$, 同理 $\lang{}f_0,\sqrt2\sin{}nx\rang=\frac{1}{\sqrt2\,n}$, 故
 
-综上, $\cal{E}=\{\sqrt2\cos{}nx,\sqrt2\sin{}nx:n=1,2,\cd\}$ 是 $H$ 中的一组完全但不完备的标准正交系.
+$$
+\sum_{e\in\mathcal{E}}\lvert\lang{}f_0,e\rang\rvert^2=\sum_{n=1}^{\infty}(\frac{1}{2n^2}+\frac{1}{2n^2})=\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}<1+\frac{\pi^2}{6}=\lVert{}f_0\rVert^2.
+$$
 
-$\bq$
+即 Parseval 等式不成立. 由**定理 1.3.2 (标准正交基的等价条件)** (iv), $\mathcal{E}$ 不完备.
+
+综上, $\mathcal{E}=\{\sqrt2\cos{}nx,\sqrt2\sin{}nx:n=1,2,\cdots\}$ 是 $H$ 中的一组完全但不完备的标准正交系.
+
+$\blacksquare$
 
 > 由于 $H$ 是张成的线性子空间, 不是闭包, 因此并不是 Hilbert 空间, 这样完全与完备就不强捆绑了, 本题目就是一个反例. 实际上, 我们构造的这个反例, 其不完备很好理解, 因为相较于标准的正交基缺少了 $1$, 因此分解 $f_0$ 必然能得出 Parseval 等式不成立; 而其符合完全性的原因是, 题目中的 $H$ 中, 我们拿不出一个完全 "干净" 的 $1$, 即不带附加项的 $1$, 这就导致了很大的 $k$ 对应的 $c_k=0$ 连坐了 $c_0=0$, 进而全为 $0$. 反观正规的 Hilbert 空间中, 若完备性不满足, 则完全性也不满足, 因为此时的 $1\ne0$ 便是反例.
