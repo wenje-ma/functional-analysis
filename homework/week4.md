@@ -464,13 +464,13 @@ $\blacksquare$
 
 ### 解答 1.4-13
 
-先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\mathrm{span}\{e_n\}}=H$. 令
+先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\operatorname{span}\{e_n\}}=H$. 令
 
 $$
 D=\{\sum_{k=1}^m(a_k+ib_k)e_k:m\ge1,a_k,b_k\in\mathbb{Q}\}.
 $$
 
-因 $\mathbb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\varepsilon>0$, 由 $\mathrm{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lVert{}x-y\rVert<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+ib_k$ ($a_k,b_k\in\mathbb{Q}$) 使 $\lvert{}c_k-c'_k\rvert$ 充分小, 从而
+因 $\mathbb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\varepsilon>0$, 由 $\operatorname{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lVert{}x-y\rVert<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+ib_k$ ($a_k,b_k\in\mathbb{Q}$) 使 $\lvert{}c_k-c'_k\rvert$ 充分小, 从而
 
 $$
 \lVert{}y-\sum_{k=1}^mc'_ke_k\rVert=\lVert\sum_{k=1}^m(c_k-c'_k)e_k\rVert\le\sum_{k=1}^m\lvert{}c_k-c'_k\rvert<\frac{\varepsilon}{2},

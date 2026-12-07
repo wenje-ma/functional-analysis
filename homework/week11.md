@@ -26,11 +26,11 @@
 
 > **引理 3.2.4 (闭算子的序列刻画)**
 > 
-> 设 $X,Y$ 是两个度量空间, $T$ 是 $\mathrm{D}(T)\subset{}X$ 到 $Y$ 中的算子. 那么 $T$ 是闭算子当且仅当对任何点列 $\{x_n\}\subset\mathrm{D}(T)$, 当 $x_n\to{}x_0$, $y_n=Tx_n\to{}y_0$ 时, 有 $x_0\in\mathrm{D}(T)$ 且 $Tx_0=y_0$.
+> 设 $X,Y$ 是两个度量空间, $T$ 是 $\operatorname{D}(T)\subset{}X$ 到 $Y$ 中的算子. 那么 $T$ 是闭算子当且仅当对任何点列 $\{x_n\}\subset\operatorname{D}(T)$, 当 $x_n\to{}x_0$, $y_n=Tx_n\to{}y_0$ 时, 有 $x_0\in\operatorname{D}(T)$ 且 $Tx_0=y_0$.
 
 > **定理 3.2.5 (闭图像定理)**
 > 
-> 设 $X,Y$ 是两个 Banach 空间, $T$ 是 $\mathrm{D}(T)\subset{}X$ 到 $Y$ 的闭线性算子. 如果 $\mathrm{D}(T)$ 是 $X$ 中的闭线性子空间, 那么 $T$ 是连续的.
+> 设 $X,Y$ 是两个 Banach 空间, $T$ 是 $\operatorname{D}(T)\subset{}X$ 到 $Y$ 的闭线性算子. 如果 $\operatorname{D}(T)$ 是 $X$ 中的闭线性子空间, 那么 $T$ 是连续的.
 
 > **定理 3.2.6 (共鸣定理)**
 > 
