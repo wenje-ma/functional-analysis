@@ -72,7 +72,7 @@
 
 > **例 2.1.6 (Fourier 变换)**
 > 
-> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\hat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\piitx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\hat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\pi{}itx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
 > **例 2.1.8 (有限维赋范空间上的线性算子连续)**
 > 
@@ -305,22 +305,22 @@ $$
 其中 $K(s,t)$ 是 $[a,b]\times[a,b]$ 上二元连续函数. 证明
 
 $$
-\lVert{}T\rVert=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvertdt.
+\lVert{}T\rVert=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvert{}dt.
 $$
 
 ### 解答 2.1-5
 
-记 $M=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvertdt$. 上界. 对任意 $\varphi\in{}C[a,b]$ 与 $s\in[a,b]$,
+记 $M=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvert{}dt$. 上界. 对任意 $\varphi\in{}C[a,b]$ 与 $s\in[a,b]$,
 
 $$
-\lvert(T\varphi)(s)\rvert\le\int_a^b\lvert{}K(s,t)\rvert\lvert\varphi(t)\rvertdt\le\lVert\varphi\rVert\int_a^b\lvert{}K(s,t)\rvertdt\le{}M\lVert\varphi\rVert,
+\lvert(T\varphi)(s)\rvert\le\int_a^b\lvert{}K(s,t)\rvert\lvert\varphi(t)\rvert{}dt\le\lVert\varphi\rVert\int_a^b\lvert{}K(s,t)\rvert{}dt\le{}M\lVert\varphi\rVert,
 $$
 
 对 $s$ 取最大值得 $\lVert{}T\varphi\rVert\le{}M\lVert\varphi\rVert$, 故 $\lVert{}T\rVert\le{}M$.
 
 $\blacksquare$
 
-下界. 取 $s_0\in[a,b]$ 使 $\int_a^b\lvert{}K(s_0,t)\rvertdt=M$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=1$), 存在 $g_n\in{}C_c^\infty(\mathbb{R})$ 使
+下界. 取 $s_0\in[a,b]$ 使 $\int_a^b\lvert{}K(s_0,t)\rvert{}dt=M$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=1$), 存在 $g_n\in{}C_c^\infty(\mathbb{R})$ 使
 
 $$
 g_n\to\chi_{[a,b]}(t)\operatorname{sign}(K(s_0,t))\quad\text{于~}L^1(\mathbb{R}).
@@ -331,7 +331,7 @@ $$
 由于被积函数被可积函数 $\lvert{}K(s_0,t)\rvert$ 控制, 由控制收敛定理,
 
 $$
-(T\varphi_n)(s_0)=\int_a^bK(s_0,t)\varphi_n(t)dt\to\int_a^b\lvert{}K(s_0,t)\rvertdt=M,\quad{}n\to\infty.
+(T\varphi_n)(s_0)=\int_a^bK(s_0,t)\varphi_n(t)dt\to\int_a^b\lvert{}K(s_0,t)\rvert{}dt=M,\quad{}n\to\infty.
 $$
 
 由**定义 2.1.2 (算子范数)**
@@ -404,7 +404,7 @@ $\blacksquare$
 
 ## 2.1-8 (阶梯函数的 Fourier 变换与 $L^{2}$ 上的等距延拓)
 
-令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\hat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\piitx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $T:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\hat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\pi{}itx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $T:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
 (i) 证明: 存在有界线性算子 $T:L^2(\mathbb{R})\to{}L^2(\mathbb{R})$, 使得 $T$ 是等距的: 即 $\lVert{}Tf\rVert=\lVert{}f\rVert$, 且对于 $f\in{}A$ 有 $T(f)=\hat{f}$.
 
@@ -415,7 +415,7 @@ $\blacksquare$
 (i) $f\mapsto\hat{f}$ 在 $A$ 上线性且保范. 线性由积分对 $f$ 的线性性得到. 因 $A$ 中每个函数是有限个区间指示函数的线性组合, 因此保范性只需对 $f=\chi_{[\alpha,\beta]}$ 验证. 对 $t\neq0$,
 
 $$
-\hat{f}(t)=\int_\alpha^\betae^{-2\piitx}\,dx=e^{-\piit(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
+\hat{f}(t)=\int_\alpha^\beta{}e^{-2\pi{}itx}\,dx=e^{-\pi{}it(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
 $$
 
 故
@@ -465,7 +465,7 @@ $\blacksquare$
 情形 $1<{}q<\infty$ (此时 $p=\frac{q}{q-1}$): 上界: 对任意 $\psi\in{}L^p[a,b]$, 由 Hölder 不等式,
 
 $$
-\lvert{}F(\psi)\rvert\le\int_a^b\lvert\psi(t)\rvert\lvert\varphi(t)\rvertdt\le\lVert\psi\rVert_p\lVert\varphi\rVert_q,
+\lvert{}F(\psi)\rvert\le\int_a^b\lvert\psi(t)\rvert\lvert\varphi(t)\rvert{}dt\le\lVert\psi\rVert_p\lVert\varphi\rVert_q,
 $$
 
 故 $\lVert{}F\rVert\le\lVert\varphi\rVert_q$.
@@ -504,7 +504,7 @@ $$
 \psi(t)=\begin{cases}\varphi(t)/\lvert\varphi(t)\rvert,&\varphi(t)\neq0,\\0,&\varphi(t)=0,\end{cases}
 $$
 
-则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\bar\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvertdt=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
+则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\bar\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvert{}dt=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
 
 $\blacksquare$
 
@@ -521,7 +521,7 @@ $$
 则 $\lVert\psi\rVert_1=1$, 且
 
 $$
-F(\psi)=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert\varphi(t)\rvertdt\ge\lVert\varphi\rVert_\infty-\varepsilon,
+F(\psi)=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert\varphi(t)\rvert{}dt\ge\lVert\varphi\rVert_\infty-\varepsilon,
 $$
 
 于是 $\lVert{}F\rVert\ge\lVert\varphi\rVert_\infty-\varepsilon$; 令 $\varepsilon\to0$ 得 $\lVert{}F\rVert\ge\lVert\varphi\rVert_\infty$.

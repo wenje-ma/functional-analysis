@@ -340,10 +340,10 @@ $$
 
 故对给定 $\varepsilon>0$, 可取 $N$ 使 $\lVert{}f-f_N\rVert_p<\frac{\varepsilon}{2}$.
 
-这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\mathbb{R})$ 中逼近. 在 $[-N,N]$ 上有 $e^{-t^2}\gee^{-N^2}>0$, 故
+这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\mathbb{R})$ 中逼近. 在 $[-N,N]$ 上有 $e^{-t^2}\ge{}e^{-N^2}>0$, 故
 
 $$
-\int_{\mathbb{R}}\lvert{}f_N\rvert^pdt\lee^{N^2}\int_{\mathbb{R}}\lvert{}f_N\rvert^pe^{-t^2}dt\lee^{N^2}\int_{\mathbb{R}}\lvert{}f\rvert^pe^{-t^2}dt<\infty,
+\int_{\mathbb{R}}\lvert{}f_N\rvert^pdt\le{}e^{N^2}\int_{\mathbb{R}}\lvert{}f_N\rvert^pe^{-t^2}dt\le{}e^{N^2}\int_{\mathbb{R}}\lvert{}f\rvert^pe^{-t^2}dt<\infty,
 $$
 
 即 $f_N\in{}L^p(\mathbb{R})$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}$. 又因 $e^{-t^2}\le1$ 对一切 $t$ 成立,
@@ -517,7 +517,7 @@ $$
 最后对一般 $f\in{}L^1(\mathbb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, 阶梯函数全体在 $L^1(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在阶梯函数 $s$ 使 $\lVert{}f-s\rVert_1<\varepsilon$. 依据积分三角不等式,
 
 $$
-\lvert{}F(t)\rvert\le\int_{\mathbb{R}}\lvert{}f-s\rvertdx+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert<\varepsilon+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert.
+\lvert{}F(t)\rvert\le\int_{\mathbb{R}}\lvert{}f-s\rvert{}dx+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert<\varepsilon+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert.
 $$
 
 由上面的阶梯函数情形, 右端第二项当 $\lvert{}t\rvert\to\infty$ 时趋于 $0$, 故 $\limsup_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert\le\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert=0$, 即 $\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)e^{-i2\pi{}tx}dx=0$.
@@ -611,13 +611,13 @@ $$
 然后证 $T(H)$ 是闭子空间. 设 $(f_n,f'_n)\to(g,h)$ 于 $L^2\times{}L^2$, 即 $f_n\to{}g$, $f'_n\to{}h$ 于 $L^2(\mathbb{R})$. 对任意 $\varphi\in{}C_c^\infty(\mathbb{R})$, 因每个 $f_n$ 绝对连续, 分部积分给出
 
 $$
-\int_{\mathbb{R}}f_n\varphi'dt=-\int_{\mathbb{R}}f'_n\varphidt.
+\int_{\mathbb{R}}f_n\varphi'dt=-\int_{\mathbb{R}}f'_n\varphi{}dt.
 $$
 
-令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'dt$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphidt$. 故
+令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'dt$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphi{}dt$. 故
 
 $$
-\int_{\mathbb{R}}g\varphi'dt=-\int_{\mathbb{R}}h\varphidt,\quad\forall\varphi\in{}C_c^\infty(\mathbb{R}).
+\int_{\mathbb{R}}g\varphi'dt=-\int_{\mathbb{R}}h\varphi{}dt,\quad\forall\varphi\in{}C_c^\infty(\mathbb{R}).
 $$
 
 依据弱导数定义, $g$ 的弱导数为 $h\in{}L^2$. 依据弱导数绝对连续, $g$ 绝对连续且 $g'=h$ 几乎处处, 故 $g\in{}H$ 且 $(g,h)=T(g)\in{}T(H)$. 因此 $T(H)$ 是 $L^2\times{}L^2$ 的闭线性子空间.

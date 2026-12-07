@@ -123,7 +123,7 @@ $$
 对 $L>0$ 取 $f_L(x)=e^{ix^2}\chi_{[0,L]}(x)$, 则 $\lVert{}f_L\rVert_1=L$, 而
 
 $$
-\hat{f}_L(t)=\int_0^Le^{ix^2-2\piitx}dx=e^{-i\pi^2t^2}\int_{-\pi{}t}^{L-\pi{}t}e^{iy^2}dy.
+\hat{f}_L(t)=\int_0^Le^{ix^2-2\pi{}itx}dx=e^{-i\pi^2t^2}\int_{-\pi{}t}^{L-\pi{}t}e^{iy^2}dy.
 $$
 
 设 $a<{}b$ 为实数. 把 $[a,b]$ 分成落在 $[-1,1]$ 内的部分 (长度不超过 $2$) 与落在 $\lvert{}y\rvert\ge1$ 的部分; 在后一部分上取 $a,b$ 为该部分的端点, 则 $\lvert{}a\rvert,\lvert{}b\rvert\ge1$, 且由 $d(e^{iy^2})=2iy\,e^{iy^2}dy$ 分部积分得
@@ -324,7 +324,7 @@ $$
 
 (i) $S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)\frac{\sin((2n+1)(t-s)/2)}{\sin((t-s)/2)}dt$.
 
-(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\lVert{}S_n\rVert=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)t}{\sin{}t}\rvertdt$.
+(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\lVert{}S_n\rVert=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)t}{\sin{}t}\rvert{}dt$.
 
 (iii) $\lim_{n\to\infty}\lVert{}S_n\rVert=\infty$.
 
@@ -365,7 +365,7 @@ $\blacksquare$
 (ii) 由 (i), $S_n$ 是线性算子. 任给 $x\in{}C_{2\pi}$,
 
 $$
-\lvert{}S_nx(s)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvertdt\le\lVert{}x\rVert_\infty\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu,
+\lvert{}S_nx(s)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvert{}dt\le\lVert{}x\rVert_\infty\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du,
 $$
 
 其中末一步对 $t$ 作代换 $u=t-s$ 并用 $D_n$ 的 $2\pi$ 周期性.
@@ -374,25 +374,25 @@ $$
 反之设 $\varepsilon>0$. $D_n$ 在 $[0,2\pi]$ 上连续, 故存在连续函数 $g$, $\lvert{}g\rvert\le1$, 使
 
 $$
-\int_0^{2\pi}\lvert{}g(t)-\operatorname{sgn}{}D_n(t-s_0)\rvert\lvert{}D_n(t-s_0)\rvertdt<\varepsilon.
+\int_0^{2\pi}\lvert{}g(t)-\operatorname{sgn}{}D_n(t-s_0)\rvert\lvert{}D_n(t-s_0)\rvert{}dt<\varepsilon.
 $$
 
 由 $\lvert\operatorname{sgn}{}D_n\rvert\le1$ 得
 
 $$
-\lvert{}S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu\rvert<\varepsilon.
+\lvert{}S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du\rvert<\varepsilon.
 $$
 
 于是
 
 $$
-\lVert{}S_n\rVert\ge\lvert{}S_ng(s_0)\rvert\ge\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu-\varepsilon.
+\lVert{}S_n\rVert\ge\lvert{}S_ng(s_0)\rvert\ge\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du-\varepsilon.
 $$
 
 令 $\varepsilon\to0$ 得
 
 $$
-\lVert{}S_n\rVert=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)u}{\sin{}u}\rvertdu,
+\lVert{}S_n\rVert=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)u}{\sin{}u}\rvert{}du,
 $$
 
 最后一步作代换 $u=2v$ 并用 $D_n(2v)=\frac{\sin(2n+1)v}{\sin{}v}$.
@@ -422,7 +422,7 @@ $\blacksquare$
 (v) 对 $x\in{}L^1[0,2\pi]$,
 
 $$
-\lVert{}S_nx\rVert_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvertdt\,ds=\lVert{}x\rVert_1\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu,
+\lVert{}S_nx\rVert_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvert{}dt\,ds=\lVert{}x\rVert_1\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du,
 $$
 
 故 $S_n$ 是 $L^1[0,2\pi]$ 到自身的有界线性算子.
@@ -436,7 +436,7 @@ $$
 于是
 
 $$
-\lVert{}S_n\rVert_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\lVert{}S_nx_\varepsilon\rVert_1=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=\lVert{}S_n\rVert,
+\lVert{}S_n\rVert_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\lVert{}S_nx_\varepsilon\rVert_1=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du=\lVert{}S_n\rVert,
 $$
 
 右端由 (iii) 趋于 $\infty$.
@@ -468,7 +468,7 @@ $$
 得 $\hat{D}_n(k)=1$ ($\lvert{}k\rvert\le{}n$), 其余 Fourier 系数为零, 故 $\lVert\hat{D}_n\rVert_\infty=1$. 而由**习题 3.2-20** 的 (ii) 与 (iii),
 
 $$
-\lVert{}D_n\rVert_1=\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=2\pi\lVert{}S_n\rVert\to\infty,
+\lVert{}D_n\rVert_1=\int_0^{2\pi}\lvert{}D_n(u)\rvert{}du=2\pi\lVert{}S_n\rVert\to\infty,
 $$
 
 取 $n$ 充分大即与 $\lVert{}D_n\rVert_1\le{}C$ 矛盾. 故 $\tau$ 不是满射.
