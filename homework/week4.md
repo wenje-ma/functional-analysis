@@ -46,7 +46,7 @@
 
 > **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
-> 令 $H_n(t)=(-1)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为 Hermite 多项式, 则加权多项式族 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}\mathrm{e}^{-t^2/2}H_n(t)$ 组成 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中的完备标准正交系; 特别地, 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备.
+> 令 $H_n(t)=(-1)^ne^{t^2}\frac{d^n}{dt^n}e^{-t^2}$ 为 Hermite 多项式, 则加权多项式族 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}e^{-t^2/2}H_n(t)$ 组成 $L^2(\mathbb{R},e^{-t^2}dt)$ 中的完备标准正交系; 特别地, 多项式族关于权 $e^{-t^2}$ 正交且完备.
 
 > **定义 1.4.1 (内点, 内部与开集)**
 > 
@@ -325,31 +325,31 @@ $\blacksquare$
 对 $1\le{}p<\infty$, 定义 Banach 空间
 
 $$
-L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)=\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\lVert{}f\rVert_p=(\int_{\mathbb{R}}\lvert{}f(t)\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t)^{1/p}<\infty\}.
+L^p(\mathbb{R},e^{-t^2}dt)=\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\lVert{}f\rVert_p=(\int_{\mathbb{R}}\lvert{}f(t)\rvert^pe^{-t^2}dt)^{1/p}<\infty\}.
 $$
 
-证明: $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密. 判断多项式全体是否为稠密集 (无须证明).
+证明: $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},e^{-t^2}dt)$ 中稠密. 判断多项式全体是否为稠密集 (无须证明).
 
 ### 解答 1.4-9
 
-先把 $f$ 截断为支集有界的函数. 对 $f\in{}L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$, 令 $f_N=f\cdot\chi_{[-N,N]}$. 因 $\lvert{}f\rvert^p\mathrm{e}^{-t^2}$ 非负可积, 依据可积函数尾积分趋于零,
+先把 $f$ 截断为支集有界的函数. 对 $f\in{}L^p(\mathbb{R},e^{-t^2}dt)$, 令 $f_N=f\cdot\chi_{[-N,N]}$. 因 $\lvert{}f\rvert^pe^{-t^2}$ 非负可积, 依据可积函数尾积分趋于零,
 
 $$
-\lVert{}f-f_N\rVert_p^p=\int_{\lvert{}t\rvert>N}\lvert{}f(t)\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t\to0\quad(N\to\infty).
+\lVert{}f-f_N\rVert_p^p=\int_{\lvert{}t\rvert>N}\lvert{}f(t)\rvert^pe^{-t^2}dt\to0\quad(N\to\infty).
 $$
 
 故对给定 $\varepsilon>0$, 可取 $N$ 使 $\lVert{}f-f_N\rVert_p<\frac{\varepsilon}{2}$.
 
-这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\mathbb{R})$ 中逼近. 在 $[-N,N]$ 上有 $\mathrm{e}^{-t^2}\ge\mathrm{e}^{-N^2}>0$, 故
+这类支集有界的函数可用 $C_c^\infty$ 在普通 $L^p(\mathbb{R})$ 中逼近. 在 $[-N,N]$ 上有 $e^{-t^2}\gee^{-N^2}>0$, 故
 
 $$
-\int_{\mathbb{R}}\lvert{}f_N\rvert^p\mathrm{d}t\le\mathrm{e}^{N^2}\int_{\mathbb{R}}\lvert{}f_N\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t\le\mathrm{e}^{N^2}\int_{\mathbb{R}}\lvert{}f\rvert^p\mathrm{e}^{-t^2}\mathrm{d}t<\infty,
+\int_{\mathbb{R}}\lvert{}f_N\rvert^pdt\lee^{N^2}\int_{\mathbb{R}}\lvert{}f_N\rvert^pe^{-t^2}dt\lee^{N^2}\int_{\mathbb{R}}\lvert{}f\rvert^pe^{-t^2}dt<\infty,
 $$
 
-即 $f_N\in{}L^p(\mathbb{R})$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}$. 又因 $\mathrm{e}^{-t^2}\le1$ 对一切 $t$ 成立,
+即 $f_N\in{}L^p(\mathbb{R})$. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}$. 又因 $e^{-t^2}\le1$ 对一切 $t$ 成立,
 
 $$
-\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)}\le\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}.
+\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R},e^{-t^2}dt)}\le\lVert{}f_N-\varphi\rVert_{L^p(\mathbb{R})}<\frac{\varepsilon}{2}.
 $$
 
 最后用三角不等式合拢. 依据**定义 1.2.2 (半范数与范数)** (iii) 的三角不等式,
@@ -358,11 +358,11 @@ $$
 \lVert{}f-\varphi\rVert_p\le\lVert{}f-f_N\rVert_p+\lVert{}f_N-\varphi\rVert_p<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon.
 $$
 
-故对任意 $f$ 与 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f-\varphi\rVert_p<\varepsilon$, 依据**定义 1.4.5 (稠密性)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密.
+故对任意 $f$ 与 $\varepsilon>0$, 存在 $\varphi\in{}C_c^\infty(\mathbb{R})$ 使 $\lVert{}f-\varphi\rVert_p<\varepsilon$, 依据**定义 1.4.5 (稠密性)**, $C_c^\infty(\mathbb{R})$ 在 $L^p(\mathbb{R},e^{-t^2}dt)$ 中稠密.
 
 $\blacksquare$
 
-关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (Hermite 多项式构成完备正交系)**, Hermite 多项式族关于权 $\mathrm{e}^{-t^2}$ 正交且完备, 因而它在 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
+关于多项式全体: 多项式全体也是稠密集. 依据**例 1.3.9 (Hermite 多项式构成完备正交系)**, Hermite 多项式族关于权 $e^{-t^2}$ 正交且完备, 因而它在 $L^2(\mathbb{R},e^{-t^2}dt)$ 中按该范数张成的闭包为全空间, 故多项式全体在 $L^2(\mathbb{R},e^{-t^2}dt)$ 中稠密; 对一般 $1\le{}p<\infty$ 亦然.
 
 $\blacksquare$
 
@@ -404,7 +404,7 @@ g(t),&\eta\le{}t\le2\pi.
 \end{cases}
 $$
 
-则 $h$ 连续, 且 $h(0)=g(2\pi)$, $h(2\pi)=g(2\pi)$, 故 $h(0)=h(2\pi)$, 即 $h\in{}C_{2\pi}$. 又 $g,h$ 在 $[0,\eta]$ 上有界, 设 $\lvert{}g\rvert,\lvert{}h\rvert\le{}M$, 则 $\lVert{}g-h\rVert_p^p\le\int_0^\eta(2M)^p\mathrm{d}t=(2M)^p\eta$, 取 $\eta$ 足够小即得 $\lVert{}g-h\rVert_p<\frac{\varepsilon}{2}$. 依据**定义 1.2.2 (半范数与范数)** (iii), $\lVert{}f-h\rVert_p\le\lVert{}f-g\rVert_p+\lVert{}g-h\rVert_p<\varepsilon$. 依据**定义 1.4.5 (稠密性)**, $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密.
+则 $h$ 连续, 且 $h(0)=g(2\pi)$, $h(2\pi)=g(2\pi)$, 故 $h(0)=h(2\pi)$, 即 $h\in{}C_{2\pi}$. 又 $g,h$ 在 $[0,\eta]$ 上有界, 设 $\lvert{}g\rvert,\lvert{}h\rvert\le{}M$, 则 $\lVert{}g-h\rVert_p^p\le\int_0^\eta(2M)^pdt=(2M)^p\eta$, 取 $\eta$ 足够小即得 $\lVert{}g-h\rVert_p<\frac{\varepsilon}{2}$. 依据**定义 1.2.2 (半范数与范数)** (iii), $\lVert{}f-h\rVert_p\le\lVert{}f-g\rVert_p+\lVert{}g-h\rVert_p<\varepsilon$. 依据**定义 1.4.5 (稠密性)**, $C_{2\pi}$ 在 $L^p[0,2\pi]$ 中稠密.
 
 $\blacksquare$
 
@@ -415,7 +415,7 @@ $\blacksquare$
 (iii) 零延拓不稠密. 记 $Z=\{\tilde{f}:f\in{}C_{2\pi}\}$, 其中 $\tilde{f}$ 是 $f$ 零延拓到 $[0,4\pi]$ 所得, 故 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$. 取 $h=\chi_{[3\pi,4\pi]}\in{}L^p[0,4\pi]$. 对任意 $\tilde{f}\in{}Z$, 因 $\tilde{f}\equiv0$ 于 $\left(2\pi,4\pi\right]$,
 
 $$
-\lVert{}h-\tilde{f}\rVert_p^p\ge\int_{[3\pi,4\pi]}\lvert1-\tilde{f}\rvert^p\mathrm{d}t\ge\int_{[3\pi,4\pi]}1\,\mathrm{d}t=\pi,
+\lVert{}h-\tilde{f}\rVert_p^p\ge\int_{[3\pi,4\pi]}\lvert1-\tilde{f}\rvert^pdt\ge\int_{[3\pi,4\pi]}1\,dt=\pi,
 $$
 
 故 $\lVert{}h-\tilde{f}\rVert_p\ge\pi^{1/p}>0$ 对一切 $\tilde{f}\in{}Z$ 成立, 即 $h$ 不在 $Z$ 的闭包中. 依据**定义 1.4.5 (稠密性)**, $Z$ 在 $L^p[0,4\pi]$ 中不稠密.
@@ -467,10 +467,10 @@ $\blacksquare$
 先证 $\Leftarrow$ (存在可数正交基蕴含 $H$ 可分). 设 $\{e_n:n=1,2,\cdots\}$ 是 $H$ 的一组可数标准正交基. 依据**定理 1.3.2 (标准正交基的等价条件)** (ii), $\bar{\mathrm{span}\{e_n\}}=H$. 令
 
 $$
-D=\{\sum_{k=1}^m(a_k+\mathrm{i}b_k)e_k:m\ge1,a_k,b_k\in\mathbb{Q}\}.
+D=\{\sum_{k=1}^m(a_k+ib_k)e_k:m\ge1,a_k,b_k\in\mathbb{Q}\}.
 $$
 
-因 $\mathbb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\varepsilon>0$, 由 $\mathrm{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lVert{}x-y\rVert<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+\mathrm{i}b_k$ ($a_k,b_k\in\mathbb{Q}$) 使 $\lvert{}c_k-c'_k\rvert$ 充分小, 从而
+因 $\mathbb{Q}$ 可数而 $m$ 可数, 故 $D$ 可数. 对任意 $x\in{}H$ 与 $\varepsilon>0$, 由 $\mathrm{span}\{e_n\}$ 在 $H$ 中稠密 (依据**定义 1.4.5 (稠密性)**), 存在有限线性组合 $y=\sum_{k=1}^mc_ke_k$ 使 $\lVert{}x-y\rVert<\frac{\varepsilon}{2}$. 依据有理数在实数中稠密, 可取 $c'_k=a_k+ib_k$ ($a_k,b_k\in\mathbb{Q}$) 使 $\lvert{}c_k-c'_k\rvert$ 充分小, 从而
 
 $$
 \lVert{}y-\sum_{k=1}^mc'_ke_k\rVert=\lVert\sum_{k=1}^m(c_k-c'_k)e_k\rVert\le\sum_{k=1}^m\lvert{}c_k-c'_k\rvert<\frac{\varepsilon}{2},
@@ -497,30 +497,30 @@ $\blacksquare$
 对 $f\in{}L^1(\mathbb{R})$, 证明:
 
 $$
-\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=0.
+\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)e^{-i2\pi{}tx}dx=0.
 $$
 
 ### 解答 1.4-14
 
-记 $F(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x$.
+记 $F(t)=\int_{\mathbb{R}}f(x)e^{-i2\pi{}tx}dx$.
 
 先对区间特征函数验证. 对 $f=\chi_{[a,b]}$, 直接计算
 
 $$
-F(t)=\int_a^b\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=\frac{\mathrm{e}^{-\mathrm{i}2\pi{}tb}-\mathrm{e}^{-\mathrm{i}2\pi{}ta}}{-\mathrm{i}2\pi{}t},
+F(t)=\int_a^be^{-i2\pi{}tx}dx=\frac{e^{-i2\pi{}tb}-e^{-i2\pi{}ta}}{-i2\pi{}t},
 $$
 
 故 $\lvert{}F(t)\rvert\le\frac{2}{2\pi\lvert{}t\rvert}\to0$ ($\lvert{}t\rvert\to\infty$).
 
-再对阶梯函数验证. 设 $s=\sum_{k=1}^mc_k\chi_{[a_k,b_k]}$ 是有限个区间特征函数的线性组合 (阶梯函数). 由上面的计算及积分关于被积函数的线性性, $\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=\sum_kc_k\int_{a_k}^{b_k}\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\to0$ ($\lvert{}t\rvert\to\infty$).
+再对阶梯函数验证. 设 $s=\sum_{k=1}^mc_k\chi_{[a_k,b_k]}$ 是有限个区间特征函数的线性组合 (阶梯函数). 由上面的计算及积分关于被积函数的线性性, $\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx=\sum_kc_k\int_{a_k}^{b_k}e^{-i2\pi{}tx}dx\to0$ ($\lvert{}t\rvert\to\infty$).
 
 最后对一般 $f\in{}L^1(\mathbb{R})$ 证. 依据**注 1.4.1 ($L^{p}$ 中的稠密子集)**, 阶梯函数全体在 $L^1(\mathbb{R})$ 中稠密; 依据**定义 1.4.5 (稠密性)**, 对任意 $\varepsilon>0$ 存在阶梯函数 $s$ 使 $\lVert{}f-s\rVert_1<\varepsilon$. 依据积分三角不等式,
 
 $$
-\lvert{}F(t)\rvert\le\int_{\mathbb{R}}\lvert{}f-s\rvert\mathrm{d}x+\lvert\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\rvert<\varepsilon+\lvert\int_{\mathbb{R}}s(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x\rvert.
+\lvert{}F(t)\rvert\le\int_{\mathbb{R}}\lvert{}f-s\rvertdx+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert<\varepsilon+\lvert\int_{\mathbb{R}}s(x)e^{-i2\pi{}tx}dx\rvert.
 $$
 
-由上面的阶梯函数情形, 右端第二项当 $\lvert{}t\rvert\to\infty$ 时趋于 $0$, 故 $\limsup_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert\le\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert=0$, 即 $\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=0$.
+由上面的阶梯函数情形, 右端第二项当 $\lvert{}t\rvert\to\infty$ 时趋于 $0$, 故 $\limsup_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert\le\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}t\rvert\to\infty}\lvert{}F(t)\rvert=0$, 即 $\lim_{\lvert{}t\rvert\to\infty}\int_{\mathbb{R}}f(x)e^{-i2\pi{}tx}dx=0$.
 
 $\blacksquare$
 
@@ -529,17 +529,17 @@ $\blacksquare$
 对 $f\in{}L^p(\mathbb{R})$, $1\le{}p<\infty$, 证明:
 
 $$
-\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^p\mathrm{d}x=0.
+\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^pdx=0.
 $$
 
 ### 解答 1.4-15
 
-记平移算子 $(\tau_hf)(x)=f(x+h)$, 并记 $\lVert{}g\rVert_p=(\int_{\mathbb{R}}\lvert{}g\rvert^p\mathrm{d}x)^{1/p}$.
+记平移算子 $(\tau_hf)(x)=f(x+h)$, 并记 $\lVert{}g\rVert_p=(\int_{\mathbb{R}}\lvert{}g\rvert^pdx)^{1/p}$.
 
 先对 $C_c^\infty$ 函数验证. 设 $\varphi\in{}C_c^\infty(\mathbb{R})$, 其支集含于 $[-M,M]$. 不妨设 $\lvert{}h\rvert<1$, 则 $\varphi$ 在紧集 $[-M-1,M+1]$ 上连续; 依据紧区间上连续函数一致连续, $\varphi$ 在 $[-M-1,M+1]$ 上一致连续, 即对任意 $\varepsilon>0$ 存在 $\delta>0$, 当 $\lvert{}h\rvert<\delta$ 时 $\sup_x\lvert\varphi(x+h)-\varphi(x)\rvert<\varepsilon$. 对 $\lvert{}h\rvert<1$, 被积函数仅在 $[-M-1,M+1]$ 上可能非零, 故
 
 $$
-\lVert\tau_h\varphi-\varphi\rVert_p^p=\int_{\mathbb{R}}\lvert\varphi(x+h)-\varphi(x)\rvert^p\mathrm{d}x\le(2M+2)\varepsilon^p\to0.
+\lVert\tau_h\varphi-\varphi\rVert_p^p=\int_{\mathbb{R}}\lvert\varphi(x+h)-\varphi(x)\rvert^pdx\le(2M+2)\varepsilon^p\to0.
 $$
 
 即 $\lim_{h\to0}\lVert\tau_h\varphi-\varphi\rVert_p=0$.
@@ -550,7 +550,7 @@ $$
 \lVert\tau_hf-f\rVert_p\le\lVert\tau_hf-\tau_h\varphi\rVert_p+\lVert\tau_h\varphi-\varphi\rVert_p+\lVert\varphi-f\rVert_p=2\lVert{}f-\varphi\rVert_p+\lVert\tau_h\varphi-\varphi\rVert_p.
 $$
 
-令 $h\to0$, 由上面的 $C_c^\infty$ 情形 $\lim_{h\to0}\lVert\tau_h\varphi-\varphi\rVert_p=0$, 故 $\limsup_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p\le2\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p=0$, 即 $\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^p\mathrm{d}x=0$.
+令 $h\to0$, 由上面的 $C_c^\infty$ 情形 $\lim_{h\to0}\lVert\tau_h\varphi-\varphi\rVert_p=0$, 故 $\limsup_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p\le2\varepsilon$. 因 $\varepsilon>0$ 任意, 令 $\varepsilon\to0$ 得 $\lim_{\lvert{}h\rvert\to0}\lVert\tau_hf-f\rVert_p=0$, 即 $\lim_{\lvert{}h\rvert\to0}\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^pdx=0$.
 
 $\blacksquare$
 
@@ -585,7 +585,7 @@ $\blacksquare$
 设 $H$ 是直线上 Lebesgue 平方可积, 且导函数也平方可积的绝对连续函数全体. 按通常的线性运算及范数
 
 $$
-\lVert{}f\rVert=\sqrt{\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\mathrm{d}t+\int_{\mathbb{R}}\lvert{}f'(t)\rvert^2\mathrm{d}t},
+\lVert{}f\rVert=\sqrt{\int_{\mathbb{R}}\lvert{}f(t)\rvert^2dt+\int_{\mathbb{R}}\lvert{}f'(t)\rvert^2dt},
 $$
 
 $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
@@ -595,7 +595,7 @@ $H$ 成为赋范线性空间. 证明: $H$ 是 Hilbert 空间.
 先验证 $H$ 是内积空间. 对 $f,g\in{}H$, 定义
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\mathrm{d}t+\int_{\mathbb{R}}f'(t)\bar{g'(t)}\mathrm{d}t.
+\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}dt+\int_{\mathbb{R}}f'(t)\bar{g'(t)}dt.
 $$
 
 由 $f,f'\in{}L^2(\mathbb{R})$ 及 $g,g'\in{}L^2(\mathbb{R})$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 上式右端两项均有限, 故 $\lang{}f,g\rang$ 有限. 它显然满足**定义 1.2.3 (内积空间)** 的共轭对称性与对第一变元的线性性; 正定性方面, $\lang{}f,f\rang=0$ 蕴含 $\int\lvert{}f\rvert^2=0$ 与 $\int\lvert{}f'\rvert^2=0$, 即 $f=0$ 且 $f'=0$ 几乎处处; 依据绝对连续函数的常数性, $f$ 几乎处处为常数, 而 $f\in{}L^2(\mathbb{R})$ 迫使该常数为零, 即 $f\equiv0$. 又 $\lang{}f,f\rang^{1/2}=\lVert{}f\rVert$, 故 $H$ 是内积空间且其范数为题给范数. 依据**定义 1.4.7 (完备性)** (iv), 只须证 $H$ 完备, 即为 Hilbert 空间.
@@ -611,13 +611,13 @@ $$
 然后证 $T(H)$ 是闭子空间. 设 $(f_n,f'_n)\to(g,h)$ 于 $L^2\times{}L^2$, 即 $f_n\to{}g$, $f'_n\to{}h$ 于 $L^2(\mathbb{R})$. 对任意 $\varphi\in{}C_c^\infty(\mathbb{R})$, 因每个 $f_n$ 绝对连续, 分部积分给出
 
 $$
-\int_{\mathbb{R}}f_n\varphi'\mathrm{d}t=-\int_{\mathbb{R}}f'_n\varphi\mathrm{d}t.
+\int_{\mathbb{R}}f_n\varphi'dt=-\int_{\mathbb{R}}f'_n\varphidt.
 $$
 
-令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'\mathrm{d}t$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphi\mathrm{d}t$. 故
+令 $n\to\infty$: 因 $f_n\to{}g$ 于 $L^2$ 且 $\varphi'\in{}L^2$, 依据**引理 1.2.3 (Cauchy-Schwarz 不等式)**, 左端趋于 $\int_{\mathbb{R}}g\varphi'dt$; 同理右端趋于 $-\int_{\mathbb{R}}h\varphidt$. 故
 
 $$
-\int_{\mathbb{R}}g\varphi'\mathrm{d}t=-\int_{\mathbb{R}}h\varphi\mathrm{d}t,\quad\forall\varphi\in{}C_c^\infty(\mathbb{R}).
+\int_{\mathbb{R}}g\varphi'dt=-\int_{\mathbb{R}}h\varphidt,\quad\forall\varphi\in{}C_c^\infty(\mathbb{R}).
 $$
 
 依据弱导数定义, $g$ 的弱导数为 $h\in{}L^2$. 依据弱导数绝对连续, $g$ 绝对连续且 $g'=h$ 几乎处处, 故 $g\in{}H$ 且 $(g,h)=T(g)\in{}T(H)$. 因此 $T(H)$ 是 $L^2\times{}L^2$ 的闭线性子空间.
@@ -695,7 +695,7 @@ $\blacksquare$
 写出并利用不动点原理证明, 关于方程组
 
 $$
-\frac{\mathrm{d}y_k}{\mathrm{d}x}=f_k(x,y_1,y_2,\cdots,y_n),\quad{}k=1,2,\cdots,n
+\frac{dy_k}{dx}=f_k(x,y_1,y_2,\cdots,y_n),\quad{}k=1,2,\cdots,n
 $$
 
 的解的存在性与唯一性定理.
@@ -711,7 +711,7 @@ $$
 则初值问题
 
 $$
-\frac{\mathrm{d}y_k}{\mathrm{d}x}=f_k(x,y_1,\cdots,y_n),\quad{}y_k(x_0)=y_k^0,\quad{}k=1,\cdots,n
+\frac{dy_k}{dx}=f_k(x,y_1,\cdots,y_n),\quad{}y_k(x_0)=y_k^0,\quad{}k=1,\cdots,n
 $$
 
 在 $x_0$ 的某个邻域上有唯一解 $y(x)=(y_1(x),\cdots,y_n(x))$.
@@ -727,7 +727,7 @@ $$
 先把问题化为积分方程. 依据微积分基本定理, 初值问题等价于积分方程组
 
 $$
-y_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))\mathrm{d}t,\quad{}k=1,\cdots,n.
+y_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))dt,\quad{}k=1,\cdots,n.
 $$
 
 再在 $C_D$ 上构造压缩映射. 依据**定理 1.5.3 (初值问题解的存在唯一性)** 的思路, 记
@@ -739,13 +739,13 @@ $$
 因 $f_k$ 连续故在紧集上有界, $M<\infty$. 定义
 
 $$
-(Ay)_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))\mathrm{d}t.
+(Ay)_k(x)=y_k^0+\int_{x_0}^xf_k(t,y_1(t),\cdots,y_n(t))dt.
 $$
 
 取 $h<\min\{\frac{\lambda}{M},\frac1L\}$, 则当 $\lvert{}x-x_0\rvert\le{}h$ 时 $\lvert(Ay)_k(x)-y_k^0\rvert\le{}Mh<\lambda$, 且 $(Ay)_k(x_0)=y_k^0$, 故 $Ay\in{}C_D$, 即 $A:C_D\to{}C_D$. 对 $y,z\in{}C_D$, 由 Lipschitz 条件,
 
 $$
-\lVert{}Ay-Az\rVert=\max_k\max_x\lvert\int_{x_0}^x(f_k(t,y)-f_k(t,z))\mathrm{d}t\rvert\le{}Lh\lVert{}y-z\rVert.
+\lVert{}Ay-Az\rVert=\max_k\max_x\lvert\int_{x_0}^x(f_k(t,y)-f_k(t,z))dt\rvert\le{}Lh\lVert{}y-z\rVert.
 $$
 
 因 $Lh<1$, 依据**定义 1.5.2 (压缩映射)**, $A$ 是 $C_D$ 上的压缩映射.

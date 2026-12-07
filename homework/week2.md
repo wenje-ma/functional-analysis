@@ -26,7 +26,7 @@
 
 > **例 1.2.8 ($L^p(E)$ 是 Banach 空间)**
 > 
-> 设 $E$ 是 Euclid 空间 $\mathbb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\lVert{}f\rVert_p=(\int_E\lvert{}f\rvert^p\,\mathrm{d}m)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
+> 设 $E$ 是 Euclid 空间 $\mathbb{R}^k$ 的 Lebesgue 可测集, $1\le{}p<\infty$, 则 $L^p(E)$ 按范数 $\lVert{}f\rVert_p=(\int_E\lvert{}f\rvert^p\,dm)^{1/p}$ 是赋范线性空间, 且该范数诱导的度量是完备的, 即 $L^p(E)$ 是 Banach 空间.
 
 > **定义 1.3.1 (正交系与标准正交系)**
 > 
@@ -42,7 +42,7 @@
 
 > **例 1.3.3 (三角多项式标准正交系)**
 > 
-> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\frac{1}{2\pi}\int_0^{2\pi}f(x)\bar{g(x)}\,\mathrm{d}x$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
+> 在实 (或复) 周期函数空间 $L^2[0,2\pi]$ 中, 规定内积 $\lang{}f,g\rang=\frac{1}{2\pi}\int_0^{2\pi}f(x)\bar{g(x)}\,dx$, 则 $\{1,\sqrt2\cos{}x,\sqrt2\sin{}x,\sqrt2\cos2x,\sqrt2\sin2x,\cdots,\sqrt2\cos{}nx,\sqrt2\sin{}nx,\cdots\}$ 组成 $L^2[0,2\pi]$ 的标准正交系.
 
 > **例 1.3.7 ($e^{inx}$ 构成标准正交基)**
 > 
@@ -71,7 +71,7 @@
 再用卷积磨光逼近特征函数. 设 $E\subset\mathbb{R}$ 是有限测度 Lebesgue 可测集. 由可测集的紧-开逼近与卷积磨光, 存在紧集 $K\subset{}E$, 开集 $U\supset{}E$ 以及 $\psi\in{}C_c^\infty(\mathbb{R})$, 使 $m(U\setminus{}K)<(\frac{\varepsilon}{2})^p$, 且 $0\le\psi\le1$, $\psi\equiv1$ 于 $K$, $\operatorname{supp}\psi\subset{}U$. 于是 $\chi_E-\psi$ 只可能在 $U\setminus{}K$ 上非零, 且 $\lvert\chi_E-\psi\rvert\le1$, 故
 
 $$
-\lVert\chi_E-\psi\rVert_p^p=\int_{U\setminus{}K}\lvert\chi_E-\psi\rvert^p\,\mathrm{d}m\le{}m(U\setminus{}K)<(\frac{\varepsilon}{2})^p,
+\lVert\chi_E-\psi\rVert_p^p=\int_{U\setminus{}K}\lvert\chi_E-\psi\rvert^p\,dm\le{}m(U\setminus{}K)<(\frac{\varepsilon}{2})^p,
 $$
 
 即 $\lVert\chi_E-\psi\rVert_p<\frac{\varepsilon}{2}$. 故特征函数可被 $C_c^\infty$ 函数逼近.
@@ -297,7 +297,7 @@ $\blacksquare$
 令 $L^2([0,2\pi]\times[0,2\pi])$ 上的内积为
 
 $$
-\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\bar{g(x,y)}\frac{\mathrm{d}x\mathrm{d}y}{4\pi^2}.
+\lang{}f,g\rang=\iint_{[0,2\pi]\times[0,2\pi]}f(x,y)\bar{g(x,y)}\frac{dxdy}{4\pi^2}.
 $$
 
 证明: $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 构成 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
@@ -307,21 +307,21 @@ $$
 先证标准正交性. 对任意 $m,n,m',n'\in\mathbb{Z}$, 被积函数在乘积测度下绝对可积, 由 Fubini 定理,
 
 $$
-\lang{}e^{imx}e^{iny},e^{im'x}e^{in'y}\rang=\frac{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i(m-m')x}e^{i(n-n')y}\,\mathrm{d}x\mathrm{d}y=(\frac{1}{2\pi}\int_0^{2\pi}e^{i(m-m')x}\,\mathrm{d}x)(\frac{1}{2\pi}\int_0^{2\pi}e^{i(n-n')y}\,\mathrm{d}y).
+\lang{}e^{imx}e^{iny},e^{im'x}e^{in'y}\rang=\frac{1}{4\pi^2}\int_0^{2\pi}\int_0^{2\pi}e^{i(m-m')x}e^{i(n-n')y}\,dxdy=(\frac{1}{2\pi}\int_0^{2\pi}e^{i(m-m')x}\,dx)(\frac{1}{2\pi}\int_0^{2\pi}e^{i(n-n')y}\,dy).
 $$
 
-由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{ikx}\}_{k\in\mathbb{Z}}$ 是 $L^2[0,2\pi]$ 的标准正交系, 即 $\frac{1}{2\pi}\int_0^{2\pi}e^{ikx}\,\mathrm{d}x=\delta_{k0}$. 故上式 $=\delta_{mm'}\delta_{nn'}$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 是 $L^2([0,2\pi]\times[0,2\pi])$ 的标准正交系.
+由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{ikx}\}_{k\in\mathbb{Z}}$ 是 $L^2[0,2\pi]$ 的标准正交系, 即 $\frac{1}{2\pi}\int_0^{2\pi}e^{ikx}\,dx=\delta_{k0}$. 故上式 $=\delta_{mm'}\delta_{nn'}$. 由**定义 1.3.1 (正交系与标准正交系)**, $\{e^{imx}e^{iny}:m,n\in\mathbb{Z}\}$ 是 $L^2([0,2\pi]\times[0,2\pi])$ 的标准正交系.
 
 再证完全性. 设 $f\in{}L^2([0,2\pi]\times[0,2\pi])$ 且 $f\perp{}e^{imx}e^{iny}$ 对一切 $m,n\in\mathbb{Z}$ 成立. 由 Fubini 定理,
 
 $$
-0=\lang{}f,e^{imx}e^{iny}\rang=\frac{1}{2\pi}\int_0^{2\pi}(\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x)e^{-iny}\,\mathrm{d}y.
+0=\lang{}f,e^{imx}e^{iny}\rang=\frac{1}{2\pi}\int_0^{2\pi}(\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,dx)e^{-iny}\,dy.
 $$
 
-记 $c_m(y)=\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,\mathrm{d}x$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\lvert{}c_m(y)\rvert^2\le\frac{1}{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,\mathrm{d}x$, 对 $y$ 积分并再次用 Fubini 定理 得
+记 $c_m(y)=\frac{1}{2\pi}\int_0^{2\pi}f(x,y)e^{-imx}\,dx$, 即 $f(\cdot,y)$ 关于 $\{e^{imx}\}$ 的 Fourier 系数. 由**引理 1.2.3 (Cauchy-Schwarz 不等式)**, $\lvert{}c_m(y)\rvert^2\le\frac{1}{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,dx$, 对 $y$ 积分并再次用 Fubini 定理 得
 
 $$
-\int_0^{2\pi}\lvert{}c_m(y)\rvert^2\,\mathrm{d}y\le\frac{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,\mathrm{d}x\mathrm{d}y<\infty,
+\int_0^{2\pi}\lvert{}c_m(y)\rvert^2\,dy\le\frac{1}{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}f(x,y)\rvert^2\,dxdy<\infty,
 $$
 
 故 $c_m\in{}L^2[0,2\pi]$. 而上面的等式说明 $c_m\perp{}e^{iny}$ 于 $L^2[0,2\pi]$ 对一切 $n$ 成立. 由**例 1.3.7 ($e^{inx}$ 构成标准正交基)**, $\{e^{iny}\}$ 是 $L^2[0,2\pi]$ 的标准正交基, 由**定理 1.3.2 (标准正交基的等价条件)** (iii), 它完全, 故 $c_m=0$ 几乎处处成立. 此对每个 $m$ 成立. 再由**例 1.3.7 ($e^{inx}$ 构成标准正交基)** 在 $x$ 变量上的完全性 (即**定理 1.3.2 (标准正交基的等价条件)** (iii)), 对几乎处处每个 $y$, $f(\cdot,y)$ 的所有 Fourier 系数为零蕴含 $f(\cdot,y)=0$ 几乎处处于 $x$, 即 $f=0$ 几乎处处于 $[0,2\pi]\times[0,2\pi]$. 故该标准正交系完全, 由**定理 1.3.2 (标准正交基的等价条件)** 它是 $L^2([0,2\pi]\times[0,2\pi])$ 的一组标准正交基.
@@ -330,7 +330,7 @@ $\blacksquare$
 
 ## 1.3-5 (Legendre 多项式构成标准正交基)
 
-在 $L^2[-1,1]$ 中, 函数列 $g_k(x)=x^k$ ($k=0,1,2,\cdots$) 是线性无关的. Legendre 多项式 $P_0(x)=1$, $P_n(x)=\frac{1}{2^nn!}\frac{\mathrm{d}^n}{\mathrm{d}x^n}(x^2-1)^n$ ($n=1,2,\cdots$) 是 $L^2[-1,1]$ 中的正交多项式系. 证明: 单位化后 $h_0(x)=\frac{1}{\sqrt2}$, $h_n(x)=\frac{1}{2^nn!}\sqrt{\frac{2n+1}{2}}\frac{\mathrm{d}^n}{\mathrm{d}x^n}(x^2-1)^n$ 是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系, 且是一组标准正交基.
+在 $L^2[-1,1]$ 中, 函数列 $g_k(x)=x^k$ ($k=0,1,2,\cdots$) 是线性无关的. Legendre 多项式 $P_0(x)=1$, $P_n(x)=\frac{1}{2^nn!}\frac{d^n}{dx^n}(x^2-1)^n$ ($n=1,2,\cdots$) 是 $L^2[-1,1]$ 中的正交多项式系. 证明: 单位化后 $h_0(x)=\frac{1}{\sqrt2}$, $h_n(x)=\frac{1}{2^nn!}\sqrt{\frac{2n+1}{2}}\frac{d^n}{dx^n}(x^2-1)^n$ 是 $\{g_k\}$ 经过 Gram-Schmidt 过程得到的标准正交向量系, 且是一组标准正交基.
 
 ### 解答 1.3-5
 
@@ -353,13 +353,13 @@ $\blacksquare$
 设 $\omega(t)$ 是 $\mathbb{R}$ 上 Lebesgue 可积的非负函数. 令
 
 $$
-H=\{f\;\text{是}\;\mathbb{R}\;\text{上~Lebesgue~可测函数:}\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\omega(t)\,\mathrm{d}t<\infty\}.
+H=\{f\;\text{是}\;\mathbb{R}\;\text{上~Lebesgue~可测函数:}\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\omega(t)\,dt<\infty\}.
 $$
 
 证明: $H$ 按通常函数的线性运算以及内积
 
 $$
-\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\omega(t)\,\mathrm{d}t,\quad\forall{}f,g\in{}H
+\lang{}f,g\rang=\int_{\mathbb{R}}f(t)\bar{g(t)}\omega(t)\,dt,\quad\forall{}f,g\in{}H
 $$
 
 成为 Hilbert 空间.
@@ -374,7 +374,7 @@ $$
 \lvert\alpha{}f+\beta{}g\rvert^2\omega\le2\lvert\alpha\rvert^2\lvert{}f\rvert^2\omega+2\lvert\beta\rvert^2\lvert{}g\rvert^2\omega\in{}L^1(\mathbb{R}),
 $$
 
-故 $\int_{\mathbb{R}}\lvert\alpha{}f+\beta{}g\rvert^2\omega\,\mathrm{d}t<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
+故 $\int_{\mathbb{R}}\lvert\alpha{}f+\beta{}g\rvert^2\omega\,dt<\infty$, 即 $\alpha{}f+\beta{}g\in{}H$. 故 $H$ 是线性空间.
 
 内积的三条公理由**定义 1.2.3 (内积空间)** 逐条验证. (i) 共轭对称性:
 
@@ -384,18 +384,18 @@ $$
 
 $\blacksquare$
 
-(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t\ge0$, 且
+(ii) 对第一变元的线性性: 由积分的线性性, $\lang\alpha{}f+\beta{}g,h\rang=\alpha\lang{}f,h\rang+\beta\lang{}g,h\rang$. (iii) 正定性: $\lang{}f,f\rang=\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,dt\ge0$, 且
 
 $$
-\lang{}f,f\rang=0\Leftrightarrow\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t=0\Leftrightarrow\lvert{}f\rvert^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
+\lang{}f,f\rang=0\Leftrightarrow\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,dt=0\Leftrightarrow\lvert{}f\rvert^2\omega=0\;\text{a.e.}\Leftrightarrow{}f=0\;\text{a.e.},
 $$
 
 其中倒数第二个等价用 Lebesgue 积分的性质. 故 $\lang\cdot,\cdot\rang$ 是 $H$ 上的内积.
 
-最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\lVert{}f_n-f_m\rVert_H^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,\mathrm{d}t\to0$. 定义映射 $T:H\to{}L^2(\mathbb{R})$, $Tf=f\sqrt{\omega}$. 则
+最后验证完备性. 设 $\{f_n\}$ 是 $H$ 中的基本点列, 即 $\lVert{}f_n-f_m\rVert_H^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,dt\to0$. 定义映射 $T:H\to{}L^2(\mathbb{R})$, $Tf=f\sqrt{\omega}$. 则
 
 $$
-\lVert{}Tf_n-Tf_m\rVert_{L^2}^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,\mathrm{d}t=\lVert{}f_n-f_m\rVert_H^2\to0,
+\lVert{}Tf_n-Tf_m\rVert_{L^2}^2=\int_{\mathbb{R}}\lvert{}f_n-f_m\rvert^2\omega\,dt=\lVert{}f_n-f_m\rVert_H^2\to0,
 $$
 
 故 $\{Tf_n\}$ 是 $L^2(\mathbb{R})$ 中的基本点列. 由**例 1.2.8 ($L^p(E)$ 是 Banach 空间)**, $L^2(\mathbb{R})$ 完备, 故存在 $g\in{}L^2(\mathbb{R})$ 使 $\lVert{}Tf_n-g\rVert_{L^2}\to0$. 令
@@ -404,7 +404,7 @@ $$
 f(t)=\begin{cases}g(t)/\sqrt{\omega(t)},&\omega(t)>0,\\0,&\omega(t)=0.\end{cases}
 $$
 
-则 $f$ 可测, 且 $\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,\mathrm{d}t=\int_{\mathbb{R}}\lvert{}g\rvert^2\,\mathrm{d}t<\infty$, 故 $f\in{}H$. 又 $\lVert{}f_n-f\rVert_H=\lVert{}Tf_n-g\rVert_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
+则 $f$ 可测, 且 $\int_{\mathbb{R}}\lvert{}f\rvert^2\omega\,dt=\int_{\mathbb{R}}\lvert{}g\rvert^2\,dt<\infty$, 故 $f\in{}H$. 又 $\lVert{}f_n-f\rVert_H=\lVert{}Tf_n-g\rVert_{L^2}\to0$, 即 $\{f_n\}$ 在 $H$ 中收敛于 $f$. 故 $H$ 按内积诱导的度量完备. 由 Hilbert 空间的定义, $H$ 是 Hilbert 空间.
 
 $\blacksquare$
 

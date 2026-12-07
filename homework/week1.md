@@ -18,7 +18,7 @@
 
 > **例 1.1.12 (可测函数等价类空间)**
 > 
-> 对于有限区间 $[a,b]$, 记 $\mathfrak{G}=\{[a,b]\;\text{上几乎处处有限的~Lebesgue~可测函数}\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d(f,g)=\int_{[a,b]}\frac{\lvert{}f(t)-g(t)\rvert}{1+\lvert{}f(t)-g(t)\rvert}\,\mathrm{d}m(t)$, 这是一个度量, 且 $d(f,g)=0$ 当且仅当 $f\overset{m}=g$.
+> 对于有限区间 $[a,b]$, 记 $\mathfrak{G}=\{[a,b]\;\text{上几乎处处有限的~Lebesgue~可测函数}\}$, $f,g\in\mathfrak{G}$ 等价是指 $f\overset{m}=g$, 仍以 $f$ 表示 $f$ 在 $\mathcal{S}=\mathfrak{G}/\sim$ 中对应的等价类; 对于 $f,g\in\mathcal{S}$, 定义 $d(f,g)=\int_{[a,b]}\frac{\lvert{}f(t)-g(t)\rvert}{1+\lvert{}f(t)-g(t)\rvert}\,dm(t)$, 这是一个度量, 且 $d(f,g)=0$ 当且仅当 $f\overset{m}=g$.
 
 > **引理 1.2.3 (Cauchy-Schwarz 不等式)**
 > 
@@ -181,7 +181,7 @@ $\blacksquare$
 对 $0<{}p<1$, 记 $\mathcal{L}^p[0,1]$ 是区间 $[a,b]$ 上 Lebesgue 可测且 $p$ 次可积的函数全体. 令
 
 $$
-d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t.
+d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,dt.
 $$
 
 证明:
@@ -200,7 +200,7 @@ $\blacksquare$
 
 (ii) 验证 $d$ 是伪度量. 依据**定义 1.1.1 (度量空间)**, 验证非负性, (ii) 对称性与 (iii) 三角不等式 (不要求 (i) 中的正定性).
 
-非负性: 对任意 $f,g$, 逐点有 $\lvert{}f(t)-g(t)\rvert^p\ge0$, 故 $d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t\ge0$.
+非负性: 对任意 $f,g$, 逐点有 $\lvert{}f(t)-g(t)\rvert^p\ge0$, 故 $d(f,g)=\int_0^1\lvert{}f(t)-g(t)\rvert^p\,dt\ge0$.
 
 (ii) 对称性: 逐点有 $\lvert{}f(t)-g(t)\rvert=\lvert{}g(t)-f(t)\rvert$, 故 $\lvert{}f(t)-g(t)\rvert^p=\lvert{}g(t)-f(t)\rvert^p$, 积分得 $d(f,g)=d(g,f)$.
 
@@ -219,7 +219,7 @@ $$
 两式合并得逐点不等式 $\lvert{}f(t)-g(t)\rvert^p\le\lvert{}f(t)-h(t)\rvert^p+\lvert{}h(t)-g(t)\rvert^p$, 对 $t$ 在 $[0,1]$ 上积分即得
 
 $$
-d(f,g)\le\int_0^1\lvert{}f(t)-h(t)\rvert^p\,\mathrm{d}t+\int_0^1\lvert{}h(t)-g(t)\rvert^p\,\mathrm{d}t=d(f,h)+d(h,g).
+d(f,g)\le\int_0^1\lvert{}f(t)-h(t)\rvert^p\,dt+\int_0^1\lvert{}h(t)-g(t)\rvert^p\,dt=d(f,h)+d(h,g).
 $$
 
 (iii) 成立. 综上, $d$ 是非负的且满足 (ii)(iii), 即 $d$ 是伪度量.
@@ -229,7 +229,7 @@ $\blacksquare$
 (iii) 商空间 $(L^p[a,b],d)$ 是度量空间. 由 (ii), 非负性, 对称性与三角不等式在商空间 $L^p[a,b]=\mathcal{L}^p[a,b]/\sim$ 上仍然成立, 依据**定义 1.1.1 (度量空间)** 只需再验证正定性. 对等价类 $[f],[g]$,
 
 $$
-d([f],[g])=0\Leftrightarrow\int_0^1\lvert{}f(t)-g(t)\rvert^p\,\mathrm{d}t=0.
+d([f],[g])=0\Leftrightarrow\int_0^1\lvert{}f(t)-g(t)\rvert^p\,dt=0.
 $$
 
 因被积函数 $\lvert{}f(t)-g(t)\rvert^p\ge0$ 且可测, 由非负可测函数积分为零的充要条件, 上式当且仅当 $\lvert{}f(t)-g(t)\rvert^p=0$ 几乎处处成立, 当且仅当 $f(t)=g(t)$ 几乎处处成立, 即 $f\overset{m}=g$, 亦即 $f\sim{}g$, 故 $[f]=[g]$. 这一"几乎处处相等作商, $d=0$ 当且仅当等价"的构造与**例 1.1.12 (可测函数等价类空间)** 相同. 于是正定性成立, $(L^p[a,b],d)$ 是度量空间.

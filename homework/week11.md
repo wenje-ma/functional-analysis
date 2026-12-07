@@ -102,15 +102,15 @@ $\blacksquare$
 
 ### 解答 3.2-7
 
-这里 $\hat{f}(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x$.
+这里 $\hat{f}(t)=\int_{\mathbb{R}}f(x)e^{-i2\pi{}tx}dx$.
 
 (i)
 
 $$
-\hat{f}(t)=\int_{-n}^{n}\sin{}x\,\mathrm{e}^{-\mathrm{i}2\pi{}tx}\mathrm{d}x=\frac1{\mathrm{i}}(\frac{\sin{}n(1-2\pi{}t)}{1-2\pi{}t}-\frac{\sin{}n(1+2\pi{}t)}{1+2\pi{}t}),\quad{}t\ne\pm\frac1{2\pi},
+\hat{f}(t)=\int_{-n}^{n}\sin{}x\,e^{-i2\pi{}tx}dx=\frac1{i}(\frac{\sin{}n(1-2\pi{}t)}{1-2\pi{}t}-\frac{\sin{}n(1+2\pi{}t)}{1+2\pi{}t}),\quad{}t\ne\pm\frac1{2\pi},
 $$
 
-在 $t=\pm\frac1{2\pi}$ 处按连续性补值, 即 $\hat{f}(\frac1{2\pi})=\frac1{\mathrm{i}}(n-\frac{\sin2n}{2})$, $\hat{f}(-\frac1{2\pi})=-\frac1{\mathrm{i}}(n-\frac{\sin2n}{2})$.
+在 $t=\pm\frac1{2\pi}$ 处按连续性补值, 即 $\hat{f}(\frac1{2\pi})=\frac1{i}(n-\frac{\sin2n}{2})$, $\hat{f}(-\frac1{2\pi})=-\frac1{i}(n-\frac{\sin2n}{2})$.
 
 $\blacksquare$
 
@@ -120,22 +120,22 @@ $$
 \lVert{}f\rVert_1\le{}C\lVert\hat{f}\rVert_\infty,\quad\forall{}f\in{}L^1(\mathbb{R}).
 $$
 
-对 $L>0$ 取 $f_L(x)=\mathrm{e}^{\mathrm{i}x^2}\chi_{[0,L]}(x)$, 则 $\lVert{}f_L\rVert_1=L$, 而
+对 $L>0$ 取 $f_L(x)=e^{ix^2}\chi_{[0,L]}(x)$, 则 $\lVert{}f_L\rVert_1=L$, 而
 
 $$
-\hat{f}_L(t)=\int_0^L\mathrm{e}^{\mathrm{i}x^2-2\pi\mathrm{i}tx}\mathrm{d}x=\mathrm{e}^{-\mathrm{i}\pi^2t^2}\int_{-\pi{}t}^{L-\pi{}t}\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y.
+\hat{f}_L(t)=\int_0^Le^{ix^2-2\piitx}dx=e^{-i\pi^2t^2}\int_{-\pi{}t}^{L-\pi{}t}e^{iy^2}dy.
 $$
 
-设 $a<{}b$ 为实数. 把 $[a,b]$ 分成落在 $[-1,1]$ 内的部分 (长度不超过 $2$) 与落在 $\lvert{}y\rvert\ge1$ 的部分; 在后一部分上取 $a,b$ 为该部分的端点, 则 $\lvert{}a\rvert,\lvert{}b\rvert\ge1$, 且由 $\mathrm{d}(\mathrm{e}^{\mathrm{i}y^2})=2\mathrm{i}y\,\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y$ 分部积分得
+设 $a<{}b$ 为实数. 把 $[a,b]$ 分成落在 $[-1,1]$ 内的部分 (长度不超过 $2$) 与落在 $\lvert{}y\rvert\ge1$ 的部分; 在后一部分上取 $a,b$ 为该部分的端点, 则 $\lvert{}a\rvert,\lvert{}b\rvert\ge1$, 且由 $d(e^{iy^2})=2iy\,e^{iy^2}dy$ 分部积分得
 
 $$
-\int_a^b\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y=[\frac{\mathrm{e}^{\mathrm{i}y^2}}{2\mathrm{i}y}]_a^b+\int_a^b\frac{\mathrm{e}^{\mathrm{i}y^2}}{2\mathrm{i}y^2}\mathrm{d}y,
+\int_a^be^{iy^2}dy=[\frac{e^{iy^2}}{2iy}]_a^b+\int_a^b\frac{e^{iy^2}}{2iy^2}dy,
 $$
 
-其模不超过 $\frac1{2\lvert{}a\rvert}+\frac1{2\lvert{}b\rvert}+\lvert\int_a^b\frac{\mathrm{d}y}{2y^2}\rvert\le\frac1{\lvert{}a\rvert}\le1$. 而这类部分至多两段, 于是
+其模不超过 $\frac1{2\lvert{}a\rvert}+\frac1{2\lvert{}b\rvert}+\lvert\int_a^b\frac{dy}{2y^2}\rvert\le\frac1{\lvert{}a\rvert}\le1$. 而这类部分至多两段, 于是
 
 $$
-\lvert\int_a^b\mathrm{e}^{\mathrm{i}y^2}\mathrm{d}y\rvert\le4,
+\lvert\int_a^be^{iy^2}dy\rvert\le4,
 $$
 
 从而 $\lVert\hat{f}_L\rVert_\infty\le4$, 代入不等式得 $L\le4C$ 对一切 $L>0$ 成立, 矛盾. 故 $\mathcal{F}$ 不是满射.
@@ -311,7 +311,7 @@ $\blacksquare$
 设 $C_{2\pi}$ 是直线上周期为 $2\pi$ 的连续函数全体组成的 Banach 空间. 对 $x(t)\in{}C_{2\pi}$ 令
 
 $$
-a_n=\frac1\pi\int_0^{2\pi}x(t)\cos{}nt\,\mathrm{d}t,\quad{}b_n=\frac1\pi\int_0^{2\pi}x(t)\sin{}nt\,\mathrm{d}t\quad(n=0,1,2,\ldots),
+a_n=\frac1\pi\int_0^{2\pi}x(t)\cos{}nt\,dt,\quad{}b_n=\frac1\pi\int_0^{2\pi}x(t)\sin{}nt\,dt\quad(n=0,1,2,\ldots),
 $$
 
 则 $x(t)$ 有 Fourier 展开
@@ -322,9 +322,9 @@ $$
 
 记部分和 $S_n(x)(t)=\frac{a_0}{2}+\sum_{k=1}^{n}(a_k\cos{}kt+b_k\sin{}kt)$, 证明:
 
-(i) $S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)\frac{\sin((2n+1)(t-s)/2)}{\sin((t-s)/2)}\mathrm{d}t$.
+(i) $S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)\frac{\sin((2n+1)(t-s)/2)}{\sin((t-s)/2)}dt$.
 
-(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\lVert{}S_n\rVert=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)t}{\sin{}t}\rvert\mathrm{d}t$.
+(ii) $S_n$ 是从 $C_{2\pi}$ 到 $C_{2\pi}$ 的有界线性算子, 并且 $\lVert{}S_n\rVert=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)t}{\sin{}t}\rvertdt$.
 
 (iii) $\lim_{n\to\infty}\lVert{}S_n\rVert=\infty$.
 
@@ -337,19 +337,19 @@ $$
 (i) 由 $\cos$ 的和差公式,
 
 $$
-a_k\cos{}ks+b_k\sin{}ks=\frac1\pi\int_0^{2\pi}x(t)\cos{}k(t-s)\mathrm{d}t\quad(k\ge1),
+a_k\cos{}ks+b_k\sin{}ks=\frac1\pi\int_0^{2\pi}x(t)\cos{}k(t-s)dt\quad(k\ge1),
 $$
 
-且 $\frac{a_0}{2}=\frac1{2\pi}\int_0^{2\pi}x(t)\mathrm{d}t$, 故
+且 $\frac{a_0}{2}=\frac1{2\pi}\int_0^{2\pi}x(t)dt$, 故
 
 $$
-S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)[1+2\sum_{k=1}^{n}\cos{}k(t-s)]\mathrm{d}t.
+S_n(x)(s)=\frac1{2\pi}\int_0^{2\pi}x(t)[1+2\sum_{k=1}^{n}\cos{}k(t-s)]dt.
 $$
 
 由几何和
 
 $$
-\sum_{k=-n}^{n}\mathrm{e}^{\mathrm{i}ku}=\frac{\mathrm{e}^{\mathrm{i}(n+1)u}-\mathrm{e}^{-\mathrm{i}nu}}{\mathrm{e}^{\mathrm{i}u}-1}=\frac{\sin((2n+1)u/2)}{\sin(u/2)}
+\sum_{k=-n}^{n}e^{iku}=\frac{e^{i(n+1)u}-e^{-inu}}{e^{iu}-1}=\frac{\sin((2n+1)u/2)}{\sin(u/2)}
 $$
 
 取实部得
@@ -365,7 +365,7 @@ $\blacksquare$
 (ii) 由 (i), $S_n$ 是线性算子. 任给 $x\in{}C_{2\pi}$,
 
 $$
-\lvert{}S_nx(s)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvert\mathrm{d}t\le\lVert{}x\rVert_\infty\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u,
+\lvert{}S_nx(s)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvertdt\le\lVert{}x\rVert_\infty\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu,
 $$
 
 其中末一步对 $t$ 作代换 $u=t-s$ 并用 $D_n$ 的 $2\pi$ 周期性.
@@ -374,25 +374,25 @@ $$
 反之设 $\varepsilon>0$. $D_n$ 在 $[0,2\pi]$ 上连续, 故存在连续函数 $g$, $\lvert{}g\rvert\le1$, 使
 
 $$
-\int_0^{2\pi}\lvert{}g(t)-\operatorname{sgn}{}D_n(t-s_0)\rvert\lvert{}D_n(t-s_0)\rvert\mathrm{d}t<\varepsilon.
+\int_0^{2\pi}\lvert{}g(t)-\operatorname{sgn}{}D_n(t-s_0)\rvert\lvert{}D_n(t-s_0)\rvertdt<\varepsilon.
 $$
 
 由 $\lvert\operatorname{sgn}{}D_n\rvert\le1$ 得
 
 $$
-\lvert{}S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u\rvert<\varepsilon.
+\lvert{}S_ng(s_0)-\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu\rvert<\varepsilon.
 $$
 
 于是
 
 $$
-\lVert{}S_n\rVert\ge\lvert{}S_ng(s_0)\rvert\ge\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u-\varepsilon.
+\lVert{}S_n\rVert\ge\lvert{}S_ng(s_0)\rvert\ge\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu-\varepsilon.
 $$
 
 令 $\varepsilon\to0$ 得
 
 $$
-\lVert{}S_n\rVert=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)u}{\sin{}u}\rvert\mathrm{d}u,
+\lVert{}S_n\rVert=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=\frac1\pi\int_0^{\pi}\lvert\frac{\sin(2n+1)u}{\sin{}u}\rvertdu,
 $$
 
 最后一步作代换 $u=2v$ 并用 $D_n(2v)=\frac{\sin(2n+1)v}{\sin{}v}$.
@@ -402,13 +402,13 @@ $\blacksquare$
 (iii) 由 $\lvert\sin{}t\rvert\le{}t$ ($0\le{}t\le\pi$) 得
 
 $$
-\lVert{}S_n\rVert\ge\frac1\pi\int_0^{\pi}\frac{\lvert\sin(2n+1)t\rvert}{t}\mathrm{d}t\overset{s=(2n+1)t}{=}\frac1\pi\int_0^{(2n+1)\pi}\frac{\lvert\sin{}s\rvert}{s}\mathrm{d}s.
+\lVert{}S_n\rVert\ge\frac1\pi\int_0^{\pi}\frac{\lvert\sin(2n+1)t\rvert}{t}dt\overset{s=(2n+1)t}{=}\frac1\pi\int_0^{(2n+1)\pi}\frac{\lvert\sin{}s\rvert}{s}ds.
 $$
 
 在每个 $[k\pi+\pi/6,k\pi+5\pi/6]$ ($k=0,1,\ldots,2n$) 上有 $\lvert\sin{}s\rvert\ge\frac12$, 故
 
 $$
-\int_0^{(2n+1)\pi}\frac{\lvert\sin{}s\rvert}{s}\mathrm{d}s\ge\sum_{k=0}^{2n}\frac12\cdot\frac{\pi/3}{(k+1)\pi}=\frac16\sum_{k=0}^{2n}\frac1{k+1}\ge\frac16\ln(2n+2).
+\int_0^{(2n+1)\pi}\frac{\lvert\sin{}s\rvert}{s}ds\ge\sum_{k=0}^{2n}\frac12\cdot\frac{\pi/3}{(k+1)\pi}=\frac16\sum_{k=0}^{2n}\frac1{k+1}\ge\frac16\ln(2n+2).
 $$
 
 于是 $\lVert{}S_n\rVert\ge\frac1{6\pi}\ln(2n+2)\to\infty$.
@@ -422,7 +422,7 @@ $\blacksquare$
 (v) 对 $x\in{}L^1[0,2\pi]$,
 
 $$
-\lVert{}S_nx\rVert_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvert\mathrm{d}t\,\mathrm{d}s=\lVert{}x\rVert_1\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u,
+\lVert{}S_nx\rVert_1\le\frac1{2\pi}\int_0^{2\pi}\int_0^{2\pi}\lvert{}x(t)\rvert\lvert{}D_n(t-s)\rvertdt\,ds=\lVert{}x\rVert_1\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu,
 $$
 
 故 $S_n$ 是 $L^1[0,2\pi]$ 到自身的有界线性算子.
@@ -436,7 +436,7 @@ $$
 于是
 
 $$
-\lVert{}S_n\rVert_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\lVert{}S_nx_\varepsilon\rVert_1=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u=\lVert{}S_n\rVert,
+\lVert{}S_n\rVert_{L^1\to{}L^1}\ge\lim_{\varepsilon\to0}\lVert{}S_nx_\varepsilon\rVert_1=\frac1{2\pi}\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=\lVert{}S_n\rVert,
 $$
 
 右端由 (iii) 趋于 $\infty$.
@@ -451,7 +451,7 @@ $\blacksquare$
 
 ### 解答 3.2-21
 
-记该映射为 $\tau$, $\hat{f}(n)=\frac1{2\pi}\int_0^{2\pi}f(t)\mathrm{e}^{-\mathrm{i}nt}\mathrm{d}t$. 由 $\lvert\hat{f}(n)\rvert\le\lVert{}f\rVert_1/(2\pi)$ 知 $\tau$ 是有界线性算子.
+记该映射为 $\tau$, $\hat{f}(n)=\frac1{2\pi}\int_0^{2\pi}f(t)e^{-int}dt$. 由 $\lvert\hat{f}(n)\rvert\le\lVert{}f\rVert_1/(2\pi)$ 知 $\tau$ 是有界线性算子.
 
 若 $\tau$ 满射, 则由**定理 3.2.2 (Banach 逆算子定理)**, 存在 $C>0$ 使
 
@@ -462,13 +462,13 @@ $$
 取 $f=D_n$ ($n\ge1$). 由
 
 $$
-D_n(u)=\sum_{k=-n}^{n}\mathrm{e}^{\mathrm{i}ku}=\frac{\sin((2n+1)u/2)}{\sin(u/2)}
+D_n(u)=\sum_{k=-n}^{n}e^{iku}=\frac{\sin((2n+1)u/2)}{\sin(u/2)}
 $$
 
 得 $\hat{D}_n(k)=1$ ($\lvert{}k\rvert\le{}n$), 其余 Fourier 系数为零, 故 $\lVert\hat{D}_n\rVert_\infty=1$. 而由**习题 3.2-20** 的 (ii) 与 (iii),
 
 $$
-\lVert{}D_n\rVert_1=\int_0^{2\pi}\lvert{}D_n(u)\rvert\mathrm{d}u=2\pi\lVert{}S_n\rVert\to\infty,
+\lVert{}D_n\rVert_1=\int_0^{2\pi}\lvert{}D_n(u)\rvertdu=2\pi\lVert{}S_n\rVert\to\infty,
 $$
 
 取 $n$ 充分大即与 $\lVert{}D_n\rVert_1\le{}C$ 矛盾. 故 $\tau$ 不是满射.

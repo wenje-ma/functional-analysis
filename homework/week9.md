@@ -54,11 +54,11 @@
 
 > **注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**
 > 
-> 设 $(X,\mathcal{R})$ 是一个可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对赋范线性空间 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的一个连续线性泛函 $\psi$, 都存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使得 $\psi(f)=\int_Xf(x)g(x)\,\mathrm{d}\mu(x)$, $\forall{}f\in{}L^p(X,\mu)$, 且此时 $\lVert\psi\rVert=\lVert{}g\rVert_q$.
+> 设 $(X,\mathcal{R})$ 是一个可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对赋范线性空间 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的一个连续线性泛函 $\psi$, 都存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使得 $\psi(f)=\int_Xf(x)g(x)\,d\mu(x)$, $\forall{}f\in{}L^p(X,\mu)$, 且此时 $\lVert\psi\rVert=\lVert{}g\rVert_q$.
 
 > **定理 2.5.2 (Riesz 表示定理)**
 > 
-> 设 $X$ 是紧度量空间. 对实 (复) 连续函数空间 $C(X)$ 上的一个连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,\mathrm{d}\mu(t)$, $\forall{}x\in{}C(X)$, 并且 $\lVert{}f\rVert=\lvert\mu\rvert(X)$, 这里 $\lvert\mu\rvert$ 是 $\mu$ 的全变差测度.
+> 设 $X$ 是紧度量空间. 对实 (复) 连续函数空间 $C(X)$ 上的一个连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,d\mu(t)$, $\forall{}x\in{}C(X)$, 并且 $\lVert{}f\rVert=\lvert\mu\rvert(X)$, 这里 $\lvert\mu\rvert$ 是 $\mu$ 的全变差测度.
 
 > **例 2.5.2 (自反空间的对偶空间自反)**
 > 
@@ -272,7 +272,7 @@ $$
 \operatorname{Re}f(\lambda{}x\pm{}tu)=s\pm{}t\operatorname{Re}f(u),
 $$
 
-而左端总不超过 $s$, 故 $\operatorname{Re}f(u)=0$; 由 $u$ 任意得 $\operatorname{Re}f=0$, 从而 $\operatorname{Im}f(u)=-\operatorname{Re}f(\mathrm{i}u)=0$, 即 $f=0$, 与 $f\ne0$ 矛盾. 故
+而左端总不超过 $s$, 故 $\operatorname{Re}f(u)=0$; 由 $u$ 任意得 $\operatorname{Re}f=0$, 从而 $\operatorname{Im}f(u)=-\operatorname{Re}f(iu)=0$, 即 $f=0$, 与 $f\ne0$ 矛盾. 故
 
 $$
 \lvert{}f(x)\rvert<{c},\quad\forall{}x\in{}A.
@@ -377,7 +377,7 @@ $\blacksquare$
 设 $F\in{}L^p(\mathbb{R})^*(1\le{}p<\infty)$. 证明: 存在唯一的 $\beta\in{}L^q(\mathbb{R})$ ($\frac1p+\frac1q=1$), 使得
 
 $$
-F(f)=\int_{\mathbb{R}}f(t)\beta(t)\,\mathrm{d}t,\quad\forall{}f\in{}L^p(\mathbb{R}),
+F(f)=\int_{\mathbb{R}}f(t)\beta(t)\,dt,\quad\forall{}f\in{}L^p(\mathbb{R}),
 $$
 
 并且 $\lVert{}F\rVert=\lVert\beta\rVert_q$. 从而映射 $F\mapsto\beta$ 是 $L^p(\mathbb{R})^*$ 到 $L^q(\mathbb{R})$ 的保范线性同构, 即在这个意义下 $L^p(\mathbb{R})^*=L^q(\mathbb{R})$.
@@ -395,7 +395,7 @@ $\blacksquare$
 再证这个对应是同构 (单满线性保范). 任给 $\beta\in{}L^q(\mathbb{R})$, 令
 
 $$
-F_\beta(f)=\int_{\mathbb{R}}f(t)\beta(t)\,\mathrm{d}t,\quad{}f\in{}L^p(\mathbb{R}).
+F_\beta(f)=\int_{\mathbb{R}}f(t)\beta(t)\,dt,\quad{}f\in{}L^p(\mathbb{R}).
 $$
 
 定义该映射为 $\Phi$:
@@ -413,7 +413,7 @@ $\blacksquare$
 设 $S$ 是区间 $[0,1]$ 上几乎处处有限可测函数的全体组成的线性空间, 如果对于任意的 $f,g\in{}S$, 定义度量
 
 $$
-d(f,g)=\int_0^1\frac{\lvert{}f(t)-g(t)\rvert}{1+\lvert{}f(t)-g(t)\rvert}\,\mathrm{d}t.
+d(f,g)=\int_0^1\frac{\lvert{}f(t)-g(t)\rvert}{1+\lvert{}f(t)-g(t)\rvert}\,dt.
 $$
 
 证明:
@@ -457,7 +457,7 @@ $\blacksquare$
 对 Banach 空间 $C_0(\mathbb{R})=\{f\in{}C(\mathbb{R}):\lim_{\lvert{}x\rvert\to\infty}f(x)=0\}$, 设 $F\in{}C_0(\mathbb{R})^*$, 证明: 存在直线上的有界变差函数 $\alpha(x)$, 使得
 
 $$
-F(f)=\int_{\mathbb{R}}f(x)\,\mathrm{d}\alpha(x),\quad\forall{}f\in{}C_0(\mathbb{R}).
+F(f)=\int_{\mathbb{R}}f(x)\,d\alpha(x),\quad\forall{}f\in{}C_0(\mathbb{R}).
 $$
 
 ### 解答 2.5-4
@@ -473,7 +473,7 @@ $$
 对实赋范线性空间 $C(\bar{\mathbb{R}})$ 上的实线性泛函 $\operatorname{Re}F$, 有 $\lVert\operatorname{Re}F\rVert=\lVert{}F\rVert$. 由**定理 2.3.1 (Hahn-Banach 延拓定理)**, 存在 $\tilde{g}\in{}C(\bar{\mathbb{R}})^*$, 使 $\tilde{g}$ 延拓 $\operatorname{Re}F$ 且 $\lVert\tilde{g}\rVert=\lVert{}F\rVert$. 令
 
 $$
-\tilde{F}(g)=\tilde{g}(g)-\mathrm{i}\tilde{g}(\mathrm{i}g),\quad{}g\in{}C(\bar{\mathbb{R}}),
+\tilde{F}(g)=\tilde{g}(g)-i\tilde{g}(ig),\quad{}g\in{}C(\bar{\mathbb{R}}),
 $$
 
 则 $\tilde{F}$ 是复线性的, 在 $C_0(\mathbb{R})$ 上与 $F$ 一致, 且 $\lVert\tilde{F}\rVert=\lVert{}F\rVert$.
@@ -481,7 +481,7 @@ $$
 由**定理 2.5.2 (Riesz 表示定理)**, 存在 $\bar{\mathbb{R}}$ 上唯一的全有限广义测度 $\mu$, 使
 
 $$
-\tilde{F}(g)=\int_{\bar{\mathbb{R}}}g\,\mathrm{d}\mu,\quad\forall{}g\in{}C(\bar{\mathbb{R}}),
+\tilde{F}(g)=\int_{\bar{\mathbb{R}}}g\,d\mu,\quad\forall{}g\in{}C(\bar{\mathbb{R}}),
 $$
 
 且 $\lVert\tilde{F}\rVert=\lvert\mu\rvert(\bar{\mathbb{R}})$.
@@ -505,10 +505,10 @@ $\blacksquare$
 最后, 设 $f\in{}C_0(\mathbb{R})$. 因 $f(\pm\infty)=0$,
 
 $$
-F(f)=\tilde{F}(f)=\int_{\bar{\mathbb{R}}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f\,\mathrm{d}\mu=\int_{\mathbb{R}}f(x)\,\mathrm{d}\alpha(x),
+F(f)=\tilde{F}(f)=\int_{\bar{\mathbb{R}}}f\,d\mu=\int_{\mathbb{R}}f\,d\mu=\int_{\mathbb{R}}f(x)\,d\alpha(x),
 $$
 
-其中 $\mathrm{d}\alpha$ 表示 $\alpha$ 诱导的 $\mathbb{R}$ 上的广义测度, 它正是 $\mu$ 在 $\mathbb{R}$ 上的限制.
+其中 $d\alpha$ 表示 $\alpha$ 诱导的 $\mathbb{R}$ 上的广义测度, 它正是 $\mu$ 在 $\mathbb{R}$ 上的限制.
 
 $\blacksquare$
 

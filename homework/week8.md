@@ -252,7 +252,7 @@ $$
 一个重要的解法是寻找 $\bar{\Omega}$ 上的一类 Green 函数 $G(x,y)$, 使得
 
 $$
-\int_{\Omega}h(x)G(x,y)\mathrm{d}m(x)=h(y);\quad{}G(x,y)=0,\quad\forall{}y\in\partial\Omega.
+\int_{\Omega}h(x)G(x,y)dm(x)=h(y);\quad{}G(x,y)=0,\quad\forall{}y\in\partial\Omega.
 $$
 
 令 $B=C(\partial\Omega)$ 是 $\partial\Omega$ 上连续函数全体. 设 $B_0=\{g\in{}B:\Delta{}u(x)=0,u|_{\partial\Omega}=g\;\text{有解}\}$, 由调和函数的极大模定理容易得到, 对于 $g\in{}B_0$ 解 $u$ 是唯一的. 对于 $P\in\Omega$, 定义 $B_0$ 上的线性泛函 $l_P$ 如下:
@@ -299,7 +299,7 @@ $$
 G(P,Q)=-\frac{1}{2\pi}\ln{}d(P,Q)+g_0(P,Q).
 $$
 
-(viii) 若 $h$ 在 $\bar{\Omega}$ 上二阶连续可微, 且在 $\Omega$ 内 $\Delta{}h=0$, 证明: $h(P)=\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial{}n}\mathrm{d}Q$ ($\forall{}P\in\Omega$), 其中 $\frac{\partial{}G}{\partial{}n}$ 是沿外法线方向的方向导数.
+(viii) 若 $h$ 在 $\bar{\Omega}$ 上二阶连续可微, 且在 $\Omega$ 内 $\Delta{}h=0$, 证明: $h(P)=\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial{}n}dQ$ ($\forall{}P\in\Omega$), 其中 $\frac{\partial{}G}{\partial{}n}$ 是沿外法线方向的方向导数.
 
 ### 解答 2.3-12
 
@@ -399,7 +399,7 @@ $$
 
 $\blacksquare$
 
-(viii) 记 $\nu$ 为 $\partial\Omega$ 的单位外法向量, 并约定边界上的 $\frac{\partial}{\partial\nu}$ 由 $\Omega$ 内侧取极限; $\mathrm{d}s$ 为边界弧长元. 在边界上由 (vii),
+(viii) 记 $\nu$ 为 $\partial\Omega$ 的单位外法向量, 并约定边界上的 $\frac{\partial}{\partial\nu}$ 由 $\Omega$ 内侧取极限; $ds$ 为边界弧长元. 在边界上由 (vii),
 
 $$
 G(P,Q)=-\frac{1}{2\pi}\ln{}d(P,Q)+\frac{1}{2\pi}\ln{}d(P,Q)=0,\quad\forall{}Q\in\partial\Omega.
@@ -408,13 +408,13 @@ $$
 固定 $P\in\Omega$ 与 $\varepsilon>0$ 使闭球 $\bar{B(P,\varepsilon)}\subset\Omega$, 记 $\Omega_\varepsilon=\Omega\setminus\bar{B(P,\varepsilon)}$. 在 $\Omega_\varepsilon$ 上 $h$ 与 $G(P,\cdot)$ 都二阶连续可微且 $\Delta{}h=0$; 又 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上调和 (由 (vii) $k_P$ 在 $\Omega$ 上调和, 而 $-\frac{1}{2\pi}\ln{}d(P,\cdot)$ 在 $Q\neq{}P$ 处调和). 对 $h$ 与 $G(P,\cdot)$ 在 $\Omega_\varepsilon$ 上用 Green 第二公式,
 
 $$
-\int_{\Omega_\varepsilon}(h\Delta{}G-G\Delta{}h)\mathrm{d}m=\int_{\partial\Omega_\varepsilon}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})\mathrm{d}s,
+\int_{\Omega_\varepsilon}(h\Delta{}G-G\Delta{}h)dm=\int_{\partial\Omega_\varepsilon}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})ds,
 $$
 
 左端被积函数恒为 $0$, 故左端为 $0$. 而 $\partial\Omega_\varepsilon=\partial\Omega\cup\partial{}B(P,\varepsilon)$, 在 $\partial\Omega$ 上 $G(P,\cdot)=0$, 于是
 
 $$
-0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})\mathrm{d}s.
+0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}ds+\int_{\partial{}B(P,\varepsilon)}(h\frac{\partial{}G}{\partial\nu}-G\frac{\partial{}h}{\partial\nu})ds.
 $$
 
 在 $\partial{}B(P,\varepsilon)$ 上, $\nu$ 指向球心 $P$, 即 $\nu=-\frac{Q-P}{\lvert{}Q-P\rvert}$, 且 $r=\lvert{}Q-P\rvert=\varepsilon$. 由 $G(P,Q)=-\frac{1}{2\pi}\ln{}r+k_P(Q)$ 与 $k_P$ 二阶连续可微,
@@ -426,19 +426,19 @@ $$
 其中 $C=\sup_{\bar{\Omega}}\lvert{}k_P\rvert$. 于是
 
 $$
-\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s=\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s.
+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}G}{\partial\nu}ds=\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,ds+\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}ds.
 $$
 
-因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,\mathrm{d}s\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon\max_{\bar{\Omega}}\lvert{}h\rvert{}M_1\to0$. 又
+因 $h$ 在 $P$ 连续, 圆周平均值 $\frac{1}{2\pi\varepsilon}\int_{\partial{}B(P,\varepsilon)}h\,ds\to{}h(P)$; 而 $\lvert\frac{\partial{}k_P}{\partial\nu}\rvert\le{}M_1$, 故第二项满足 $\lvert\int_{\partial{}B(P,\varepsilon)}h\frac{\partial{}k_P}{\partial\nu}ds\rvert\le2\pi\varepsilon\max_{\bar{\Omega}}\lvert{}h\rvert{}M_1\to0$. 又
 
 $$
-\lvert\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}\mathrm{d}s\rvert\le2\pi\varepsilon(\frac{\lvert\ln\varepsilon\rvert}{2\pi}+C)\max_{\bar{\Omega}}\lvert\nabla{}h\rvert\to0.
+\lvert\int_{\partial{}B(P,\varepsilon)}G\frac{\partial{}h}{\partial\nu}ds\rvert\le2\pi\varepsilon(\frac{\lvert\ln\varepsilon\rvert}{2\pi}+C)\max_{\bar{\Omega}}\lvert\nabla{}h\rvert\to0.
 $$
 
-于是 $0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}\mathrm{d}s+h(P)$, 即
+于是 $0=\int_{\partial\Omega}h\frac{\partial{}G}{\partial\nu}ds+h(P)$, 即
 
 $$
-h(P)=-\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial\nu}\mathrm{d}s,\quad\forall{}P\in\Omega.
+h(P)=-\int_{\partial\Omega}h(Q)\frac{\partial{}G(P,Q)}{\partial\nu}ds,\quad\forall{}P\in\Omega.
 $$
 
 $\blacksquare$

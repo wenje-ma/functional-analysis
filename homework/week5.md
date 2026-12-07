@@ -2,7 +2,7 @@
 
 > **习题 1.4-15 (平均连续性)**
 > 
-> 设 $f\in{}L^{p}(\mathbb{R})$, $1\le{}p<\infty$, 则 $\lim_{h\to0}(\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^{p}\,\mathrm{d}m)^{1/p}=0$.
+> 设 $f\in{}L^{p}(\mathbb{R})$, $1\le{}p<\infty$, 则 $\lim_{h\to0}(\int_{\mathbb{R}}\lvert{}f(x+h)-f(x)\rvert^{p}\,dm)^{1/p}=0$.
 
 > **引理 1.4.1 (基本点列与完备性)**
 > 
@@ -46,7 +46,7 @@
 
 > **定理 1.6.7 (Kolmogorov-Riesz-Fréchet 定理)**
 > 
-> 设 $A\subset{}L^{p}(\mathbb{R})$, $1\le{}p<\infty$. 则 $A$ 是完全有界集当且仅当下列三条件同时成立: (i) $A$ 是有界集; (ii) (等度 $L^{p}$-胎紧) 对每个 $\varepsilon>0$, 存在 $M>0$, 使得 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,\mathrm{d}m<\varepsilon^{p}$, $\forall{}f\in{}A$; (iii) (等度 $L^{p}$-范数连续) 对每个 $\varepsilon>0$, 存在 $\delta>0$, 使得 $\lVert{}f(x+h)-f(x)\rVert_{p}\le\varepsilon$, $\forall{}f\in{}A$, $\forall\lvert{}h\rvert<\delta$.
+> 设 $A\subset{}L^{p}(\mathbb{R})$, $1\le{}p<\infty$. 则 $A$ 是完全有界集当且仅当下列三条件同时成立: (i) $A$ 是有界集; (ii) (等度 $L^{p}$-胎紧) 对每个 $\varepsilon>0$, 存在 $M>0$, 使得 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,dm<\varepsilon^{p}$, $\forall{}f\in{}A$; (iii) (等度 $L^{p}$-范数连续) 对每个 $\varepsilon>0$, 存在 $\delta>0$, 使得 $\lVert{}f(x+h)-f(x)\rVert_{p}\le\varepsilon$, $\forall{}f\in{}A$, $\forall\lvert{}h\rvert<\delta$.
 
 > **定理 1.6.9 (紧度量空间上的性质)**
 > 
@@ -111,13 +111,13 @@ $$
 下证 $T$ 是压缩映射. 设 $\varphi_1,\varphi_2\in{}E$, $x\in{}B(x_0,r)$. 由于 $F(x,\cdot)$ 在包含线段 $[\varphi_2(x),\varphi_1(x)]$ 的开集 $V$ 上连续可微, 由向量值函数的微分中值定理 (积分形式),
 
 $$
-F(x,\varphi_1(x))-F(x,\varphi_2(x))=(\int_0^{1}\frac{\partial{}F}{\partial{}y}(x,\varphi_2(x)+t(\varphi_1(x)-\varphi_2(x)))\,\mathrm{d}t)(\varphi_1(x)-\varphi_2(x)).
+F(x,\varphi_1(x))-F(x,\varphi_2(x))=(\int_0^{1}\frac{\partial{}F}{\partial{}y}(x,\varphi_2(x)+t(\varphi_1(x)-\varphi_2(x)))\,dt)(\varphi_1(x)-\varphi_2(x)).
 $$
 
 因为 $\varphi_1,\varphi_2\in{}E$, 故 $\varphi_2(x)+t(\varphi_1(x)-\varphi_2(x))\in{}B(y_0,\delta)$, 故由 (2),
 
 $$
-\lvert(T\varphi_1)(x)-(T\varphi_2)(x)\rvert=\lvert(I-A^{-1}\int_0^{1}\frac{\partial{}F}{\partial{}y}(x,\varphi_2(x)t(\varphi_1(x)-\varphi_2(x)))\,\mathrm{d}t)(\varphi_1(x)-\varphi_2(x))\rvert\le\theta\lvert\varphi_1(x)-\varphi_2(x)\rvert.
+\lvert(T\varphi_1)(x)-(T\varphi_2)(x)\rvert=\lvert(I-A^{-1}\int_0^{1}\frac{\partial{}F}{\partial{}y}(x,\varphi_2(x)t(\varphi_1(x)-\varphi_2(x)))\,dt)(\varphi_1(x)-\varphi_2(x))\rvert\le\theta\lvert\varphi_1(x)-\varphi_2(x)\rvert.
 $$
 
 对 $x$ 取最大值, 得到 $\lVert{}T\varphi_1-T\varphi_2\rVert\le\theta\lVert\varphi_1-\varphi_2\rVert$, 其中 $0<\theta<1$. 故 $T$ 是 $E$ 上的压缩映射.
@@ -266,7 +266,7 @@ $\blacksquare$
 
 (i) $A$ 是有界集;
 
-(ii) 对每个 $\varepsilon>0$, 存在 $M>0$, 使得 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,\mathrm{d}m<\varepsilon^{p}$, $\forall{}f\in{}A$;
+(ii) 对每个 $\varepsilon>0$, 存在 $M>0$, 使得 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,dm<\varepsilon^{p}$, $\forall{}f\in{}A$;
 
 (iii) 对每个 $\varepsilon>0$, 存在 $\delta>0$, 使得 $\lVert{}f(x+h)-f(x)\rVert_{p}\le\varepsilon$, $\forall{}f\in{}A$, $\forall\lvert{}h\rvert<\delta$.
 
@@ -276,19 +276,19 @@ $\blacksquare$
 
 $\blacksquare$
 
-再证 (ii). 由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, $A$ 完全有界, 故对给定的 $\varepsilon>0$, $A$ 有有限的 $\frac{\varepsilon}{2}$-网 $\{f_1,\dots,f_N\}\subset{}A$. 由$L^{p}$ 函数的积分尾项趋于零 (胎紧性), 每个 $f_i\in{}L^{p}(\mathbb{R})$ 满足 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,\mathrm{d}m\to0$ ($M\to\infty$), 故存在 $M>0$ 使对一切 $i$ 有
+再证 (ii). 由**定义 1.6.3 ($\varepsilon$-网与完全有界集)**, $A$ 完全有界, 故对给定的 $\varepsilon>0$, $A$ 有有限的 $\frac{\varepsilon}{2}$-网 $\{f_1,\dots,f_N\}\subset{}A$. 由$L^{p}$ 函数的积分尾项趋于零 (胎紧性), 每个 $f_i\in{}L^{p}(\mathbb{R})$ 满足 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,dm\to0$ ($M\to\infty$), 故存在 $M>0$ 使对一切 $i$ 有
 
 $$
-(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,\mathrm{d}m)^{1/p}<\frac{\varepsilon}{2}.
+(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,dm)^{1/p}<\frac{\varepsilon}{2}.
 $$
 
 对任意 $f\in{}A$, 存在 $i$ 使 $\lVert{}f-f_i\rVert_{p}<\frac{\varepsilon}{2}$. 由 Minkowski 不等式,
 
 $$
-(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,\mathrm{d}m)^{1/p}\le(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)-f_i(x)\rvert^{p}\,\mathrm{d}m)^{1/p}+(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,\mathrm{d}m)^{1/p}\le\lVert{}f-f_i\rVert_{p}+\frac{\varepsilon}{2}<\varepsilon.
+(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,dm)^{1/p}\le(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)-f_i(x)\rvert^{p}\,dm)^{1/p}+(\int_{\{\lvert{}x\rvert>M\}}\lvert{}f_i(x)\rvert^{p}\,dm)^{1/p}\le\lVert{}f-f_i\rVert_{p}+\frac{\varepsilon}{2}<\varepsilon.
 $$
 
-于是 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,\mathrm{d}m<\varepsilon^{p}$ ($\forall{}f\in{}A$), (ii) 得证.
+于是 $\int_{\{\lvert{}x\rvert>M\}}\lvert{}f(x)\rvert^{p}\,dm<\varepsilon^{p}$ ($\forall{}f\in{}A$), (ii) 得证.
 
 $\blacksquare$
 
@@ -432,7 +432,7 @@ $\blacksquare$
 
 ## 1.6-11 ($L^1$ 单位球上的线性泛函与上确界不可达)
 
-设 $B_1=\{f\in{}L^{1}[a,b]:\,\lVert{}f\rVert_1\le1\}$ 是实 $L^{1}[a,b]$ 的闭单位球, $g\in{}L^{\infty}[a,b]$ 是实值函数. 对 $f\in{}B_1$, 定义 $F_g(f)=\int_a^{b}fg\,\mathrm{d}m$. 证明 $F_g$ 在 $B_1$ 上是连续的, 并且
+设 $B_1=\{f\in{}L^{1}[a,b]:\,\lVert{}f\rVert_1\le1\}$ 是实 $L^{1}[a,b]$ 的闭单位球, $g\in{}L^{\infty}[a,b]$ 是实值函数. 对 $f\in{}B_1$, 定义 $F_g(f)=\int_a^{b}fg\,dm$. 证明 $F_g$ 在 $B_1$ 上是连续的, 并且
 
 $$
 \sup_{f\in{}B_1}F_g(f)=\lVert{}g\rVert_{\infty};
@@ -445,7 +445,7 @@ $$
 先证 $F_g$ 连续. 对 $f,h\in{}B_1$, 由$L^{\infty}$ 范数的定义 ($\lvert{}g\rvert\le\lVert{}g\rVert_{\infty}$ a.e.) 与 $L^{1}$-范数定义,
 
 $$
-\lvert{}F_g(f)-F_g(h)\rvert=\lvert\int_a^{b}(f-h)g\,\mathrm{d}m\rvert\le\int_a^{b}\lvert{}f-h\rvert\lvert{}g\rvert\,\mathrm{d}m\le\lVert{}g\rVert_{\infty}\int_a^{b}\lvert{}f-h\rvert\,\mathrm{d}m=\lVert{}g\rVert_{\infty}\lVert{}f-h\rVert_1.
+\lvert{}F_g(f)-F_g(h)\rvert=\lvert\int_a^{b}(f-h)g\,dm\rvert\le\int_a^{b}\lvert{}f-h\rvert\lvert{}g\rvert\,dm\le\lVert{}g\rVert_{\infty}\int_a^{b}\lvert{}f-h\rvert\,dm=\lVert{}g\rVert_{\infty}\lVert{}f-h\rVert_1.
 $$
 
 由于 $\lVert{}g\rVert_\infty$ 与 $f$, $h$ 无关, 故认为是常数. 即 $F_g$ 是 $B_1$ 上的 Lipschitz 映射, 从而是连续的.
@@ -455,7 +455,7 @@ $\blacksquare$
 再证 $\sup_{f\in{}B_1}F_g(f)=\lVert{}g\rVert_{\infty}$. 先看上界: 对任意 $f\in{}B_1$, 同样有
 
 $$
-F_g(f)=\int_a^{b}fg\,\mathrm{d}m\le\int_a^{b}\lvert{}f\rvert\lvert{}g\rvert\,\mathrm{d}m\le\lVert{}g\rVert_{\infty}\lVert{}f\rVert_1\le\lVert{}g\rVert_{\infty},
+F_g(f)=\int_a^{b}fg\,dm\le\int_a^{b}\lvert{}f\rvert\lvert{}g\rvert\,dm\le\lVert{}g\rVert_{\infty}\lVert{}f\rVert_1\le\lVert{}g\rVert_{\infty},
 $$
 
 故 $\sup_{f\in{}B_1}F_g(f)\le\lVert{}g\rVert_{\infty}$.
@@ -466,10 +466,10 @@ $$
 f_\varepsilon(x)=\frac{\operatorname{sign}(g(x))}{m(E_\varepsilon)}\chi_{E_\varepsilon}(x),
 $$
 
-其中 $\operatorname{sign}(g)$ 是 $g$ 的符号函数 (可测). 则 $\lVert{}f_\varepsilon\rVert_1=\int_{E_\varepsilon}\frac{\lvert\operatorname{sign}(g)\rvert}{m(E_\varepsilon)}\,\mathrm{d}m=\frac{m(E_\varepsilon)}{m(E_\varepsilon)}=1$, 故 $f_\varepsilon\in{}B_1$. 于是
+其中 $\operatorname{sign}(g)$ 是 $g$ 的符号函数 (可测). 则 $\lVert{}f_\varepsilon\rVert_1=\int_{E_\varepsilon}\frac{\lvert\operatorname{sign}(g)\rvert}{m(E_\varepsilon)}\,dm=\frac{m(E_\varepsilon)}{m(E_\varepsilon)}=1$, 故 $f_\varepsilon\in{}B_1$. 于是
 
 $$
-F_g(f_\varepsilon)=\int_{E_\varepsilon}\frac{g(x)\operatorname{sign}(g(x))}{m(E_\varepsilon)}\,\mathrm{d}m=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert{}g(x)\rvert\,\mathrm{d}m\ge\frac{(\lVert{}g\rVert_{\infty}-\varepsilon)\,m(E_\varepsilon)}{m(E_\varepsilon)}=\lVert{}g\rVert_{\infty}-\varepsilon.
+F_g(f_\varepsilon)=\int_{E_\varepsilon}\frac{g(x)\operatorname{sign}(g(x))}{m(E_\varepsilon)}\,dm=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert{}g(x)\rvert\,dm\ge\frac{(\lVert{}g\rVert_{\infty}-\varepsilon)\,m(E_\varepsilon)}{m(E_\varepsilon)}=\lVert{}g\rVert_{\infty}-\varepsilon.
 $$
 
 故对任意 $\varepsilon>0$ 有 $\sup_{f\in{}B_1}F_g(f)\ge\lVert{}g\rVert_{\infty}-\varepsilon$, 令 $\varepsilon\to0$ 得 $\sup_{f\in{}B_1}F_g(f)\ge\lVert{}g\rVert_{\infty}$. 综合上下界, $\sup_{f\in{}B_1}F_g(f)=\lVert{}g\rVert_{\infty}$.
@@ -479,10 +479,10 @@ $\blacksquare$
 最后说明 $g(x)=x-a$ 时 $\sup$ 不能达到. 此时 $\lVert{}g\rVert_{\infty}=b-a$. 若存在 $f\in{}B_1$ 使 $F_g(f)=\lVert{}g\rVert_{\infty}=b-a$, 则由 $x-a\le{}b-a$ 对一切 $x\in[a,b]$ 成立,
 
 $$
-b-a=F_g(f)=\int_a^{b}(x-a)f\,\mathrm{d}m\le\int_a^{b}(b-a)\lvert{}f\rvert\,\mathrm{d}m=(b-a)\lVert{}f\rVert_1\le{}b-a.
+b-a=F_g(f)=\int_a^{b}(x-a)f\,dm\le\int_a^{b}(b-a)\lvert{}f\rvert\,dm=(b-a)\lVert{}f\rVert_1\le{}b-a.
 $$
 
-上式必须处处取等号, 特别地 $\lVert{}f\rVert_1=1$ 且 $\int_a^{b}(x-a)f\,\mathrm{d}m=\int_a^{b}(b-a)\lvert{}f\rvert\,\mathrm{d}m$. 由 $x-a<{}b-a$ 在除点 $b$ 外的一切点成立, 被积函数 $(b-a)\lvert{}f\rvert-(x-a)f\ge0$ 但积分为 $0$, 由非负可测函数积分为零则几乎处处为零, 最后这个等式迫使 $f$ 几乎处处为零 ($f\neq0$ 的点只能落在单点集 $\{b\}$ 上, 其测度为 $0$), 这与 $\lVert{}f\rVert_1=1$ 矛盾. 故不存在 $f\in{}B_1$ 使 $F_g(f)=\lVert{}g\rVert_{\infty}$, 即 $\sup$ 不能达到.
+上式必须处处取等号, 特别地 $\lVert{}f\rVert_1=1$ 且 $\int_a^{b}(x-a)f\,dm=\int_a^{b}(b-a)\lvert{}f\rvert\,dm$. 由 $x-a<{}b-a$ 在除点 $b$ 外的一切点成立, 被积函数 $(b-a)\lvert{}f\rvert-(x-a)f\ge0$ 但积分为 $0$, 由非负可测函数积分为零则几乎处处为零, 最后这个等式迫使 $f$ 几乎处处为零 ($f\neq0$ 的点只能落在单点集 $\{b\}$ 上, 其测度为 $0$), 这与 $\lVert{}f\rVert_1=1$ 矛盾. 故不存在 $f\in{}B_1$ 使 $F_g(f)=\lVert{}g\rVert_{\infty}$, 即 $\sup$ 不能达到.
 
 $\blacksquare$
 

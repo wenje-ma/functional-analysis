@@ -24,7 +24,7 @@
 
 > **例 1.3.9 (Hermite 多项式构成完备正交系)**
 > 
-> 令 $H_n(t)=(-1)^n\mathrm{e}^{t^2}\frac{\mathrm{d}^n}{\mathrm{d}t^n}\mathrm{e}^{-t^2}$ 为 Hermite 多项式, 则 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}\mathrm{e}^{-t^2/2}H_n(t)$ 组成 $L^2(\mathbb{R},\mathrm{e}^{-x^2}\mathrm{d}m(x))$ 中的完备标准正交系.
+> 令 $H_n(t)=(-1)^ne^{t^2}\frac{d^n}{dt^n}e^{-t^2}$ 为 Hermite 多项式, 则 $\psi_n(t)=(2^nn!\sqrt\pi)^{-1/2}e^{-t^2/2}H_n(t)$ 组成 $L^2(\mathbb{R},e^{-x^2}dm(x))$ 中的完备标准正交系.
 
 > **注 1.4.1 ($L^{p}$ 中的稠密子集)**
 > 
@@ -72,7 +72,7 @@
 
 > **例 2.1.6 (Fourier 变换)**
 > 
-> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\hat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+> 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $\mathcal{F}(f)$ (或记作 $\hat{f}$) 为 $\mathcal{F}(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\piitx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $\mathcal{F}:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
 > **例 2.1.8 (有限维赋范空间上的线性算子连续)**
 > 
@@ -80,11 +80,11 @@
 
 > **例 2.1.9 (微分算子的无界性)**
 > 
-> 设 $X=C^{(1)}[a,b]$, 视 $X$ 为 $C[a,b]$ 的子空间 (就是说, $X$ 中的范数取为 $C[a,b]$ 中的范数) 时, $X$ 也成为一个赋范线性空间. 定义算子 $D:X\to{}C[a,b]$ 如下: $(Dx)(t)=\frac{\mathrm{d}}{\mathrm{d}t}x(t),\quad\forall{}x\in{}X$. 那么 $D$ 显然是线性算子. $D$ 是无界的: 取 $x_n(t)=\mathrm{e}^{-n(t-a)}$, 则 $\lVert{}x_n\rVert=1$, 但 $(Dx_n)(t)=-n\mathrm{e}^{-n(t-a)}$, 故 $\lVert{}Dx_n\rVert=n\to\infty$.
+> 设 $X=C^{(1)}[a,b]$, 视 $X$ 为 $C[a,b]$ 的子空间 (就是说, $X$ 中的范数取为 $C[a,b]$ 中的范数) 时, $X$ 也成为一个赋范线性空间. 定义算子 $D:X\to{}C[a,b]$ 如下: $(Dx)(t)=\frac{d}{dt}x(t),\quad\forall{}x\in{}X$. 那么 $D$ 显然是线性算子. $D$ 是无界的: 取 $x_n(t)=e^{-n(t-a)}$, 则 $\lVert{}x_n\rVert=1$, 但 $(Dx_n)(t)=-ne^{-n(t-a)}$, 故 $\lVert{}Dx_n\rVert=n\to\infty$.
 
 > **例 2.2.1 (线性泛函的核 (iv))**
 > 
-> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函, 且 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$. 它的核 $\ker{}F_\varphi=\{\psi\in{}L^p[0,1]:\,\int_0^1\psi(t)\bar{\varphi(t)}\,\mathrm{d}t=0\}$.
+> 设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,dt$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函, 且 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$. 它的核 $\ker{}F_\varphi=\{\psi\in{}L^p[0,1]:\,\int_0^1\psi(t)\bar{\varphi(t)}\,dt=0\}$.
 
 > **定义 2.2.2 (保范算子与同构)**
 > 
@@ -124,11 +124,11 @@
 
 ### 解答 2.1-1
 
-不一定. 反例取自**例 2.1.9 (微分算子的无界性)**: 取 $X=C^{(1)}[a,b]$ 按 $C[a,b]$ 的范数 $\lVert{}x\rVert=\max_{t\in[a,b]}\lvert{}x(t)\rvert$, $Y=C[a,b]$, $T=D$, 其中 $$(Dx)(t)=\frac{\mathrm{d}}{\mathrm{d}t}x(t),\quad{}x\in{}X.$$ 先证 $\ker{}D$ 是 $X$ 的闭集. 由 $Dx=0$ 当且仅当 $x'$ 在 $[a,b]$ 上恒为 $0$, 而闭区间上导数恒为 $0$ 的函数是常值函数, 故 $$\ker{}D=\{x\in{}X:\,\exists\,c\in\mathbb{R},x(t)=c,\forall\,t\in[a,b]\}.$$ 设 $\{x_n\}\subset\ker{}D$ 且 $x_n\to{}x$ 于 $X$, 则 $x_n\equiv{}c=x$, $\forall\,n\in\mathbb{N}$. 故 $x\in\ker{}D$, 即 $\ker{}D$ 闭.
+不一定. 反例取自**例 2.1.9 (微分算子的无界性)**: 取 $X=C^{(1)}[a,b]$ 按 $C[a,b]$ 的范数 $\lVert{}x\rVert=\max_{t\in[a,b]}\lvert{}x(t)\rvert$, $Y=C[a,b]$, $T=D$, 其中 $$(Dx)(t)=\frac{d}{dt}x(t),\quad{}x\in{}X.$$ 先证 $\ker{}D$ 是 $X$ 的闭集. 由 $Dx=0$ 当且仅当 $x'$ 在 $[a,b]$ 上恒为 $0$, 而闭区间上导数恒为 $0$ 的函数是常值函数, 故 $$\ker{}D=\{x\in{}X:\,\exists\,c\in\mathbb{R},x(t)=c,\forall\,t\in[a,b]\}.$$ 设 $\{x_n\}\subset\ker{}D$ 且 $x_n\to{}x$ 于 $X$, 则 $x_n\equiv{}c=x$, $\forall\,n\in\mathbb{N}$. 故 $x\in\ker{}D$, 即 $\ker{}D$ 闭.
 
 $\blacksquare$
 
-再证 $D$ 无界. 取 $x_n(t)=\mathrm{e}^{-n(t-a)}$, 则 $\lVert{}x_n\rVert=\max_t\mathrm{e}^{-n(t-a)}=1$, 而 $(Dx_n)(t)=-n\mathrm{e}^{-n(t-a)}$, 故 $\lVert{}Dx_n\rVert=n$ 无界.
+再证 $D$ 无界. 取 $x_n(t)=e^{-n(t-a)}$, 则 $\lVert{}x_n\rVert=\max_te^{-n(t-a)}=1$, 而 $(Dx_n)(t)=-ne^{-n(t-a)}$, 故 $\lVert{}Dx_n\rVert=n$ 无界.
 
 $\blacksquare$
 
@@ -299,28 +299,28 @@ $\blacksquare$
 $T$ 是 $C[a,b]$ 到自身的积分算子:
 
 $$
-(T\varphi)(s)=\int_a^bK(s,t)\varphi(t)\mathrm{d}t,\quad\varphi\in{}C[a,b],
+(T\varphi)(s)=\int_a^bK(s,t)\varphi(t)dt,\quad\varphi\in{}C[a,b],
 $$
 
 其中 $K(s,t)$ 是 $[a,b]\times[a,b]$ 上二元连续函数. 证明
 
 $$
-\lVert{}T\rVert=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvert\mathrm{d}t.
+\lVert{}T\rVert=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvertdt.
 $$
 
 ### 解答 2.1-5
 
-记 $M=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvert\mathrm{d}t$. 上界. 对任意 $\varphi\in{}C[a,b]$ 与 $s\in[a,b]$,
+记 $M=\max_{a\le{}s\le{}b}\int_a^b\lvert{}K(s,t)\rvertdt$. 上界. 对任意 $\varphi\in{}C[a,b]$ 与 $s\in[a,b]$,
 
 $$
-\lvert(T\varphi)(s)\rvert\le\int_a^b\lvert{}K(s,t)\rvert\lvert\varphi(t)\rvert\mathrm{d}t\le\lVert\varphi\rVert\int_a^b\lvert{}K(s,t)\rvert\mathrm{d}t\le{}M\lVert\varphi\rVert,
+\lvert(T\varphi)(s)\rvert\le\int_a^b\lvert{}K(s,t)\rvert\lvert\varphi(t)\rvertdt\le\lVert\varphi\rVert\int_a^b\lvert{}K(s,t)\rvertdt\le{}M\lVert\varphi\rVert,
 $$
 
 对 $s$ 取最大值得 $\lVert{}T\varphi\rVert\le{}M\lVert\varphi\rVert$, 故 $\lVert{}T\rVert\le{}M$.
 
 $\blacksquare$
 
-下界. 取 $s_0\in[a,b]$ 使 $\int_a^b\lvert{}K(s_0,t)\rvert\mathrm{d}t=M$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=1$), 存在 $g_n\in{}C_c^\infty(\mathbb{R})$ 使
+下界. 取 $s_0\in[a,b]$ 使 $\int_a^b\lvert{}K(s_0,t)\rvertdt=M$. 由**注 1.4.1 ($L^{p}$ 中的稠密子集)(i)** (取 $n=1$, $p=1$), 存在 $g_n\in{}C_c^\infty(\mathbb{R})$ 使
 
 $$
 g_n\to\chi_{[a,b]}(t)\operatorname{sign}(K(s_0,t))\quad\text{于~}L^1(\mathbb{R}).
@@ -331,7 +331,7 @@ $$
 由于被积函数被可积函数 $\lvert{}K(s_0,t)\rvert$ 控制, 由控制收敛定理,
 
 $$
-(T\varphi_n)(s_0)=\int_a^bK(s_0,t)\varphi_n(t)\mathrm{d}t\to\int_a^b\lvert{}K(s_0,t)\rvert\mathrm{d}t=M,\quad{}n\to\infty.
+(T\varphi_n)(s_0)=\int_a^bK(s_0,t)\varphi_n(t)dt\to\int_a^b\lvert{}K(s_0,t)\rvertdt=M,\quad{}n\to\infty.
 $$
 
 由**定义 2.1.2 (算子范数)**
@@ -346,7 +346,7 @@ $\blacksquare$
 
 ## 2.1-6 (微分算子的范数)
 
-证明 $\frac{\mathrm{d}}{\mathrm{d}x}$ 是 $C^{(k)}[a,b]$ ($k\ge1$) 到 $C[a,b]$ 的连续线性算子, 并求出它的范数. 其中 $C^{(k)}[a,b]$ 是区间 $[a,b]$ 中具有连续的 $k$ 阶导函数的函数全体, 以
+证明 $\frac{d}{dx}$ 是 $C^{(k)}[a,b]$ ($k\ge1$) 到 $C[a,b]$ 的连续线性算子, 并求出它的范数. 其中 $C^{(k)}[a,b]$ 是区间 $[a,b]$ 中具有连续的 $k$ 阶导函数的函数全体, 以
 
 $$
 \lVert{}x\rVert=\max_{0\le{}j\le{}k}\max_{t\in[a,b]}\lvert{}x^{(j)}(t)\rvert
@@ -356,7 +356,7 @@ $$
 
 ### 解答 2.1-6
 
-线性. 记 $T=\frac{\mathrm{d}}{\mathrm{d}x}$, 即 $(Tx)(t)=x'(t)$. 因求导是线性运算, 故 $T$ 是从 $C^{(k)}[a,b]$ 到 $C[a,b]$ 的线性算子.
+线性. 记 $T=\frac{d}{dx}$, 即 $(Tx)(t)=x'(t)$. 因求导是线性运算, 故 $T$ 是从 $C^{(k)}[a,b]$ 到 $C[a,b]$ 的线性算子.
 
 连续性与 $\lVert{}T\rVert\le1$. 对任意 $x\in{}C^{(k)}[a,b]$,
 
@@ -364,7 +364,7 @@ $$
 \lVert{}Tx\rVert=\max_{t\in[a,b]}\lvert{}x'(t)\rvert\le\max_{0\le{}j\le{}k}\max_{t\in[a,b]}\lvert{}x^{(j)}(t)\rvert=\lVert{}x\rVert,
 $$
 
-故由**定理 2.1.1 (线性算子有界与连续的等价条件)** ($(\mathrm{iii})\Rightarrow(\mathrm{i})$), $T$ 连续, 且由**定义 2.1.2 (算子范数)** 有 $\lVert{}T\rVert\le1$.
+故由**定理 2.1.1 (线性算子有界与连续的等价条件)** ($(\mathrm{iii})\Rightarrow(i)$), $T$ 连续, 且由**定义 2.1.2 (算子范数)** 有 $\lVert{}T\rVert\le1$.
 
 $\lVert{}T\rVert=1$. 取 $x(t)=\sin(t-a)$, 则 $\lVert{}x\rVert=1$. 且
 
@@ -404,7 +404,7 @@ $\blacksquare$
 
 ## 2.1-8 (阶梯函数的 Fourier 变换与 $L^{2}$ 上的等距延拓)
 
-令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\hat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $T:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
+令 $A$ 为 $L^2(\mathbb{R})$ 中阶梯函数全体. 对 $f\in{}L^1(\mathbb{R})$, 定义它的 Fourier 变换 $T(f)$ (或记作 $\hat{f}$) 为 $T(f)(t)=\int_{\mathbb{R}}f(x)e^{-2\piitx}\,dx,\quad{}f\in{}L^1(\mathbb{R})$. 则 $\hat{f}$ 是 $\mathbb{R}$ 上的连续函数, 且当 $\lvert{}t\rvert\to\infty$ 时 $\hat{f}(t)\to0$; 因此 $T:f\mapsto\hat{f}$ 是 $L^1(\mathbb{R})$ 到 $c_0(\mathbb{R})$ 的线性算子.
 
 (i) 证明: 存在有界线性算子 $T:L^2(\mathbb{R})\to{}L^2(\mathbb{R})$, 使得 $T$ 是等距的: 即 $\lVert{}Tf\rVert=\lVert{}f\rVert$, 且对于 $f\in{}A$ 有 $T(f)=\hat{f}$.
 
@@ -415,7 +415,7 @@ $\blacksquare$
 (i) $f\mapsto\hat{f}$ 在 $A$ 上线性且保范. 线性由积分对 $f$ 的线性性得到. 因 $A$ 中每个函数是有限个区间指示函数的线性组合, 因此保范性只需对 $f=\chi_{[\alpha,\beta]}$ 验证. 对 $t\neq0$,
 
 $$
-\hat{f}(t)=\int_\alpha^\beta\mathrm{e}^{-2\pi\mathrm{i}tx}\,\mathrm{d}x=\mathrm{e}^{-\pi\mathrm{i}t(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
+\hat{f}(t)=\int_\alpha^\betae^{-2\piitx}\,dx=e^{-\piit(\alpha+\beta)}\frac{\sin(\pi{}t(\beta-\alpha))}{\pi{}t},
 $$
 
 故
@@ -424,13 +424,13 @@ $$
 \lvert\hat{f}(t)\rvert^2=\frac{\sin^2(\pi{}tL)}{\pi^2t^2},\quad{}L=\beta-\alpha>0.
 $$
 
-令 $u=\pi{}tL$, 则 $\mathrm{d}t=\mathrm{d}u/(\pi{}L)$, $\pi^2t^2=u^2/L^2$, 于是
+令 $u=\pi{}tL$, 则 $dt=du/(\pi{}L)$, $\pi^2t^2=u^2/L^2$, 于是
 
 $$
-\int_{\mathbb{R}}\lvert\hat{f}(t)\rvert^2\mathrm{d}t=\int_{\mathbb{R}}\frac{L\sin^2u}{\pi{}u^2}\,\mathrm{d}u=\frac{L}{\pi}\cdot\pi=L=\lVert{}f\rVert_2^2.
+\int_{\mathbb{R}}\lvert\hat{f}(t)\rvert^2dt=\int_{\mathbb{R}}\frac{L\sin^2u}{\pi{}u^2}\,du=\frac{L}{\pi}\cdot\pi=L=\lVert{}f\rVert_2^2.
 $$
 
-其中用了 $\int_{\mathbb{R}}\frac{\sin^2u}{u^2}\,\mathrm{d}u=\pi$ 与 $\lVert{}f\rVert_2^2=m([\alpha,\beta])=L$.
+其中用了 $\int_{\mathbb{R}}\frac{\sin^2u}{u^2}\,du=\pi$ 与 $\lVert{}f\rVert_2^2=m([\alpha,\beta])=L$.
 
 $\blacksquare$
 
@@ -456,16 +456,16 @@ $\blacksquare$
 
 ## 2.2-1 ($L^{q}$ 诱导的有界线性泛函的范数)
 
-设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函. 证明 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$.
+设 $1\le{}q\le\infty$, $\frac1q+\frac1p=1$. 对于 $\varphi\in{}L^q[a,b]$, 令 $F_\varphi(\psi)=\int_{[a,b]}\psi(t)\bar{\varphi(t)}\,dt$, 由 Hölder 不等式, $F_\varphi$ 为 $L^p[0,1]$ 上的有界线性泛函. 证明 $\lVert{}F_\varphi\rVert=\lVert\varphi\rVert_q$.
 
 ### 解答 2.2-1
 
-记 $F=F_\varphi$, 即 $F(\psi)=\int_a^b\psi(t)\bar{\varphi(t)}\,\mathrm{d}t$.
+记 $F=F_\varphi$, 即 $F(\psi)=\int_a^b\psi(t)\bar{\varphi(t)}\,dt$.
 
 情形 $1<{}q<\infty$ (此时 $p=\frac{q}{q-1}$): 上界: 对任意 $\psi\in{}L^p[a,b]$, 由 Hölder 不等式,
 
 $$
-\lvert{}F(\psi)\rvert\le\int_a^b\lvert\psi(t)\rvert\lvert\varphi(t)\rvert\mathrm{d}t\le\lVert\psi\rVert_p\lVert\varphi\rVert_q,
+\lvert{}F(\psi)\rvert\le\int_a^b\lvert\psi(t)\rvert\lvert\varphi(t)\rvertdt\le\lVert\psi\rVert_p\lVert\varphi\rVert_q,
 $$
 
 故 $\lVert{}F\rVert\le\lVert\varphi\rVert_q$.
@@ -481,7 +481,7 @@ $$
 则 $\lvert\psi\rvert=\lvert\varphi\rvert^{q-1}$, $g\bar\varphi=\lvert\varphi\rvert^{q-2}\varphi\bar\varphi=\lvert\varphi\rvert^{q}$. 由 $(q-1)p=q$ 得
 
 $$
-\lVert\psi\rVert_p^p=\int_a^b\lvert\varphi\rvert^{(q-1)p}\mathrm{d}t=\int_a^b\lvert\varphi\rvert^q\mathrm{d}t=\lVert\varphi\rVert_q^q,\quad{}F(\psi)=\int_a^b\lvert\varphi\rvert^q\mathrm{d}t=\lVert\varphi\rVert_q^q.
+\lVert\psi\rVert_p^p=\int_a^b\lvert\varphi\rvert^{(q-1)p}dt=\int_a^b\lvert\varphi\rvert^qdt=\lVert\varphi\rVert_q^q,\quad{}F(\psi)=\int_a^b\lvert\varphi\rvert^qdt=\lVert\varphi\rVert_q^q.
 $$
 
 由 $(q-1)p=q$ 得 $\lVert\psi\rVert_p=\lVert\varphi\rVert_q^{\frac{q}p}=\lVert\varphi\rVert_q^{q-1}$, 依据**定义 2.1.2 (算子范数)**,
@@ -504,7 +504,7 @@ $$
 \psi(t)=\begin{cases}\varphi(t)/\lvert\varphi(t)\rvert,&\varphi(t)\neq0,\\0,&\varphi(t)=0,\end{cases}
 $$
 
-则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\bar\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvert\mathrm{d}t=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
+则 $\lvert\psi\rvert\le1$, 故 $\lVert\psi\rVert_\infty\le1$, 且 $\psi\bar\varphi=\lvert\varphi\rvert$, 于是 $F(\psi)=\int_a^b\lvert\varphi\rvertdt=\lVert\varphi\rVert_1$, 从而 $\lVert{}F\rVert\ge\lVert\varphi\rVert_1$.
 
 $\blacksquare$
 
@@ -521,7 +521,7 @@ $$
 则 $\lVert\psi\rVert_1=1$, 且
 
 $$
-F(\psi)=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert\varphi(t)\rvert\mathrm{d}t\ge\lVert\varphi\rVert_\infty-\varepsilon,
+F(\psi)=\frac{1}{m(E_\varepsilon)}\int_{E_\varepsilon}\lvert\varphi(t)\rvertdt\ge\lVert\varphi\rVert_\infty-\varepsilon,
 $$
 
 于是 $\lVert{}F\rVert\ge\lVert\varphi\rVert_\infty-\varepsilon$; 令 $\varepsilon\to0$ 得 $\lVert{}F\rVert\ge\lVert\varphi\rVert_\infty$.
@@ -608,17 +608,17 @@ $\blacksquare$
 
 ## 2.2-7 (多项式在加权 $L^{2}$ 空间中稠密)
 
-令 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 为 Hilbert 空间:
+令 $L^2(\mathbb{R},e^{-t^2}dt)$ 为 Hilbert 空间:
 
 $$
-L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)\overset{\text{def}}{=}\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\,\lVert{}f\rVert_2=(\int_{\mathbb{R}}\lvert{}f(t)\rvert^2\mathrm{e}^{-t^2}\mathrm{d}t)^{\frac12}<+\infty\}.
+L^2(\mathbb{R},e^{-t^2}dt)\overset{\text{def}}{=}\{f\;\text{在}\;\mathbb{R}\;\text{上~Lebesgue~可测}:\,\lVert{}f\rVert_2=(\int_{\mathbb{R}}\lvert{}f(t)\rvert^2e^{-t^2}dt)^{\frac12}<+\infty\}.
 $$
 
-证明: 多项式全体在 $L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$ 中稠密.
+证明: 多项式全体在 $L^2(\mathbb{R},e^{-t^2}dt)$ 中稠密.
 
 ### 解答 2.2-7
 
-记 $H=L^2(\mathbb{R},\mathrm{e}^{-t^2}\mathrm{d}t)$, $P$ 为多项式全体. **推论 1.3.3 (正交补与稠密性)**, 只需证明对任意 $f\in{}H$, 若 $f\perp{}P$ 则 $f=0$. 由**例 1.3.9 (Hermite 多项式构成完备正交系)**, $\{\psi_n\}$ 关于 Lebesgue 测度标准正交, 且是完备的. 由**定理 1.3.2 (标准正交基的等价条件)(iii)**, $f\perp{}P$ 推出 $f=0$ 于 $H$.
+记 $H=L^2(\mathbb{R},e^{-t^2}dt)$, $P$ 为多项式全体. **推论 1.3.3 (正交补与稠密性)**, 只需证明对任意 $f\in{}H$, 若 $f\perp{}P$ 则 $f=0$. 由**例 1.3.9 (Hermite 多项式构成完备正交系)**, $\{\psi_n\}$ 关于 Lebesgue 测度标准正交, 且是完备的. 由**定理 1.3.2 (标准正交基的等价条件)(iii)**, $f\perp{}P$ 推出 $f=0$ 于 $H$.
 
 $\blacksquare$
 

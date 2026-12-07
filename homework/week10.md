@@ -58,7 +58,7 @@
 
 > **注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**
 > 
-> 设 $(X,\mathcal{R})$ 是可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的连续线性泛函 $\psi$, 存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使 $\psi(f)=\int_Xfg\,\mathrm{d}\mu$ 对一切 $f\in{}L^p(X,\mu)$ 成立, 且 $\lVert\psi\rVert=\lVert{}g\rVert_q$; 特别地 $(L^1)^*=L^\infty$.
+> 设 $(X,\mathcal{R})$ 是可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的连续线性泛函 $\psi$, 存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使 $\psi(f)=\int_Xfg\,d\mu$ 对一切 $f\in{}L^p(X,\mu)$ 成立, 且 $\lVert\psi\rVert=\lVert{}g\rVert_q$; 特别地 $(L^1)^*=L^\infty$.
 
 > **定义 2.5.2 (弱收敛与弱*收敛)**
 > 
@@ -66,7 +66,7 @@
 
 > **定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**
 > 
-> 设 $X$ 是紧度量空间, 对 $C(X)$ 上的连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,\mathrm{d}\mu(t)$ 对一切 $x\in{}C(X)$ 成立, 并且 $\lVert{}f\rVert=\lvert\mu\rvert(X)$.
+> 设 $X$ 是紧度量空间, 对 $C(X)$ 上的连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,d\mu(t)$ 对一切 $x\in{}C(X)$ 成立, 并且 $\lVert{}f\rVert=\lvert\mu\rvert(X)$.
 
 > **定义 2.5.3 (弱拓扑与弱*拓扑)**
 > 
@@ -179,13 +179,13 @@ $$
 充分性. 设 $x_n(t)\to{}x_0(t)$ 对一切 $t\in[a,b]$ 成立. 任给 $f\in{}C[a,b]^*$, 由**定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**, 存在 $[a,b]$ 上唯一的全有限广义测度 $\mu$ 使得
 
 $$
-f(x)=\int_a^bx(t)\,\mathrm{d}\mu(t),\quad\forall{}x\in{}C[a,b],
+f(x)=\int_a^bx(t)\,d\mu(t),\quad\forall{}x\in{}C[a,b],
 $$
 
 且 $\lVert{}f\rVert=\lvert\mu\rvert([a,b])$. 因 $\lvert{}x_n\rvert\le{}M$ 且 $x_n(t)\to{}x_0(t)$ 逐点, 由控制收敛定理,
 
 $$
-\lvert{}f(x_n)-f(x_0)\rvert\le\int_a^b\lvert{}x_n(t)-x_0(t)\rvert\,\mathrm{d}\lvert\mu\rvert(t)\to0.
+\lvert{}f(x_n)-f(x_0)\rvert\le\int_a^b\lvert{}x_n(t)-x_0(t)\rvert\,d\lvert\mu\rvert(t)\to0.
 $$
 
 故 $f(x_n)\to{}f(x_0)$ 对一切 $f\in{}C[a,b]^*$ 成立, 即 $x_n\rightharpoonup{x}_0$.
@@ -197,30 +197,30 @@ $\blacksquare$
 设 $\{f_n\}$ 是 $L^1[0,1]$ 中的一致有界点列. 证明: $f_n$ 弱收敛于一个可积函数 $f$, 当且仅当对任意 $[0,1]$ 中 Lebesgue 可测集 $E$ 成立
 
 $$
-\lim_{n\to\infty}\int_Ef_n\,\mathrm{d}m=\int_Ef\,\mathrm{d}m.
+\lim_{n\to\infty}\int_Ef_n\,dm=\int_Ef\,dm.
 $$
 
 ### 解答 2.5-13
 
 设 $\sup_n\lVert{}f_n\rVert_1\le{}M<\infty$.
 
-必要性. 设 $f_n\rightharpoonup{f}$. 对可测集 $E$, $\chi_E\in{}L^{\infty}[0,1]$. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^{\infty}[0,1]=(L^1[0,1])^*$, 故 $\chi_E$ 是 $L^1[0,1]$ 上的连续线性泛函, 由**定义 2.5.2 (弱收敛与弱*收敛)** 得 $\int_Ef_n\,\mathrm{d}m\to\int_Ef\,\mathrm{d}m$.
+必要性. 设 $f_n\rightharpoonup{f}$. 对可测集 $E$, $\chi_E\in{}L^{\infty}[0,1]$. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^{\infty}[0,1]=(L^1[0,1])^*$, 故 $\chi_E$ 是 $L^1[0,1]$ 上的连续线性泛函, 由**定义 2.5.2 (弱收敛与弱*收敛)** 得 $\int_Ef_n\,dm\to\int_Ef\,dm$.
 
-充分性. 设对一切可测集 $E$ 有 $\int_Ef_n\,\mathrm{d}m\to\int_Ef\,\mathrm{d}m$. 取 $E=[0,1]$, $E_+=\{f>0\}$, $E_-=\{f<0\}$, 则
+充分性. 设对一切可测集 $E$ 有 $\int_Ef_n\,dm\to\int_Ef\,dm$. 取 $E=[0,1]$, $E_+=\{f>0\}$, $E_-=\{f<0\}$, 则
 
 $$
-\lVert{}f\rVert_1=\int_{E_+}f\,\mathrm{d}m-\int_{E_-}f\,\mathrm{d}m=\lim_{n\to\infty}(\int_{E_+}f_n\,\mathrm{d}m-\int_{E_-}f_n\,\mathrm{d}m)\le2M,
+\lVert{}f\rVert_1=\int_{E_+}f\,dm-\int_{E_-}f\,dm=\lim_{n\to\infty}(\int_{E_+}f_n\,dm-\int_{E_-}f_n\,dm)\le2M,
 $$
 
 故 $\lVert{}f_n-f\rVert_1\le3M$ 对一切 $n$ 成立.
 
-任给 $g\in{}L^{\infty}[0,1]$. 由**注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**, 存在简单函数 $\varphi$ 使 $\lVert{}g-\varphi\rVert_\infty<\varepsilon$. 简单函数是示性函数的有限线性组合, 故由假设 $\int{}f_n\varphi\,\mathrm{d}m\to\int{}f\varphi\,\mathrm{d}m$. 于是
+任给 $g\in{}L^{\infty}[0,1]$. 由**注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**, 存在简单函数 $\varphi$ 使 $\lVert{}g-\varphi\rVert_\infty<\varepsilon$. 简单函数是示性函数的有限线性组合, 故由假设 $\int{}f_n\varphi\,dm\to\int{}f\varphi\,dm$. 于是
 
 $$
-\limsup_{n\to\infty}\lvert\int(f_n-f)g\,\mathrm{d}m\rvert\le\limsup_{n\to\infty}\lvert\int(f_n-f)\varphi\,\mathrm{d}m\rvert+\lVert{}f_n-f\rVert_1\lVert{}g-\varphi\rVert_\infty\le3M\varepsilon.
+\limsup_{n\to\infty}\lvert\int(f_n-f)g\,dm\rvert\le\limsup_{n\to\infty}\lvert\int(f_n-f)\varphi\,dm\rvert+\lVert{}f_n-f\rVert_1\lVert{}g-\varphi\rVert_\infty\le3M\varepsilon.
 $$
 
-令 $\varepsilon\to0$, 得 $\int{}f_ng\,\mathrm{d}m\to\int{}fg\,\mathrm{d}m$ 对一切 $g\in{}L^{\infty}[0,1]$ 成立; 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), 这正是 $f_n\rightharpoonup{f}$.
+令 $\varepsilon\to0$, 得 $\int{}f_ng\,dm\to\int{}fg\,dm$ 对一切 $g\in{}L^{\infty}[0,1]$ 成立; 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), 这正是 $f_n\rightharpoonup{f}$.
 
 $\blacksquare$
 
@@ -267,29 +267,29 @@ $$
 任给 $h\in{}L^1[a,b]$ 与 $K>0$, 记 $h_K=h\chi_{\{\lvert{}h\rvert\le{}K\}}$. 则
 
 $$
-\lvert\int_a^b(f_n-f)h\,\mathrm{d}m\rvert\le\int\lvert{}f_n-f\rvert\lvert{}h_K\rvert\,\mathrm{d}m+\int\lvert{}f_n-f\rvert\lvert{}h-h_K\rvert\,\mathrm{d}m\le{}K\lVert{}f_n-f\rVert_1+2M\lVert{}h-h_K\rVert_1.
+\lvert\int_a^b(f_n-f)h\,dm\rvert\le\int\lvert{}f_n-f\rvert\lvert{}h_K\rvert\,dm+\int\lvert{}f_n-f\rvert\lvert{}h-h_K\rvert\,dm\le{}K\lVert{}f_n-f\rVert_1+2M\lVert{}h-h_K\rVert_1.
 $$
 
-先令 $n\to\infty$, 得 $\limsup\le2M\lVert{}h-h_K\rVert_1$; 再令 $K\to\infty$, 由 $\lvert{}h\rvert\in{}L^1$ 得右端趋于 $0$. 故 $\int{}f_nh\,\mathrm{d}m\to\int{}fh\,\mathrm{d}m$ 对一切 $h\in{}L^1[a,b]$ 成立. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^\infty[a,b]=(L^1[a,b])^*$, 故 $\{f_n\}$ 在 $L^\infty[a,b]$ 中弱*收敛于 $f$.
+先令 $n\to\infty$, 得 $\limsup\le2M\lVert{}h-h_K\rVert_1$; 再令 $K\to\infty$, 由 $\lvert{}h\rvert\in{}L^1$ 得右端趋于 $0$. 故 $\int{}f_nh\,dm\to\int{}fh\,dm$ 对一切 $h\in{}L^1[a,b]$ 成立. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^\infty[a,b]=(L^1[a,b])^*$, 故 $\{f_n\}$ 在 $L^\infty[a,b]$ 中弱*收敛于 $f$.
 
 $\blacksquare$
 
 (ii) 把 $[0,2\pi]$ 上的 $f$ 按 $2\pi$ 周期延拓, 看作 $T$ 上的可积函数, 于是 $\hat{f}(n)$ 就是它在 $T$ 上的 Fourier 系数, 且题设即
 
 $$
-\frac1{2\pi}\int_0^{2\pi}f(t)\mathrm{e}^{-\mathrm{i}nt}\,\mathrm{d}t=0,\quad\forall{}n\in\mathbb{Z}.
+\frac1{2\pi}\int_0^{2\pi}f(t)e^{-int}\,dt=0,\quad\forall{}n\in\mathbb{Z}.
 $$
 
-对三角多项式 $p(t)=\sum_{k=-N}^Na_k\mathrm{e}^{\mathrm{i}kt}$,
+对三角多项式 $p(t)=\sum_{k=-N}^Na_ke^{ikt}$,
 
 $$
-\frac1{2\pi}\int_0^{2\pi}f(t)\bar{p(t)}\,\mathrm{d}t=\sum_{k=-N}^N\bar{a_k}\hat{f}(k)=0.
+\frac1{2\pi}\int_0^{2\pi}f(t)\bar{p(t)}\,dt=\sum_{k=-N}^N\bar{a_k}\hat{f}(k)=0.
 $$
 
 由**定理 1.6.11 (Weierstrass 第二逼近定理)**, 三角多项式在 $C(T)$ 中稠密, 故对任意 $g\in{}C(T)$, 取 $p$ 使 $\lVert{}g-p\rVert_\infty<\varepsilon$, 得
 
 $$
-\lvert\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,\mathrm{d}t\rvert\le\lVert{}f\rVert_1\lVert{}g-p\rVert_\infty\to0,
+\lvert\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,dt\rvert\le\lVert{}f\rVert_1\lVert{}g-p\rVert_\infty\to0,
 $$
 
 即 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}C(T)$ 成立.
@@ -297,7 +297,7 @@ $$
 任给 $g\in{}L^\infty(T)$. 连续函数在 $L^1(T)$ 中稠密 (由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** 与 $T$ 上函数的周期延拓得到), 与 (i) 的论证相同 (把 $[a,b]$ 换成 $T$), 存在 $g_n\in{}C(T)$ 使 $\lVert{}g_n\rVert_\infty\le\lVert{}g\rVert_\infty$, $\lVert{}g_n-g\rVert_1\to0$, 且对一切 $h\in{}L^1(T)$ 有 $\frac1{2\pi}\int(g_n-g)\bar{h}\to0$. 取 $h=f$ 得
 
 $$
-\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g_n(t)}\,\mathrm{d}t\to\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,\mathrm{d}t.
+\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g_n(t)}\,dt\to\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,dt.
 $$
 
 而 $g_n\in{}C(T)$, 由上一段 $\frac1{2\pi}\int{}f\bar{g_n}=0$, 故 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}L^\infty(T)$ 成立.
@@ -413,14 +413,14 @@ $\blacksquare$
 用范数等价定理证明: $C[0,1]$ 按范数
 
 $$
-\lVert{}f\rVert_1=\int_{[0,1]}\lvert{}f(t)\rvert\,\mathrm{d}m(t)
+\lVert{}f\rVert_1=\int_{[0,1]}\lvert{}f(t)\rvert\,dm(t)
 $$
 
 不是 Banach 空间.
 
 ### 解答 3.2-2
 
-记 $\lVert{}f\rVert_\infty=\max_{t\in[0,1]}\lvert{}f(t)\rvert$. 因 $\int_0^1\lvert{}f\rvert\,\mathrm{d}m\le\lVert{}f\rVert_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\lVert\cdot\rVert_1$ 弱于 $\lVert\cdot\rVert_\infty$. 由**定理 1.6.9 (连续函数空间 $C(X)$ 的完备性)** (取 $X=[0,1]$), $(C[0,1],\lVert\cdot\rVert_\infty)$ 是 Banach 空间.
+记 $\lVert{}f\rVert_\infty=\max_{t\in[0,1]}\lvert{}f(t)\rvert$. 因 $\int_0^1\lvert{}f\rvert\,dm\le\lVert{}f\rVert_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\lVert\cdot\rVert_1$ 弱于 $\lVert\cdot\rVert_\infty$. 由**定理 1.6.9 (连续函数空间 $C(X)$ 的完备性)** (取 $X=[0,1]$), $(C[0,1],\lVert\cdot\rVert_\infty)$ 是 Banach 空间.
 
 若 $(C[0,1],\lVert\cdot\rVert_1)$ 也是 Banach 空间, 则由**定理 3.2.3 (范数等价定理)**, 两个范数等价, 特别存在 $C>0$ 使
 
@@ -431,7 +431,7 @@ $$
 取 $f_n(t)=\max\{0,1-nt\}$, 则 $f_n\in{}C[0,1]$, $\lVert{}f_n\rVert_\infty=1$, 而
 
 $$
-\lVert{}f_n\rVert_1=\int_0^{1/n}(1-nt)\,\mathrm{d}t=\frac1{2n}.
+\lVert{}f_n\rVert_1=\int_0^{1/n}(1-nt)\,dt=\frac1{2n}.
 $$
 
 于是 $1=\lVert{}f_n\rVert_\infty\le\frac{C}{2n}\to0$, 矛盾. 故 $(C[0,1],\lVert\cdot\rVert_1)$ 不是 Banach 空间.
