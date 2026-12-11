@@ -2,7 +2,7 @@
 
 > **定理 1.3.1 (Bessel 不等式)**
 > 
-> 设 $\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}\lvert\lang{}x,e_\lambda\rang\rvert^2\le\lVert{}x\rVert^2$.
+> 设 $\{e_\lambda:\lambda\in\Lambda\}$ 是 Hilbert 空间 $H$ 中的标准正交系, 则对任意 $x\in{}H$ 有 $\sum_{\lambda\in\Lambda}|\lang{}x,e_\lambda\rang|^2\le\|x\|^2$.
 
 > **注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**
 > 
@@ -10,7 +10,7 @@
 
 > **定理 1.4.2 (有限维赋范线性空间完备)**
 > 
-> 有限维的赋范线性空间是完备的; 若 $e_1,\ldots,e_n$ 是它的一组基, $x=\sum_{i=1}^nx_ie_i$, 则存在 $c_1,c_2>0$ 使 $c_1\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}\le\lVert{}x\rVert\le{}c_2\sqrt{\sum_{i=1}^n\lvert{}x_i\rvert^2}$.
+> 有限维的赋范线性空间是完备的; 若 $e_1,\ldots,e_n$ 是它的一组基, $x=\sum_{i=1}^nx_ie_i$, 则存在 $c_1,c_2>0$ 使 $c_1\sqrt{\sum_{i=1}^n|x_i|^2}\le\|x\|\le{}c_2\sqrt{\sum_{i=1}^n|x_i|^2}$.
 
 > **例 1.4.6 ($L^p[a,b]$ 的稠密子集)**
 > 
@@ -18,11 +18,11 @@
 
 > **例 1.4.14 (商空间)**
 > 
-> 设 $M$ 是赋范线性空间 $X$ 的闭线性子空间, 对 $[x]\in{}X/M$ 定义 $\lVert[x]\rVert=d(x,M)=\inf_{y\in{}M}\lVert{}x+y\rVert$, 则 $X/M$ 是赋范线性空间, 商映射 $\pi$ 把 $X$ 的开单位球映成 $X/M$ 的开单位球; 当 $X$ 是 Banach 空间时 $X/M$ 也是 Banach 空间.
+> 设 $M$ 是赋范线性空间 $X$ 的闭线性子空间, 对 $[x]\in{}X/M$ 定义 $\|[x]\|=d(x,M)=\inf_{y\in{}M}\|x+y\|$, 则 $X/M$ 是赋范线性空间, 商映射 $\pi$ 把 $X$ 的开单位球映成 $X/M$ 的开单位球; 当 $X$ 是 Banach 空间时 $X/M$ 也是 Banach 空间.
 
 > **定理 1.6.9 (连续函数空间 $C(X)$ 的完备性)**
 > 
-> 设 $X$ 是紧度量空间, 对 $f\in{}C(X)$ 定义 $\lVert{}f\rVert=\max_{x\in{}X}\lvert{}f(x)\rvert$, 则 $C(X)$ 是 Banach 空间.
+> 设 $X$ 是紧度量空间, 对 $f\in{}C(X)$ 定义 $\|f\|=\max_{x\in{}X}|f(x)|$, 则 $C(X)$ 是 Banach 空间.
 
 > **定理 1.6.11 (Weierstrass 第二逼近定理)**
 > 
@@ -34,15 +34,15 @@
 
 > **定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**
 > 
-> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F(x)=\lang{}x,y\rang$ 对一切 $x\in{}H$ 成立, 且 $\lVert{}F\rVert=\lVert{}y\rVert$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 则存在唯一的 $y\in{}H$ 使 $F(x)=\lang{}x,y\rang$ 对一切 $x\in{}H$ 成立, 且 $\|F\|=\|y\|$.
 
 > **定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)**
 > 
-> 设 $1\le{}p<\infty$, $\frac1p+\frac1q=1$. 若 $f$ 是 $l^p$ 上的连续线性泛函, 则存在唯一的 $\eta\in{}l^q$ 使 $f(x)=\sum_{\nu=1}^\infty{}x_\nu\eta_\nu$ 对一切 $x\in{}l^p$ 成立, 且 $\lVert{}f\rVert=\lVert\eta\rVert_q$; 特别地 $(l^1)^*=l^\infty$.
+> 设 $1\le{}p<\infty$, $\frac1p+\frac1q=1$. 若 $f$ 是 $l^p$ 上的连续线性泛函, 则存在唯一的 $\eta\in{}l^q$ 使 $f(x)=\sum_{\nu=1}^\infty{}x_\nu\eta_\nu$ 对一切 $x\in{}l^p$ 成立, 且 $\|f\|=\|\eta\|_q$; 特别地 $(l^1)^*=l^\infty$.
 
 > **定理 2.3.1 (Hahn-Banach 延拓定理)**
 > 
-> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f|_{L_0}=f_0$, 且 $\lVert{}f\rVert=\lVert{}f_0\rVert$.
+> 设 $L_0$ 是实赋范线性空间 $L$ 的线性子空间. 若 $f_0$ 是 $L_0$ 上的有界线性泛函, 则存在 $L$ 上的有界线性泛函 $f$, $f\vert_{L_0}=f_0$, 且 $\|f\|=\|f_0\|$.
 
 > **定义 2.3.2 (零化子与预零化子)**
 > 
@@ -50,7 +50,7 @@
 
 > **推论 2.3.4 (闭线性子空间与点的分离)**
 > 
-> 设 $M$ 是赋范线性空间 $(X,\lVert\cdot\rVert)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^*$ 使得 $\lVert{}f\rVert=1$, $f(M)=0$, $f(x)=d(x,M)$.
+> 设 $M$ 是赋范线性空间 $(X,\|\cdot\|)$ 的闭线性子空间, $x\notin{}M$, 则存在 $f\in{}X^*$ 使得 $\|f\|=1$, $f(M)=0$, $f(x)=d(x,M)$.
 
 > **定义 2.5.1 (自反空间)**
 > 
@@ -58,7 +58,7 @@
 
 > **注 2.5.1 (一般可测空间上 $L^p$ 的对偶)**
 > 
-> 设 $(X,\mathcal{R})$ 是可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的连续线性泛函 $\psi$, 存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使 $\psi(f)=\int_Xfg\,d\mu$ 对一切 $f\in{}L^p(X,\mu)$ 成立, 且 $\lVert\psi\rVert=\lVert{}g\rVert_q$; 特别地 $(L^1)^*=L^\infty$.
+> 设 $(X,\mathcal{R})$ 是可测空间, $\mu$ 是它的一个 $\sigma$-有限测度. 对 $L^p(X,\mu)$ ($1\le{}p<\infty$) 上的连续线性泛函 $\psi$, 存在唯一的 $g\in{}L^q(X,\mu)$ ($\frac1p+\frac1q=1$), 使 $\psi(f)=\int_Xfg\,d\mu$ 对一切 $f\in{}L^p(X,\mu)$ 成立, 且 $\|\psi\|=\|g\|_q$; 特别地 $(L^1)^*=L^\infty$.
 
 > **定义 2.5.2 (弱收敛与弱*收敛)**
 > 
@@ -66,15 +66,15 @@
 
 > **定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**
 > 
-> 设 $X$ 是紧度量空间, 对 $C(X)$ 上的连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,d\mu(t)$ 对一切 $x\in{}C(X)$ 成立, 并且 $\lVert{}f\rVert=\lvert\mu\rvert(X)$.
+> 设 $X$ 是紧度量空间, 对 $C(X)$ 上的连续线性泛函 $f$, 存在 $X$ 上唯一的全有限广义测度 (复测度) $\mu$ 使得 $f(x)=\int_Xx(t)\,d\mu(t)$ 对一切 $x\in{}C(X)$ 成立, 并且 $\|f\|=|\mu|(X)$.
 
 > **定义 2.5.3 (弱拓扑与弱*拓扑)**
 > 
-> 固定 $x_0\in{}X$, 对 $f_1,\ldots,f_n\in{}X^*$ 与 $\varepsilon_1,\ldots,\varepsilon_n>0$ 令 $U_{f_1,\ldots,f_n}^{\varepsilon_1,\ldots,\varepsilon_n}(x_0)=\{x\in{}X:\lvert{}f_i(x-x_0)\rvert<\varepsilon_i,i=1,\ldots,n\}$, 这些集合构成 $x_0$ 的拓扑基, 由此得到的拓扑称为 $X$ 上的弱拓扑.
+> 固定 $x_0\in{}X$, 对 $f_1,\ldots,f_n\in{}X^*$ 与 $\epsilon_1,\ldots,\epsilon_n>0$ 令 $U_{f_1,\ldots,f_n}^{\epsilon_1,\ldots,\epsilon_n}(x_0)=\{x\in{}X:|f_i(x-x_0)|<\epsilon_i,i=1,\ldots,n\}$, 这些集合构成 $x_0$ 的拓扑基, 由此得到的拓扑称为 $X$ 上的弱拓扑.
 
 > **定理 2.5.3 (典则映射的保范性)**
 > 
-> 设 $X$ 是赋范线性空间, 则典则映射 $J:x\mapsto{}x^{**}$ 是从 $X$ 到 $X^{**}$ 的保范线性算子, 即 $(\alpha{}x+\beta{}y)^{**}=\alpha{}x^{**}+\beta{}y^{**}$, $\lVert{}x^{**}\rVert=\lVert{}x\rVert$.
+> 设 $X$ 是赋范线性空间, 则典则映射 $J:x\mapsto{}x^{**}$ 是从 $X$ 到 $X^{**}$ 的保范线性算子, 即 $(\alpha{}x+\beta{}y)^{**}=\alpha{}x^{**}+\beta{}y^{**}$, $\|x^{**}\|=\|x\|$.
 
 > **定义 3.2.1 (可逆算子)**
 > 
@@ -82,15 +82,15 @@
 
 > **定义 3.2.2 (范数的强弱与等价)**
 > 
-> 设 $X$ 是线性空间, 其上赋有两个范数 $\lVert\cdot\rVert_1,\lVert\cdot\rVert_2$. 如果存在正数 $c$ 使 $\lVert{}x\rVert_1\le{}c\lVert{}x\rVert_2$ 对一切 $x\in{}X$ 成立, 就称 $\lVert\cdot\rVert_1$ 弱于 $\lVert\cdot\rVert_2$; 如果 $\lVert\cdot\rVert_1$ 既弱于 $\lVert\cdot\rVert_2$ 又强于 $\lVert\cdot\rVert_2$, 就称两个范数等价.
+> 设 $X$ 是线性空间, 其上赋有两个范数 $\|\cdot\|_1,\|\cdot\|_2$. 如果存在正数 $c$ 使 $\|x\|_1\le{}c\|x\|_2$ 对一切 $x\in{}X$ 成立, 就称 $\|\cdot\|_1$ 弱于 $\|\cdot\|_2$; 如果 $\|\cdot\|_1$ 既弱于 $\|\cdot\|_2$ 又强于 $\|\cdot\|_2$, 就称两个范数等价.
 
 > **定理 3.2.3 (范数等价定理)**
 > 
-> 设 $\lVert\cdot\rVert_1,\lVert\cdot\rVert_2$ 是线性空间 $X$ 上的两个范数. 如果 $X$ 按这两个范数都成为 Banach 空间, 并且 $\lVert\cdot\rVert_1$ 弱于 $\lVert\cdot\rVert_2$, 那么 $\lVert\cdot\rVert_1,\lVert\cdot\rVert_2$ 等价.
+> 设 $\|\cdot\|_1,\|\cdot\|_2$ 是线性空间 $X$ 上的两个范数. 如果 $X$ 按这两个范数都成为 Banach 空间, 并且 $\|\cdot\|_1$ 弱于 $\|\cdot\|_2$, 那么 $\|\cdot\|_1,\|\cdot\|_2$ 等价.
 
 > **定理 3.2.4 (单射算子的值域闭性与下有界性)**
 > 
-> 设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$. 若 $T$ 为单射, 则 $T$ 的值域 $R(T)$ 是闭的, 当且仅当 $T$ 是下有界的, 即存在 $c>0$ 使得对任意 $x\in{}X$ 有 $\lVert{}Tx\rVert\ge{}c\lVert{}x\rVert$.
+> 设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$. 若 $T$ 为单射, 则 $T$ 的值域 $R(T)$ 是闭的, 当且仅当 $T$ 是下有界的, 即存在 $c>0$ 使得对任意 $x\in{}X$ 有 $\|Tx\|\ge{}c\|x\|$.
 
 ## 2.5-10 (零化子与预零化子的对合)
 
@@ -116,7 +116,7 @@ $$
 
 是闭集. 于是 $\bar{M}\subset{}^{\perp}(M^{\perp})$.
 
-反之设 $x_0\notin\bar{M}$. $M$ 是线性子空间, 故 $\bar{M}$ 是 $X$ 的闭线性子空间. 距离函数 $\rho(x)=d(x,M)$ 连续, 故 $d(x_0,\bar{M})=d(x_0,M)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)** (用于闭子空间 $\bar{M}$), 存在 $f\in{}X^*$ 使得 $\lVert{}f\rVert=1$, $f(\bar{M})=0$, $f(x_0)=d(x_0,\bar{M})>0$. 因 $M\subset\bar{M}$, 有 $f(M)=0$, 即 $f\in{}M^{\perp}$; 而 $f(x_0)\ne0$, 故 $x_0\notin{}^{\perp}(M^{\perp})$. 于是
+反之设 $x_0\notin\bar{M}$. $M$ 是线性子空间, 故 $\bar{M}$ 是 $X$ 的闭线性子空间. 距离函数 $\rho(x)=d(x,M)$ 连续, 故 $d(x_0,\bar{M})=d(x_0,M)>0$. 由**推论 2.3.4 (闭线性子空间与点的分离)** (用于闭子空间 $\bar{M}$), 存在 $f\in{}X^*$ 使得 $\|f\|=1$, $f(\bar{M})=0$, $f(x_0)=d(x_0,\bar{M})>0$. 因 $M\subset\bar{M}$, 有 $f(M)=0$, 即 $f\in{}M^{\perp}$; 而 $f(x_0)\ne0$, 故 $x_0\notin{}^{\perp}(M^{\perp})$. 于是
 
 $$
 {}^{\perp}(M^{\perp})\subset\bar{M}.
@@ -139,18 +139,18 @@ $\blacksquare$
 先说明 $\pi^*$ 是 $(X/M)^*$ 到 $M^{\perp}$ 的等距同构. 由**例 1.4.14 (商空间)**, $\pi$ 把 $X$ 的开单位球映成 $X/M$ 的开单位球, 故
 
 $$
-\lVert\pi^*h\rVert=\sup_{\lVert{}x\rVert<1}\lvert{}h(\pi{}x)\rvert=\sup_{\lVert[x]\rVert<1}\lvert{}h([x])\rvert=\lVert{}h\rVert.
+\|\pi^*h\|=\sup_{\|x\|<1}|h(\pi{}x)|=\sup_{\|[x]\|<1}|h([x])|=\|h\|.
 $$
 
-又 $\pi^*h$ 在 $M$ 上为 $0$, 故 $R(\pi^*)\subset{}M^{\perp}$. 反之设 $f\in{}X^*$ 且 $f(M)=0$. 令 $h([x])=f(x)$; 若 $[x]=[x']$, 则 $x-x'\in{}M$, $f(x)=f(x')$, 故 $h$ 良定义. 对 $y\in{}M$ 有 $f(x)=f(x+y)$, 取 $y$ 使 $\lVert{}x+y\rVert$ 接近 $d(x,M)$, 得
+又 $\pi^*h$ 在 $M$ 上为 $0$, 故 $R(\pi^*)\subset{}M^{\perp}$. 反之设 $f\in{}X^*$ 且 $f(M)=0$. 令 $h([x])=f(x)$; 若 $[x]=[x']$, 则 $x-x'\in{}M$, $f(x)=f(x')$, 故 $h$ 良定义. 对 $y\in{}M$ 有 $f(x)=f(x+y)$, 取 $y$ 使 $\|x+y\|$ 接近 $d(x,M)$, 得
 
 $$
-\lvert{}h([x])\rvert=\lvert{}f(x)\rvert\le\lVert{}f\rVert{}d(x,M)=\lVert{}f\rVert\lVert[x]\rVert,
+|h([x])|=|f(x)|\le\|f\|d(x,M)=\|f\|\|[x]\|,
 $$
 
 故 $h\in(X/M)^*$ 且 $\pi^*h=f$. 于是 $R(\pi^*)=M^{\perp}$.
 
-再说明 $(\pi^*)^*:X^{**}\to(X/M)^{**}$ 是满射. 一般地, 设 $T\in{}B(Y,Z)$ 满足 $\lVert{}Ty\rVert=\lVert{}y\rVert$, 则 $T^*:Z^*\to{}Y^*$ 是满射: 任给 $g\in{}Y^*$, 在子空间 $T(Y)$ 上令 $\varphi(Ty)=g(y)$, 由等距性 $\varphi$ 良定义且 $\lvert\varphi(Ty)\rvert\le\lVert{}g\rVert\lVert{}Ty\rVert$, 即 $\varphi$ 是 $T(Y)$ 上的有界线性泛函; 由**定理 2.3.1 (Hahn-Banach 延拓定理)** (复情形对其实部应用), 把 $\varphi$ 保范延拓为 $\psi\in{}Z^*$, 则 $T^*\psi=g$. 取 $Y=X/M$, $Z=X$, $T=\pi^*$, 即得 $(\pi^*)^*$ 满射.
+再说明 $(\pi^*)^*:X^{**}\to(X/M)^{**}$ 是满射. 一般地, 设 $T\in{}B(Y,Z)$ 满足 $\|Ty\|=\|y\|$, 则 $T^*:Z^*\to{}Y^*$ 是满射: 任给 $g\in{}Y^*$, 在子空间 $T(Y)$ 上令 $\phi(Ty)=g(y)$, 由等距性 $\phi$ 良定义且 $|\phi(Ty)|\le\|g\|\|Ty\|$, 即 $\phi$ 是 $T(Y)$ 上的有界线性泛函; 由**定理 2.3.1 (Hahn-Banach 延拓定理)** (复情形对其实部应用), 把 $\phi$ 保范延拓为 $\psi\in{}Z^*$, 则 $T^*\psi=g$. 取 $Y=X/M$, $Z=X$, $T=\pi^*$, 即得 $(\pi^*)^*$ 满射.
 
 任取 $\Lambda\in(X/M)^{**}$. 由上一段, 存在 $x^{**}\in{}X^{**}$ 使 $(\pi^*)^*(x^{**})=\Lambda$. 由 $X$ 自反, 存在 $x\in{}X$ 使 $x^{**}=J_Xx$. 于是对任意 $h\in(X/M)^*$,
 
@@ -172,9 +172,9 @@ $$
 
 ### 解答 2.5-12
 
-设 $\sup_n\lVert{}x_n\rVert\le{}M$.
+设 $\sup_n\|x_n\|\le{}M$.
 
-必要性. 固定 $t\in[a,b]$, 令 $\delta_t(x)=x(t)$. 则 $\lvert\delta_t(x)\rvert\le\lVert{}x\rVert$, 故 $\delta_t\in{}C[a,b]^*$. 由**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n\rightharpoonup{x}_0$ 给出 $\delta_t(x_n)\to\delta_t(x_0)$, 即 $x_n(t)\to{}x_0(t)$.
+必要性. 固定 $t\in[a,b]$, 令 $\delta_t(x)=x(t)$. 则 $|\delta_t(x)|\le\|x\|$, 故 $\delta_t\in{}C[a,b]^*$. 由**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n\rightharpoonup{x}_0$ 给出 $\delta_t(x_n)\to\delta_t(x_0)$, 即 $x_n(t)\to{}x_0(t)$.
 
 充分性. 设 $x_n(t)\to{}x_0(t)$ 对一切 $t\in[a,b]$ 成立. 任给 $f\in{}C[a,b]^*$, 由**定理 2.5.2 (连续函数空间上的 Riesz 表示定理)**, 存在 $[a,b]$ 上唯一的全有限广义测度 $\mu$ 使得
 
@@ -182,10 +182,10 @@ $$
 f(x)=\int_a^bx(t)\,d\mu(t),\quad\forall{}x\in{}C[a,b],
 $$
 
-且 $\lVert{}f\rVert=\lvert\mu\rvert([a,b])$. 因 $\lvert{}x_n\rvert\le{}M$ 且 $x_n(t)\to{}x_0(t)$ 逐点, 由控制收敛定理,
+且 $\|f\|=|\mu|([a,b])$. 因 $|x_n|\le{}M$ 且 $x_n(t)\to{}x_0(t)$ 逐点, 由控制收敛定理,
 
 $$
-\lvert{}f(x_n)-f(x_0)\rvert\le\int_a^b\lvert{}x_n(t)-x_0(t)\rvert\,d\lvert\mu\rvert(t)\to0.
+|f(x_n)-f(x_0)|\le\int_a^b|x_n(t)-x_0(t)|\,d|\mu|(t)\to0.
 $$
 
 故 $f(x_n)\to{}f(x_0)$ 对一切 $f\in{}C[a,b]^*$ 成立, 即 $x_n\rightharpoonup{x}_0$.
@@ -202,25 +202,25 @@ $$
 
 ### 解答 2.5-13
 
-设 $\sup_n\lVert{}f_n\rVert_1\le{}M<\infty$.
+设 $\sup_n\|f_n\|_1\le{}M<\infty$.
 
 必要性. 设 $f_n\rightharpoonup{f}$. 对可测集 $E$, $\chi_E\in{}L^{\infty}[0,1]$. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^{\infty}[0,1]=(L^1[0,1])^*$, 故 $\chi_E$ 是 $L^1[0,1]$ 上的连续线性泛函, 由**定义 2.5.2 (弱收敛与弱*收敛)** 得 $\int_Ef_n\,dm\to\int_Ef\,dm$.
 
 充分性. 设对一切可测集 $E$ 有 $\int_Ef_n\,dm\to\int_Ef\,dm$. 取 $E=[0,1]$, $E_+=\{f>0\}$, $E_-=\{f<0\}$, 则
 
 $$
-\lVert{}f\rVert_1=\int_{E_+}f\,dm-\int_{E_-}f\,dm=\lim_{n\to\infty}(\int_{E_+}f_n\,dm-\int_{E_-}f_n\,dm)\le2M,
+\|f\|_1=\int_{E_+}f\,dm-\int_{E_-}f\,dm=\lim_{n\to\infty}(\int_{E_+}f_n\,dm-\int_{E_-}f_n\,dm)\le2M,
 $$
 
-故 $\lVert{}f_n-f\rVert_1\le3M$ 对一切 $n$ 成立.
+故 $\|f_n-f\|_1\le3M$ 对一切 $n$ 成立.
 
-任给 $g\in{}L^{\infty}[0,1]$. 由**注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**, 存在简单函数 $\varphi$ 使 $\lVert{}g-\varphi\rVert_\infty<\varepsilon$. 简单函数是示性函数的有限线性组合, 故由假设 $\int{}f_n\varphi\,dm\to\int{}f\varphi\,dm$. 于是
+任给 $g\in{}L^{\infty}[0,1]$. 由**注 1.4.1 (简单函数在 $L^\infty[a,b]$ 中稠密)**, 存在简单函数 $\phi$ 使 $\|g-\phi\|_\infty<\epsilon$. 简单函数是示性函数的有限线性组合, 故由假设 $\int{}f_n\phi\,dm\to\int{}f\phi\,dm$. 于是
 
 $$
-\limsup_{n\to\infty}\lvert\int(f_n-f)g\,dm\rvert\le\limsup_{n\to\infty}\lvert\int(f_n-f)\varphi\,dm\rvert+\lVert{}f_n-f\rVert_1\lVert{}g-\varphi\rVert_\infty\le3M\varepsilon.
+\limsup_{n\to\infty}|\int(f_n-f)g\,dm|\le\limsup_{n\to\infty}|\int(f_n-f)\phi\,dm|+\|f_n-f\|_1\|g-\phi\|_\infty\le3M\epsilon.
 $$
 
-令 $\varepsilon\to0$, 得 $\int{}f_ng\,dm\to\int{}fg\,dm$ 对一切 $g\in{}L^{\infty}[0,1]$ 成立; 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), 这正是 $f_n\rightharpoonup{f}$.
+令 $\epsilon\to0$, 得 $\int{}f_ng\,dm\to\int{}fg\,dm$ 对一切 $g\in{}L^{\infty}[0,1]$ 成立; 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), 这正是 $f_n\rightharpoonup{f}$.
 
 $\blacksquare$
 
@@ -241,10 +241,10 @@ $$
 由**定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)** (取 $p=1$), $(l^1)^*=l^\infty$, 即 $l^\infty$ 是 $l^1$ 的对偶, 其上弱*收敛就是与一切 $\eta\in{}l^1$ 配对后收敛. 对 $\eta=(\eta_k)\in{}l^1$,
 
 $$
-\lvert\lang{}x_n-x,\eta\rang\rvert=\lvert\sum_{k=n+1}^\infty{}x_k\eta_k\rvert\le\lVert{}x\rVert_\infty\sum_{k=n+1}^\infty\lvert\eta_k\rvert\to0,
+|\lang{}x_n-x,\eta\rang|=|\sum_{k=n+1}^\infty{}x_k\eta_k|\le\|x\|_\infty\sum_{k=n+1}^\infty|\eta_k|\to0,
 $$
 
-最后一步因为 $\sum_k\lvert\eta_k\rvert$ 收敛, 其余项趋于 $0$. 按**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n$ 弱*收敛于 $x$.
+最后一步因为 $\sum_k|\eta_k|$ 收敛, 其余项趋于 $0$. 按**定义 2.5.2 (弱收敛与弱*收敛)**, $x_n$ 弱*收敛于 $x$.
 
 $\blacksquare$
 
@@ -256,21 +256,21 @@ $\blacksquare$
 
 ### 解答 2.5-15
 
-(i) 记 $M=\lVert{}f\rVert_\infty$. 对每个 $n$, 由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** (取 $p=1$), $C[a,b]$ 在 $L^1[a,b]$ 中稠密, 故存在 $g_n\in{}C[a,b]$ 使 $\lVert{}g_n-f\rVert_1<\frac1n$. 令
+(i) 记 $M=\|f\|_\infty$. 对每个 $n$, 由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** (取 $p=1$), $C[a,b]$ 在 $L^1[a,b]$ 中稠密, 故存在 $g_n\in{}C[a,b]$ 使 $\|g_n-f\|_1<\frac1n$. 令
 
 $$
-f_n=g_n\min\{1,\frac{M}{\lvert{}g_n\rvert}\}
+f_n=g_n\min\{1,\frac{M}{|g_n|}\}
 $$
 
-($g_n=0$ 处取值 $0$), 即把 $g_n$ 径向截断到闭圆盘 $\lvert{}z\rvert\le{}M$. 圆盘上的度量投影是 $1$-Lipschitz 的, 故 $\lvert{}f_n-f\rvert\le\lvert{}g_n-f\rvert$ 逐点; 又 $f_n\in{}C[a,b]$ 且 $\lVert{}f_n\rVert_\infty\le{}M$, 于是 $\lVert{}f_n-f\rVert_1<\frac1n$.
+($g_n=0$ 处取值 $0$), 即把 $g_n$ 径向截断到闭圆盘 $|z|\le{}M$. 圆盘上的度量投影是 $1$-Lipschitz 的, 故 $|f_n-f|\le|g_n-f|$ 逐点; 又 $f_n\in{}C[a,b]$ 且 $\|f_n\|_\infty\le{}M$, 于是 $\|f_n-f\|_1<\frac1n$.
 
-任给 $h\in{}L^1[a,b]$ 与 $K>0$, 记 $h_K=h\chi_{\{\lvert{}h\rvert\le{}K\}}$. 则
+任给 $h\in{}L^1[a,b]$ 与 $K>0$, 记 $h_K=h\chi_{\{|h|\le{}K\}}$. 则
 
 $$
-\lvert\int_a^b(f_n-f)h\,dm\rvert\le\int\lvert{}f_n-f\rvert\lvert{}h_K\rvert\,dm+\int\lvert{}f_n-f\rvert\lvert{}h-h_K\rvert\,dm\le{}K\lVert{}f_n-f\rVert_1+2M\lVert{}h-h_K\rVert_1.
+|\int_a^b(f_n-f)h\,dm|\le\int|f_n-f||h_K|\,dm+\int|f_n-f||h-h_K|\,dm\le{}K\|f_n-f\|_1+2M\|h-h_K\|_1.
 $$
 
-先令 $n\to\infty$, 得 $\limsup\le2M\lVert{}h-h_K\rVert_1$; 再令 $K\to\infty$, 由 $\lvert{}h\rvert\in{}L^1$ 得右端趋于 $0$. 故 $\int{}f_nh\,dm\to\int{}fh\,dm$ 对一切 $h\in{}L^1[a,b]$ 成立. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^\infty[a,b]=(L^1[a,b])^*$, 故 $\{f_n\}$ 在 $L^\infty[a,b]$ 中弱*收敛于 $f$.
+先令 $n\to\infty$, 得 $\limsup\le2M\|h-h_K\|_1$; 再令 $K\to\infty$, 由 $|h|\in{}L^1$ 得右端趋于 $0$. 故 $\int{}f_nh\,dm\to\int{}fh\,dm$ 对一切 $h\in{}L^1[a,b]$ 成立. 由**注 2.5.1 (一般可测空间上 $L^p$ 的对偶)** (取 $p=1$), $L^\infty[a,b]=(L^1[a,b])^*$, 故 $\{f_n\}$ 在 $L^\infty[a,b]$ 中弱*收敛于 $f$.
 
 $\blacksquare$
 
@@ -286,15 +286,15 @@ $$
 \frac1{2\pi}\int_0^{2\pi}f(t)\bar{p(t)}\,dt=\sum_{k=-N}^N\bar{a_k}\hat{f}(k)=0.
 $$
 
-由**定理 1.6.11 (Weierstrass 第二逼近定理)**, 三角多项式在 $C(T)$ 中稠密, 故对任意 $g\in{}C(T)$, 取 $p$ 使 $\lVert{}g-p\rVert_\infty<\varepsilon$, 得
+由**定理 1.6.11 (Weierstrass 第二逼近定理)**, 三角多项式在 $C(T)$ 中稠密, 故对任意 $g\in{}C(T)$, 取 $p$ 使 $\|g-p\|_\infty<\epsilon$, 得
 
 $$
-\lvert\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,dt\rvert\le\lVert{}f\rVert_1\lVert{}g-p\rVert_\infty\to0,
+|\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,dt|\le\|f\|_1\|g-p\|_\infty\to0,
 $$
 
 即 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}C(T)$ 成立.
 
-任给 $g\in{}L^\infty(T)$. 连续函数在 $L^1(T)$ 中稠密 (由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** 与 $T$ 上函数的周期延拓得到), 与 (i) 的论证相同 (把 $[a,b]$ 换成 $T$), 存在 $g_n\in{}C(T)$ 使 $\lVert{}g_n\rVert_\infty\le\lVert{}g\rVert_\infty$, $\lVert{}g_n-g\rVert_1\to0$, 且对一切 $h\in{}L^1(T)$ 有 $\frac1{2\pi}\int(g_n-g)\bar{h}\to0$. 取 $h=f$ 得
+任给 $g\in{}L^\infty(T)$. 连续函数在 $L^1(T)$ 中稠密 (由**例 1.4.6 ($L^p[a,b]$ 的稠密子集)** 与 $T$ 上函数的周期延拓得到), 与 (i) 的论证相同 (把 $[a,b]$ 换成 $T$), 存在 $g_n\in{}C(T)$ 使 $\|g_n\|_\infty\le\|g\|_\infty$, $\|g_n-g\|_1\to0$, 且对一切 $h\in{}L^1(T)$ 有 $\frac1{2\pi}\int(g_n-g)\bar{h}\to0$. 取 $h=f$ 得
 
 $$
 \frac1{2\pi}\int_0^{2\pi}f(t)\bar{g_n(t)}\,dt\to\frac1{2\pi}\int_0^{2\pi}f(t)\bar{g(t)}\,dt.
@@ -302,7 +302,7 @@ $$
 
 而 $g_n\in{}C(T)$, 由上一段 $\frac1{2\pi}\int{}f\bar{g_n}=0$, 故 $\frac1{2\pi}\int{}f\bar{g}=0$ 对一切 $g\in{}L^\infty(T)$ 成立.
 
-取 $g=\operatorname{sgn}f$ ($f(t)\ne0$ 时取值 $f(t)/\lvert{}f(t)\rvert$, 否则取值 $0$), 则 $g\in{}L^\infty(T)$ 且 $\frac1{2\pi}\int{}f\bar{g}=\lVert{}f\rVert_1$. 于是 $\lVert{}f\rVert_1=0$, 即 $f=0$ 几乎处处.
+取 $g=\operatorname{sgn}f$ ($f(t)\ne0$ 时取值 $f(t)/|f(t)|$, 否则取值 $0$), 则 $g\in{}L^\infty(T)$ 且 $\frac1{2\pi}\int{}f\bar{g}=\|f\|_1$. 于是 $\|f\|_1=0$, 即 $f=0$ 几乎处处.
 
 $\blacksquare$
 
@@ -315,20 +315,20 @@ $\blacksquare$
 先设 $\dim{}H=n<\infty$. 取 $H$ 的一组基 $e_1,\ldots,e_n$, 记 $f_i$ 为相应的坐标泛函, 即 $x=\sum_{i=1}^nf_i(x)e_i$. 由**例 2.1.8 (有限维赋范空间中的线性算子)**, $f_1,\ldots,f_n\in{}H^*$; 由**定理 1.4.2 (有限维赋范线性空间完备)** 中的范数估计, 存在 $c>0$ 使
 
 $$
-\lVert{}x\rVert\le{}c\max_{1\le{}i\le{}n}\lvert{}f_i(x)\rvert.
+\|x\|\le{}c\max_{1\le{}i\le{}n}|f_i(x)|.
 $$
 
-按**定义 2.5.3 (弱拓扑与弱*拓扑)**, 弱拓扑由形如 $U_{g_1,\ldots,g_m}^{\varepsilon_1,\ldots,\varepsilon_m}(x_0)$ 的集合生成. 每个 $g\in{}H^*$ 连续, 故每个弱开集是范数开集. 反之, 对 $\varepsilon>0$, 集合 $U=\{x:\max_i\lvert{}f_i(x)\rvert<\frac{\varepsilon}{c}\}$ 是 $0$ 的弱邻域且 $U\subset\{\lVert{}x\rVert<\varepsilon\}$; 平移后每个范数开球都含一个弱邻域, 故每个范数开集是弱开集. 两种拓扑一致.
+按**定义 2.5.3 (弱拓扑与弱*拓扑)**, 弱拓扑由形如 $U_{g_1,\ldots,g_m}^{\epsilon_1,\ldots,\epsilon_m}(x_0)$ 的集合生成. 每个 $g\in{}H^*$ 连续, 故每个弱开集是范数开集. 反之, 对 $\epsilon>0$, 集合 $U=\{x:\max_i|f_i(x)|<\frac{\epsilon}{c}\}$ 是 $0$ 的弱邻域且 $U\subset\{\|x\|<\epsilon\}$; 平移后每个范数开球都含一个弱邻域, 故每个范数开集是弱开集. 两种拓扑一致.
 
 $\blacksquare$
 
 再设 $\dim{}H=\infty$. 取 $H$ 中线性无关点列, 经 Gram-Schmidt 正交化得标准正交列 $\{e_n\}$. 由**定理 1.3.1 (Bessel 不等式)**, 对任意 $y\in{}H$,
 
 $$
-\sum_{n=1}^\infty\lvert\lang{}e_n,y\rang\rvert^2\le\lVert{}y\rVert^2,
+\sum_{n=1}^\infty|\lang{}e_n,y\rang|^2\le\|y\|^2,
 $$
 
-故 $\lang{}e_n,y\rang\to0$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\lang\cdot,y\rang$, 故 $f(e_n)\to0=f(0)$, 即 $e_n\rightharpoonup0$. 但 $\lVert{}e_n\rVert=1$, 故 $\{e_n\}$ 不依范数收敛于 $0$.
+故 $\lang{}e_n,y\rang\to0$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, 每个 $f\in{}H^*$ 形如 $f=\lang\cdot,y\rang$, 故 $f(e_n)\to0=f(0)$, 即 $e_n\rightharpoonup0$. 但 $\|e_n\|=1$, 故 $\{e_n\}$ 不依范数收敛于 $0$.
 
 若两种拓扑一致, 则依弱拓扑收敛的点列必依范数拓扑收敛到同一极限; $\{e_n\}$ 给出矛盾. 故两种拓扑不一致.
 
@@ -339,18 +339,18 @@ $\blacksquare$
 若赋范线性空间 $X$ 上的有界线性泛函序列 $f_n$ 弱*收敛于 $f$, 证明:
 
 $$
-\liminf_{n\to\infty}\lVert{}f_n\rVert\ge\lVert{}f\rVert.
+\liminf_{n\to\infty}\|f_n\|\ge\|f\|.
 $$
 
 ### 解答 2.5-17
 
-若 $\lVert{}f\rVert=0$ 则结论显然, 故设 $\lVert{}f\rVert>0$. 任给 $\varepsilon>0$, 由 $\lVert{}f\rVert=\sup_{\lVert{}x\rVert\le1}\lvert{}f(x)\rvert$, 存在 $x\in{}X$, $\lVert{}x\rVert\le1$, 使 $\lvert{}f(x)\rvert>\lVert{}f\rVert-\varepsilon$. 由**定义 2.5.2 (弱收敛与弱*收敛)**, $f_n(x)\to{}f(x)$, 故
+若 $\|f\|=0$ 则结论显然, 故设 $\|f\|>0$. 任给 $\epsilon>0$, 由 $\|f\|=\sup_{\|x\|\le1}|f(x)|$, 存在 $x\in{}X$, $\|x\|\le1$, 使 $|f(x)|>\|f\|-\epsilon$. 由**定义 2.5.2 (弱收敛与弱*收敛)**, $f_n(x)\to{}f(x)$, 故
 
 $$
-\liminf_{n\to\infty}\lVert{}f_n\rVert\ge\liminf_{n\to\infty}\lvert{}f_n(x)\rvert=\lvert{}f(x)\rvert>\lVert{}f\rVert-\varepsilon.
+\liminf_{n\to\infty}\|f_n\|\ge\liminf_{n\to\infty}|f_n(x)|=|f(x)|>\|f\|-\epsilon.
 $$
 
-令 $\varepsilon\to0$ 即得 $\liminf_{n\to\infty}\lVert{}f_n\rVert\ge\lVert{}f\rVert$.
+令 $\epsilon\to0$ 即得 $\liminf_{n\to\infty}\|f_n\|\ge\|f\|$.
 
 $\blacksquare$
 
@@ -359,25 +359,25 @@ $\blacksquare$
 对 Hilbert 空间 $X$ 中点列 $\{x_n\}$, 证明: $\{x_n\}$ 按范数收敛于 $x$, 当且仅当 $\{x_n\}$ 弱收敛于 $x$ 且
 
 $$
-\lim_{n\to\infty}\lVert{}x_n\rVert=\lVert{}x\rVert.
+\lim_{n\to\infty}\|x_n\|=\|x\|.
 $$
 
 ### 解答 2.5-18
 
-必要性. 若 $\lVert{}x_n-x\rVert\to0$, 则对任意 $f\in{}X^*$,
+必要性. 若 $\|x_n-x\|\to0$, 则对任意 $f\in{}X^*$,
 
 $$
-\lvert{}f(x_n)-f(x)\rvert\le\lVert{}f\rVert\lVert{}x_n-x\rVert\to0,
+|f(x_n)-f(x)|\le\|f\|\|x_n-x\|\to0,
 $$
 
-即 $x_n\rightharpoonup{x}$; 又 $\lvert\lVert{}x_n\rVert-\lVert{}x\rVert\rvert\le\lVert{}x_n-x\rVert\to0$.
+即 $x_n\rightharpoonup{x}$; 又 $|\|x_n\|-\|x\||\le\|x_n-x\|\to0$.
 
 $\blacksquare$
 
-充分性. 设 $x_n\rightharpoonup{x}$ 且 $\lVert{}x_n\rVert\to\lVert{}x\rVert$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $y\mapsto\lang{}y,x\rang$ 是 $X$ 上的连续线性泛函, 故 $\lang{}x_n,x\rang\to\lang{}x,x\rang=\lVert{}x\rVert^2$. 于是
+充分性. 设 $x_n\rightharpoonup{x}$ 且 $\|x_n\|\to\|x\|$. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $y\mapsto\lang{}y,x\rang$ 是 $X$ 上的连续线性泛函, 故 $\lang{}x_n,x\rang\to\lang{}x,x\rang=\|x\|^2$. 于是
 
 $$
-\lVert{}x_n-x\rVert^2=\lVert{}x_n\rVert^2-2\operatorname{Re}\lang{}x_n,x\rang+\lVert{}x\rVert^2\to\lVert{}x\rVert^2-2\lVert{}x\rVert^2+\lVert{}x\rVert^2=0.
+\|x_n-x\|^2=\|x_n\|^2-2\operatorname{Re}\lang{}x_n,x\rang+\|x\|^2\to\|x\|^2-2\|x\|^2+\|x\|^2=0.
 $$
 
 故 $x_n$ 按范数收敛于 $x$.
@@ -389,19 +389,19 @@ $\blacksquare$
 设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$. 证明: $R(T)$ 是闭的当且仅当存在 $c>0$, 使得对任意 $x\in{}X$ 有
 
 $$
-c\lVert{}Tx\rVert\ge{}d(x,\ker{}T).
+c\|Tx\|\ge{}d(x,\ker{}T).
 $$
 
 ### 解答 3.2-1
 
-$\ker{}T=T^{-1}(0)$ 是 $X$ 的闭线性子空间. 按**例 1.4.14 (商空间)**, $X/\ker{}T$ 是 Banach 空间, 且 $\lVert[x]\rVert=d(x,\ker{}T)$.
+$\ker{}T=T^{-1}(0)$ 是 $X$ 的闭线性子空间. 按**例 1.4.14 (商空间)**, $X/\ker{}T$ 是 Banach 空间, 且 $\|[x]\|=d(x,\ker{}T)$.
 
-令 $\tilde{T}([x])=Tx$. 若 $[x]=[x']$, 则 $x-x'\in\ker{}T$, $Tx=Tx'$, 故 $\tilde{T}$ 良定义; 它显然线性, 且 $\lVert\tilde{T}([x])\rVert=\lVert{}Tx\rVert$. 又 $T$ 在 $\ker{}T$ 上为零, 故 $\lVert{}Tx\rVert=\lVert{}T(x+y)\rVert\le\lVert{}T\rVert\lVert{}x+y\rVert$ 对一切 $y\in\ker{}T$ 成立, 取 $y$ 使 $\lVert{}x+y\rVert$ 接近 $d(x,\ker{}T)$, 得 $\lVert{}Tx\rVert\le\lVert{}T\rVert{}d(x,\ker{}T)=\lVert{}T\rVert\lVert[x]\rVert$, 故 $\tilde{T}$ 有界. 于是 $\tilde{T}\in{}B(X/\ker{}T,Y)$, $R(\tilde{T})=R(T)$. 又 $\tilde{T}([x])=0$ 蕴含 $Tx=0$, 即 $x\in\ker{}T$, $[x]=0$, 故 $\tilde{T}$ 是单射.
+令 $\tilde{T}([x])=Tx$. 若 $[x]=[x']$, 则 $x-x'\in\ker{}T$, $Tx=Tx'$, 故 $\tilde{T}$ 良定义; 它显然线性, 且 $\|\tilde{T}([x])\|=\|Tx\|$. 又 $T$ 在 $\ker{}T$ 上为零, 故 $\|Tx\|=\|T(x+y)\|\le\|T\|\|x+y\|$ 对一切 $y\in\ker{}T$ 成立, 取 $y$ 使 $\|x+y\|$ 接近 $d(x,\ker{}T)$, 得 $\|Tx\|\le\|T\|d(x,\ker{}T)=\|T\|\|[x]\|$, 故 $\tilde{T}$ 有界. 于是 $\tilde{T}\in{}B(X/\ker{}T,Y)$, $R(\tilde{T})=R(T)$. 又 $\tilde{T}([x])=0$ 蕴含 $Tx=0$, 即 $x\in\ker{}T$, $[x]=0$, 故 $\tilde{T}$ 是单射.
 
-由**定理 3.2.4 (单射算子的值域闭性与下有界性)**, $R(\tilde{T})$ 闭当且仅当存在 $c_0>0$ 使 $\lVert\tilde{T}([x])\rVert\ge{}c_0\lVert[x]\rVert$ 对一切 $[x]$ 成立, 即
+由**定理 3.2.4 (单射算子的值域闭性与下有界性)**, $R(\tilde{T})$ 闭当且仅当存在 $c_0>0$ 使 $\|\tilde{T}([x])\|\ge{}c_0\|[x]\|$ 对一切 $[x]$ 成立, 即
 
 $$
-\lVert{}Tx\rVert\ge{}c_0d(x,\ker{}T),\quad\forall{}x\in{}X.
+\|Tx\|\ge{}c_0d(x,\ker{}T),\quad\forall{}x\in{}X.
 $$
 
 因 $R(\tilde{T})=R(T)$, 上式等价于 $R(T)$ 闭; 取 $c=\frac1{c_0}$ 即得所证形式.
@@ -413,73 +413,73 @@ $\blacksquare$
 用范数等价定理证明: $C[0,1]$ 按范数
 
 $$
-\lVert{}f\rVert_1=\int_{[0,1]}\lvert{}f(t)\rvert\,dm(t)
+\|f\|_1=\int_{[0,1]}|f(t)|\,dm(t)
 $$
 
 不是 Banach 空间.
 
 ### 解答 3.2-2
 
-记 $\lVert{}f\rVert_\infty=\max_{t\in[0,1]}\lvert{}f(t)\rvert$. 因 $\int_0^1\lvert{}f\rvert\,dm\le\lVert{}f\rVert_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\lVert\cdot\rVert_1$ 弱于 $\lVert\cdot\rVert_\infty$. 由**定理 1.6.9 (连续函数空间 $C(X)$ 的完备性)** (取 $X=[0,1]$), $(C[0,1],\lVert\cdot\rVert_\infty)$ 是 Banach 空间.
+记 $\|f\|_\infty=\max_{t\in[0,1]}|f(t)|$. 因 $\int_0^1|f|\,dm\le\|f\|_\infty$, 按**定义 3.2.2 (范数的强弱与等价)**, 范数 $\|\cdot\|_1$ 弱于 $\|\cdot\|_\infty$. 由**定理 1.6.9 (连续函数空间 $C(X)$ 的完备性)** (取 $X=[0,1]$), $(C[0,1],\|\cdot\|_\infty)$ 是 Banach 空间.
 
-若 $(C[0,1],\lVert\cdot\rVert_1)$ 也是 Banach 空间, 则由**定理 3.2.3 (范数等价定理)**, 两个范数等价, 特别存在 $C>0$ 使
-
-$$
-\lVert{}f\rVert_\infty\le{}C\lVert{}f\rVert_1,\quad\forall{}f\in{}C[0,1].
-$$
-
-取 $f_n(t)=\max\{0,1-nt\}$, 则 $f_n\in{}C[0,1]$, $\lVert{}f_n\rVert_\infty=1$, 而
+若 $(C[0,1],\|\cdot\|_1)$ 也是 Banach 空间, 则由**定理 3.2.3 (范数等价定理)**, 两个范数等价, 特别存在 $C>0$ 使
 
 $$
-\lVert{}f_n\rVert_1=\int_0^{1/n}(1-nt)\,dt=\frac1{2n}.
+\|f\|_\infty\le{}C\|f\|_1,\quad\forall{}f\in{}C[0,1].
 $$
 
-于是 $1=\lVert{}f_n\rVert_\infty\le\frac{C}{2n}\to0$, 矛盾. 故 $(C[0,1],\lVert\cdot\rVert_1)$ 不是 Banach 空间.
+取 $f_n(t)=\max\{0,1-nt\}$, 则 $f_n\in{}C[0,1]$, $\|f_n\|_\infty=1$, 而
+
+$$
+\|f_n\|_1=\int_0^{1/n}(1-nt)\,dt=\frac1{2n}.
+$$
+
+于是 $1=\|f_n\|_\infty\le\frac{C}{2n}\to0$, 矛盾. 故 $(C[0,1],\|\cdot\|_1)$ 不是 Banach 空间.
 
 $\blacksquare$
 
 ## 3.2-3 (乘子算子的范数与可逆性)
 
-对 Lebesgue 可测函数 $\varphi\in{}L^\infty[0,1]$, 定义 $L^2[0,1]$ 上的有界线性算子 $M_\varphi$ 为
+对 Lebesgue 可测函数 $\phi\in{}L^\infty[0,1]$, 定义 $L^2[0,1]$ 上的有界线性算子 $M_\phi$ 为
 
 $$
-M_\varphi(f)=\varphi{}f,\quad\forall{}f\in{}L^2[0,1].
+M_\phi(f)=\phi{}f,\quad\forall{}f\in{}L^2[0,1].
 $$
 
-证明: $\lVert{}M_\varphi\rVert=\lVert\varphi\rVert_\infty$, 并且 $M_\varphi$ 是可逆算子当且仅当存在正数 $c>0$, 使得对几乎处处的 $x\in[0,1]$ 成立不等式 $\lvert\varphi(x)\rvert>c$.
+证明: $\|M_\phi\|=\|\phi\|_\infty$, 并且 $M_\phi$ 是可逆算子当且仅当存在正数 $c>0$, 使得对几乎处处的 $x\in[0,1]$ 成立不等式 $|\phi(x)|>c$.
 
 ### 解答 3.2-3
 
-先证范数等式. 因 $\lvert\varphi(x)f(x)\rvert\le\lVert\varphi\rVert_\infty\lvert{}f(x)\rvert$ 几乎处处, $\lVert{}M_\varphi{}f\rVert_2\le\lVert\varphi\rVert_\infty\lVert{}f\rVert_2$, 故 $\lVert{}M_\varphi\rVert\le\lVert\varphi\rVert_\infty$.
+先证范数等式. 因 $|\phi(x)f(x)|\le\|\phi\|_\infty|f(x)|$ 几乎处处, $\|M_\phi{}f\|_2\le\|\phi\|_\infty\|f\|_2$, 故 $\|M_\phi\|\le\|\phi\|_\infty$.
 
-反之设 $\varepsilon>0$, 令 $E_\varepsilon=\{x\in[0,1]:\lvert\varphi(x)\rvert>\lVert\varphi\rVert_\infty-\varepsilon\}$. 由 $\lVert\varphi\rVert_\infty=\inf\{M:m(\lvert\varphi\rvert>M)=0\}$ 知 $m(E_\varepsilon)>0$. 取 $f=\chi_{E_\varepsilon}/\sqrt{m(E_\varepsilon)}$, 则 $\lVert{}f\rVert_2=1$ 且
+反之设 $\epsilon>0$, 令 $E_\epsilon=\{x\in[0,1]:|\phi(x)|>\|\phi\|_\infty-\epsilon\}$. 由 $\|\phi\|_\infty=\inf\{M:m(|\phi|>M)=0\}$ 知 $m(E_\epsilon)>0$. 取 $f=\chi_{E_\epsilon}/\sqrt{m(E_\epsilon)}$, 则 $\|f\|_2=1$ 且
 
 $$
-\lVert{}M_\varphi{}f\rVert_2\ge\lVert\varphi\rVert_\infty-\varepsilon.
+\|M_\phi{}f\|_2\ge\|\phi\|_\infty-\epsilon.
 $$
 
-故 $\lVert{}M_\varphi\rVert\ge\lVert\varphi\rVert_\infty$, 结合上一段得 $\lVert{}M_\varphi\rVert=\lVert\varphi\rVert_\infty$.
+故 $\|M_\phi\|\ge\|\phi\|_\infty$, 结合上一段得 $\|M_\phi\|=\|\phi\|_\infty$.
 
 $\blacksquare$
 
 再证可逆性的等价.
 
-充分性. 设存在 $c>0$ 使 $\lvert\varphi(x)\rvert>c$ 几乎处处成立. 则 $1/\varphi$ 可测且 $\lVert1/\varphi\rVert_\infty\le\frac1c$, 故 $M_{1/\varphi}\in{}B(L^2[0,1])$, 且
+充分性. 设存在 $c>0$ 使 $|\phi(x)|>c$ 几乎处处成立. 则 $1/\phi$ 可测且 $\|1/\phi\|_\infty\le\frac1c$, 故 $M_{1/\phi}\in{}B(L^2[0,1])$, 且
 
 $$
-M_{1/\varphi}M_\varphi{}f=f,\quad{}M_\varphi{}M_{1/\varphi}f=f,\quad\forall{}f\in{}L^2[0,1].
+M_{1/\phi}M_\phi{}f=f,\quad{}M_\phi{}M_{1/\phi}f=f,\quad\forall{}f\in{}L^2[0,1].
 $$
 
-按**定义 3.2.1 (可逆算子)**, $M_\varphi$ 可逆.
+按**定义 3.2.1 (可逆算子)**, $M_\phi$ 可逆.
 
 $\blacksquare$
 
-必要性. 设 $M_\varphi$ 可逆, 记 $S$ 为其有界逆. 则对一切 $f\in{}L^2[0,1]$,
+必要性. 设 $M_\phi$ 可逆, 记 $S$ 为其有界逆. 则对一切 $f\in{}L^2[0,1]$,
 
 $$
-\lVert{}f\rVert_2=\lVert{}SM_\varphi{}f\rVert_2\le\lVert{}S\rVert\lVert\varphi{}f\rVert_2.
+\|f\|_2=\|SM_\phi{}f\|_2\le\|S\|\|\phi{}f\|_2.
 $$
 
-令 $E=\{\lvert\varphi\rvert<\frac1{\lVert{}S\rVert}\}$. 若 $m(E)>0$, 取 $f=\chi_E/\sqrt{m(E)}$, 则 $\lVert\varphi{}f\rVert_2<\frac1{\lVert{}S\rVert}\lVert{}f\rVert_2$, 与上式矛盾. 故 $\lvert\varphi\rvert\ge\frac1{\lVert{}S\rVert}$ 几乎处处; 取 $c=\frac1{2\lVert{}S\rVert}>0$, 即得 $\lvert\varphi(x)\rvert>c$ 对几乎处处的 $x$ 成立.
+令 $E=\{|\phi|<\frac1{\|S\|}\}$. 若 $m(E)>0$, 取 $f=\chi_E/\sqrt{m(E)}$, 则 $\|\phi{}f\|_2<\frac1{\|S\|}\|f\|_2$, 与上式矛盾. 故 $|\phi|\ge\frac1{\|S\|}$ 几乎处处; 取 $c=\frac1{2\|S\|}>0$, 即得 $|\phi(x)|>c$ 对几乎处处的 $x$ 成立.
 
 $\blacksquare$

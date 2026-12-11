@@ -2,7 +2,7 @@
 
 > **极化恒等式 (1.13)**
 > 
-> 当 $H$ 是复内积空间时, 对 $x,y\in{}H$ 成立 $\lang{}x,y\rang=\frac14(\lVert{}x+y\rVert^2+i\lVert{}x+iy\rVert^2-\lVert{}x-y\rVert^2-i\lVert{}x-iy\rVert^2)$.
+> 当 $H$ 是复内积空间时, 对 $x,y\in{}H$ 成立 $\lang{}x,y\rang=\frac14(\|x+y\|^2+i\|x+iy\|^2-\|x-y\|^2-i\|x-iy\|^2)$.
 
 > **定理 1.3.4 (投影定理)**
 > 
@@ -10,27 +10,27 @@
 
 > **定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**
 > 
-> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F(x)=\lang{}x,y\rang$ 对一切 $x\in{}H$ 成立, 并且 $\lVert{}F\rVert=\lVert{}y\rVert$.
+> 设 $H$ 是 Hilbert 空间, $F$ 是 $H$ 上的连续线性泛函, 那么存在唯一的向量 $y\in{}H$, 使得 $F(x)=\lang{}x,y\rang$ 对一切 $x\in{}H$ 成立, 并且 $\|F\|=\|y\|$.
 
 > **定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)**
 > 
-> 设 $1\le{}p<\infty$, $\frac1p+\frac1q=1$. 若 $f$ 是 $l^p$ 上的连续线性泛函, 那么存在唯一的向量 $\eta\in{}l^q$, 使得 $f(x)=\sum_{\nu=1}^\infty{}x_\nu\eta_\nu$ 对一切 $x\in{}l^p$ 成立, 并且 $\lVert{}f\rVert=\lVert\eta\rVert_q$.
+> 设 $1\le{}p<\infty$, $\frac1p+\frac1q=1$. 若 $f$ 是 $l^p$ 上的连续线性泛函, 那么存在唯一的向量 $\eta\in{}l^q$, 使得 $f(x)=\sum_{\nu=1}^\infty{}x_\nu\eta_\nu$ 对一切 $x\in{}l^p$ 成立, 并且 $\|f\|=\|\eta\|_q$.
 
 > **定理 2.2.5 (Hermite 泛函的判据)**
 > 
-> 设 $H$ 是复 Hilbert 空间, $\varphi(\cdot,\cdot)$ 是 $H$ 上共轭双线性泛函. 那么 $\varphi$ 是 Hermite 泛函的充要条件是 $\varphi(x,x)$ 对一切 $x\in{}H$ 都是实数.
+> 设 $H$ 是复 Hilbert 空间, $\phi(\cdot,\cdot)$ 是 $H$ 上共轭双线性泛函. 那么 $\phi$ 是 Hermite 泛函的充要条件是 $\phi(x,x)$ 对一切 $x\in{}H$ 都是实数.
 
 > **推论 2.3.3 (范数是对偶单位球上的最大模)**
 > 
-> 对赋范线性空间 $X$ 中的元素 $x$, 有 $\lVert{}x\rVert=\max_{\lVert{}f\rVert=1}\lvert{}f(x)\rvert$.
+> 对赋范线性空间 $X$ 中的元素 $x$, 有 $\|x\|=\max_{\|f\|=1}|f(x)|$.
 
 > **推论 2.3.5 (稠密性的对偶判据)**
 > 
-> 设 $M$ 为赋范线性空间 $(X,\lVert\cdot\rVert)$ 中一个子集, 则元素 $x\in\overline{\operatorname{span}M}$ 当且仅当对任意满足 $f(M)=0$ 的线性泛函 $f\in{}X^*$, 有 $f(x)=0$.
+> 设 $M$ 为赋范线性空间 $(X,\|\cdot\|)$ 中一个子集, 则元素 $x\in\overline{\operatorname{span}M}$ 当且仅当对任意满足 $f(M)=0$ 的线性泛函 $f\in{}X^*$, 有 $f(x)=0$.
 
 > **注 3.2.1 (满射算子的有界右逆)**
 > 
-> 设 $X,Y$ 都是 Banach 空间, $T\in{}B(X,Y)$, 并且 $TX=Y$. 那么存在 $M>0$, 使得对任意的 $y\in{}Y$, 都存在 $x\in{}X$ 满足 $Tx=y$ 且 $\lVert{}x\rVert\le{}M\lVert{}y\rVert$.
+> 设 $X,Y$ 都是 Banach 空间, $T\in{}B(X,Y)$, 并且 $TX=Y$. 那么存在 $M>0$, 使得对任意的 $y\in{}Y$, 都存在 $x\in{}X$ 满足 $Tx=y$ 且 $\|x\|\le{}M\|y\|$.
 
 > **定理 3.2.2 (Banach 逆算子定理)**
 > 
@@ -90,13 +90,13 @@ $$
 
 ### 解答 3.3-2
 
-记 $c=\max_{0\le{}s,t\le1}\lvert{}K(s,t)\rvert$. 对 $s\in[0,1]$,
+记 $c=\max_{0\le{}s,t\le1}|K(s,t)|$. 对 $s\in[0,1]$,
 
 $$
-\lvert(Kf)(s)\rvert\le{}c\int_0^1\lvert{}f(t)\rvert{}dt\le{}c\lVert{}f\rVert_2,
+|(Kf)(s)|\le{}c\int_0^1|f(t)|dt\le{}c\|f\|_2,
 $$
 
-故 $K\in{}B(L^2[0,1])$, $\lVert{}K\rVert\le{}c$.
+故 $K\in{}B(L^2[0,1])$, $\|K\|\le{}c$.
 
 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $(L^2[0,1])^*$ 的每个元素唯一写成 $F_g$, 其中 $F_g(f)=\int_0^1f\bar{g}$, 且 $g\mapsto{}F_g$ 是保范的共轭线性双射. 按**定义 3.3.1 (共轭算子)**, 对 $f\in{}L^2[0,1]$,
 
@@ -110,7 +110,7 @@ $$
 (K^*F_g)(f)=\int_0^1f(t)\overline{\int_0^1\overline{K(t,s)}g(s)\,ds}\,dt=F_h(f),\quad{}h(t)=\int_0^1\overline{K(t,s)}g(s)\,ds.
 $$
 
-$h$ 连续, 且 $\lVert{}h\rVert_2\le{}c\lVert{}g\rVert_2$, 故 $F_h\in(L^2[0,1])^*$. 于是
+$h$ 连续, 且 $\|h\|_2\le{}c\|g\|_2$, 故 $F_h\in(L^2[0,1])^*$. 于是
 
 $$
 K^*F_g=F_h,
@@ -128,37 +128,37 @@ $\blacksquare$
 
 ## 3.3-4 ($L^2[0,1]$ 上乘法算子的共轭)
 
-对 Lebesgue 可测函数 $\varphi\in{}L^\infty([0,1])$ 定义 $M_\varphi{}f=\varphi{}f$, $f\in{}L^2([0,1])$, 这里 $L^2([0,1])$ 是 $[0,1]$ 上复值平方可积空间. 分别在 $L^2([0,1])$ 视为 Banach 空间与 Hilbert 空间的两种情况下, 计算 $M_\varphi^*$.
+对 Lebesgue 可测函数 $\phi\in{}L^\infty([0,1])$ 定义 $M_\phi{}f=\phi{}f$, $f\in{}L^2([0,1])$, 这里 $L^2([0,1])$ 是 $[0,1]$ 上复值平方可积空间. 分别在 $L^2([0,1])$ 视为 Banach 空间与 Hilbert 空间的两种情况下, 计算 $M_\phi^*$.
 
 ### 解答 3.3-4
 
 先按 Banach 空间算. 由**定理 2.2.2 (Hilbert 空间上的 Riesz 表示定理)**, $(L^2[0,1])^*$ 的每个元素唯一写成 $F_\psi(f)=\int_0^1f\bar{\psi}$, 且 $\psi\mapsto{}F_\psi$ 是保范的共轭线性双射. 按**定义 3.3.1 (共轭算子)**, 对 $f\in{}L^2[0,1]$,
 
 $$
-(M_\varphi^*F_\psi)(f)=F_\psi(\varphi{}f)=\int_0^1\varphi{}f\bar{\psi}=\int_0^1f\overline{\bar{\varphi}\psi}=F_{\bar{\varphi}\psi}(f),
+(M_\phi^*F_\psi)(f)=F_\psi(\phi{}f)=\int_0^1\phi{}f\bar{\psi}=\int_0^1f\overline{\bar{\phi}\psi}=F_{\bar{\phi}\psi}(f),
 $$
 
 故
 
 $$
-M_\varphi^*F_\psi=F_{\bar{\varphi}\psi}.
+M_\phi^*F_\psi=F_{\bar{\phi}\psi}.
 $$
 
 再按 Hilbert 空间算. 由**定义 3.3.2**,
 
 $$
-\lang{}M_\varphi{}f,g\rang=\int_0^1\varphi{}f\bar{g}=\int_0^1f\overline{\bar{\varphi}g}=\lang{}f,\bar{\varphi}g\rang,\quad{}f,g\in{}L^2[0,1],
+\lang{}M_\phi{}f,g\rang=\int_0^1\phi{}f\bar{g}=\int_0^1f\overline{\bar{\phi}g}=\lang{}f,\bar{\phi}g\rang,\quad{}f,g\in{}L^2[0,1],
 $$
 
-故 $M_\varphi^*g=\bar{\varphi}g$.
+故 $M_\phi^*g=\bar{\phi}g$.
 
-两种情形的答案相同, 都是乘 $\bar{\varphi}$. 要紧的是 $(L^2[0,1])^*$ 与 $L^2[0,1]$ 的等同 $\psi\mapsto{}F_\psi$ 是共轭线性的: 把 $F_\psi$ 直接读成 $\psi$, $M_\varphi^*$ 就是 $\psi\mapsto\bar{\varphi}\psi$; 若改按双线性配对 $f\mapsto\int_0^1f\psi$ 记对偶元, 同一算子写成 $\psi\mapsto\varphi\psi$. 后一种写法见于把 $(L^p)^*$ 与 $L^q$ 按积分配对等同的场合, 它与前一种是同一算子的两种记法; 把 $\psi\mapsto{}F_\psi$ 当线性映射, 则会在此处多出或漏掉一个共轭.
+两种情形的答案相同, 都是乘 $\bar{\phi}$. 要紧的是 $(L^2[0,1])^*$ 与 $L^2[0,1]$ 的等同 $\psi\mapsto{}F_\psi$ 是共轭线性的: 把 $F_\psi$ 直接读成 $\psi$, $M_\phi^*$ 就是 $\psi\mapsto\bar{\phi}\psi$; 若改按双线性配对 $f\mapsto\int_0^1f\psi$ 记对偶元, 同一算子写成 $\psi\mapsto\phi\psi$. 后一种写法见于把 $(L^p)^*$ 与 $L^q$ 按积分配对等同的场合, 它与前一种是同一算子的两种记法; 把 $\psi\mapsto{}F_\psi$ 当线性映射, 则会在此处多出或漏掉一个共轭.
 
 $\blacksquare$
 
 ## 3.3-5 ($l^p$ 上移位算子的范数与共轭)
 
-设 $T$ 是 $l^p$ ($1\le{}p<\infty$) 上有界线性算子, 且 $Te_n=e_{n+1}$ ($n=1,2,\ldots$), 其中 $e_n$ 为第 $n$ 个位置为 $1$, 其他为 $0$ 的数列. 求出 $\lVert{}T\rVert$ 及 $T^*$.
+设 $T$ 是 $l^p$ ($1\le{}p<\infty$) 上有界线性算子, 且 $Te_n=e_{n+1}$ ($n=1,2,\ldots$), 其中 $e_n$ 为第 $n$ 个位置为 $1$, 其他为 $0$ 的数列. 求出 $\|T\|$ 及 $T^*$.
 
 ### 解答 3.3-5
 
@@ -168,7 +168,7 @@ $$
 Tx=\sum_{n=1}^{\infty}x_ne_{n+1}=(0,x_1,x_2,\ldots),\quad{}x=(x_1,x_2,\ldots)\in{}l^p.
 $$
 
-于是 $\lVert{}Tx\rVert_p=\lVert{}x\rVert_p$; 又 $\lVert{}Te_1\rVert_p=\lVert{}e_2\rVert_p=1=\lVert{}e_1\rVert_p$, 故 $\lVert{}T\rVert=1$.
+于是 $\|Tx\|_p=\|x\|_p$; 又 $\|Te_1\|_p=\|e_2\|_p=1=\|e_1\|_p$, 故 $\|T\|=1$.
 
 由**定理 2.2.3 ($l^p$ 空间上的 Riesz 表示定理)**, $(l^p)^*$ 与 $l^q$ 等同, $f_\eta(x)=\sum_{n=1}^{\infty}x_n\eta_n$. 对 $\eta\in{}l^q$ 与 $x\in{}l^p$,
 
@@ -176,20 +176,20 @@ $$
 (T^*f_\eta)(x)=f_\eta(Tx)=\sum_{n=1}^{\infty}x_n\eta_{n+1}=f_{S\eta}(x),\quad{}S\eta=(\eta_2,\eta_3,\ldots),
 $$
 
-故 $T^*$ 在 $l^q$ 上就是左移位 $S$. 由 $\lVert{}S\eta\rVert_q\le\lVert\eta\rVert_q$ 与 $\lVert{}Se_2\rVert_q=\lVert{}e_1\rVert_q=1$ 得 $\lVert{}T^*\rVert=1$.
+故 $T^*$ 在 $l^q$ 上就是左移位 $S$. 由 $\|S\eta\|_q\le\|\eta\|_q$ 与 $\|Se_2\|_q=\|e_1\|_q=1$ 得 $\|T^*\|=1$.
 
 $\blacksquare$
 
 ## 3.3-6 (酉算子的满射与等距刻画)
 
-设 $U$ 是 Hilbert 空间 $H$ 上的有界算子. 证明: $U$ 是酉算子当且仅当 $U$ 是一个满射且 $U$ 是等距, 即 $\lVert{}Ux\rVert=\lVert{}x\rVert$ 对一切 $x\in{}H$ 成立.
+设 $U$ 是 Hilbert 空间 $H$ 上的有界算子. 证明: $U$ 是酉算子当且仅当 $U$ 是一个满射且 $U$ 是等距, 即 $\|Ux\|=\|x\|$ 对一切 $x\in{}H$ 成立.
 
 ### 解答 3.3-6
 
 设 $U$ 是酉算子, 即 $U^*U=UU^*=I$. 对 $x\in{}H$,
 
 $$
-\lVert{}Ux\rVert^2=\lang{}Ux,Ux\rang=\lang{}U^*Ux,x\rang=\lVert{}x\rVert^2,
+\|Ux\|^2=\lang{}Ux,Ux\rang=\lang{}U^*Ux,x\rang=\|x\|^2,
 $$
 
 故 $U$ 等距. 对 $y\in{}H$ 取 $x=U^*y$, 则 $Ux=UU^*y=y$, 故 $U$ 满射.
@@ -197,7 +197,7 @@ $$
 反之设 $U$ 满射且等距. 等距给出 $Ux=0$ 时 $x=0$, 故 $U$ 单射, 结合满射得 $U$ 是双射. 由**极化恒等式 (1.13)**, 对 $x,y\in{}H$,
 
 $$
-\lang{}Ux,Uy\rang=\frac14\sum_{k=0}^3i^k\lVert{}Ux+i^kUy\rVert^2=\frac14\sum_{k=0}^3i^k\lVert{}U(x+i^ky)\rVert^2=\frac14\sum_{k=0}^3i^k\lVert{}x+i^ky\rVert^2=\lang{}x,y\rang,
+\lang{}Ux,Uy\rang=\frac14\sum_{k=0}^3i^k\|Ux+i^kUy\|^2=\frac14\sum_{k=0}^3i^k\|U(x+i^ky)\|^2=\frac14\sum_{k=0}^3i^k\|x+i^ky\|^2=\lang{}x,y\rang,
 $$
 
 其中第二步用了 $U$ 的线性, 第三步用了等距. 于是
@@ -230,7 +230,7 @@ $$
 
 故 $\lang{}Tx,x\rang$ 是实数.
 
-反之设 $\lang{}Tx,x\rang$ 对一切 $x\in{}H$ 为实数. 令 $\varphi(x,y)=\lang{}Tx,y\rang$, 则 $\varphi$ 是 $H$ 上的共轭双线性泛函, 且 $\lvert\varphi(x,y)\rvert\le\lVert{}T\rVert\lVert{}x\rVert\lVert{}y\rVert$; 由题设 $\varphi(x,x)$ 实值, 按**定理 2.2.5 (Hermite 泛函的判据)**, $\varphi$ 是 Hermite 泛函, 即
+反之设 $\lang{}Tx,x\rang$ 对一切 $x\in{}H$ 为实数. 令 $\phi(x,y)=\lang{}Tx,y\rang$, 则 $\phi$ 是 $H$ 上的共轭双线性泛函, 且 $|\phi(x,y)|\le\|T\|\|x\|\|y\|$; 由题设 $\phi(x,x)$ 实值, 按**定理 2.2.5 (Hermite 泛函的判据)**, $\phi$ 是 Hermite 泛函, 即
 
 $$
 \lang{}Tx,y\rang=\overline{\lang{}Ty,x\rang}=\lang{}x,Ty\rang=\lang{}T^*x,y\rang,\quad{}\forall{}x,y\in{}H,
@@ -249,10 +249,10 @@ $\blacksquare$
 由**定理 1.3.4 (投影定理)**, 每个 $x\in{}H$ 唯一分解为 $x=Px+(x-Px)$, 其中 $Px\in{}L$, $x-Px\perp{}L$. 于是
 
 $$
-\lVert{}x\rVert^2=\lVert{}Px\rVert^2+\lVert{}x-Px\rVert^2\ge\lVert{}Px\rVert^2,
+\|x\|^2=\|Px\|^2+\|x-Px\|^2\ge\|Px\|^2,
 $$
 
-故 $P$ 有界, $\lVert{}P\rVert\le1$; 又 $Px\in{}L$ 给出 $P(Px)=Px$, 即 $P^2=P$.
+故 $P$ 有界, $\|P\|\le1$; 又 $Px\in{}L$ 给出 $P(Px)=Px$, 即 $P^2=P$.
 
 对 $x,y\in{}H$, 由 $Px\in{}L$ 与 $y-Py\perp{}L$ 得 $\lang{}Px,y-Py\rang=0$, 故
 
@@ -288,22 +288,22 @@ $\blacksquare$
 
 ## 3.3-12 (满射与共轭算子的下有界性)
 
-设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$. 证明: $T$ 是满射当且仅当 $T^*$ 是下有界的, 即存在正数 $c$ 使得对任意 $y^*\in{}Y^*$, 有 $\lVert{}T^*y^*\rVert\ge{}c\lVert{}y^*\rVert$.
+设 $X,Y$ 是 Banach 空间, $T\in{}B(X,Y)$. 证明: $T$ 是满射当且仅当 $T^*$ 是下有界的, 即存在正数 $c$ 使得对任意 $y^*\in{}Y^*$, 有 $\|T^*y^*\|\ge{}c\|y^*\|$.
 
 ### 解答 3.3-12
 
-设 $T$ 满射. 由**注 3.2.1 (满射算子的有界右逆)**, 存在 $M>0$, 使每个 $y\in{}Y$ 都有原像 $x$ 满足 $\lVert{}x\rVert\le{}M\lVert{}y\rVert$. 任取 $y^*\in{}Y^*$, $y^*\ne0$. 由**推论 2.3.3 (范数是对偶单位球上的最大模)**, 存在 $\lVert{}y_0\rVert=1$ 使 $\lvert{}y^*(y_0)\rvert=\lVert{}y^*\rVert$; 乘以模为 $1$ 的数后不妨设 $y^*(y_0)=\lVert{}y^*\rVert$. 取 $x$ 使 $Tx=y_0$, 则 $\lVert{}x\rVert\le{}M$, 且
+设 $T$ 满射. 由**注 3.2.1 (满射算子的有界右逆)**, 存在 $M>0$, 使每个 $y\in{}Y$ 都有原像 $x$ 满足 $\|x\|\le{}M\|y\|$. 任取 $y^*\in{}Y^*$, $y^*\ne0$. 由**推论 2.3.3 (范数是对偶单位球上的最大模)**, 存在 $\|y_0\|=1$ 使 $|y^*(y_0)|=\|y^*\|$; 乘以模为 $1$ 的数后不妨设 $y^*(y_0)=\|y^*\|$. 取 $x$ 使 $Tx=y_0$, 则 $\|x\|\le{}M$, 且
 
 $$
-\lVert{}T^*y^*\rVert=\sup_{\lVert{}z\rVert\le1}\lvert{}y^*(Tz)\rvert\ge\frac{\lvert{}y^*(Tx)\rvert}{\lVert{}x\rVert}=\frac{\lVert{}y^*\rVert}{\lVert{}x\rVert}\ge\frac1M\lVert{}y^*\rVert.
+\|T^*y^*\|=\sup_{\|z\|\le1}|y^*(Tz)|\ge\frac{|y^*(Tx)|}{\|x\|}=\frac{\|y^*\|}{\|x\|}\ge\frac1M\|y^*\|.
 $$
 
 $y^*=0$ 时不等式平凡, 取 $c=\frac1M$ 即得 $T^*$ 下有界.
 
-反之设 $\lVert{}T^*y^*\rVert\ge{}c\lVert{}y^*\rVert$ 对一切 $y^*\in{}Y^*$ 成立. $T^*y^*=0$ 给出 $\lVert{}y^*\rVert=0$, 故 $T^*$ 单射. 又设 $T^*y_n^*\to{}z$, 则
+反之设 $\|T^*y^*\|\ge{}c\|y^*\|$ 对一切 $y^*\in{}Y^*$ 成立. $T^*y^*=0$ 给出 $\|y^*\|=0$, 故 $T^*$ 单射. 又设 $T^*y_n^*\to{}z$, 则
 
 $$
-\lVert{}y_n^*-y_m^*\rVert\le\frac1c\lVert{}T^*y_n^*-T^*y_m^*\rVert\to0,
+\|y_n^*-y_m^*\|\le\frac1c\|T^*y_n^*-T^*y_m^*\|\to0,
 $$
 
 故 $\{y_n^*\}$ 收敛于某 $y^*\in{}Y^*$, 由 $T^*$ 连续得 $z=T^*y^*$, 即 $R(T^*)$ 闭. 按**引理 3.3.2 (共轭算子单射且值域闭蕴含满射)**, $T$ 是满射.
