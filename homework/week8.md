@@ -120,12 +120,12 @@ $$
 
 # 2.4-3 (吸收闭凸集的 Minkowski 泛函)
 
-设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p(x)$ 是 $M$ 的 Minkowski 泛函, 那么 $p(x)$ 是下半连续的, 且有 $M=\{x\in{}X:p(x)\le1\}$. 此外, 如果 $M$ 还是有界的, 那么 $p(x)$ 满足 $p(x)=0\Leftrightarrow{}x=0$.
+设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的吸收闭凸集, 那么 $0\in{}M$. 如果 $p(x)$ 是 $M$ 的 Minkowski 泛函, 那么 $p(x)$ 是下半连续的, 且有 $M=\{x\in{}X:p(x)\le1\}$. 此外, 如果 $M$ 还是有界的, 那么 $p(x)$ 满足 $p(x)=0\iff{}x=0$.
 
 # 2.4-4 (Minkowski 泛函与内点, 闭包的关系)
 
 设 $V$ 是实赋范线性空间, $M$ 是 $V$ 的真凸子集, $0\in{}M^{\circ}$, $p(x)$ 是 $M$ 的 Minkowski 泛函, 证明:
 
-(i) $x\in{}M^{\circ}\Leftrightarrow{}p(x)<1$;
+(i) $x\in{}M^{\circ}\iff{}p(x)<1$;
 
 (ii) $\bar{M^{\circ}}=\bar{M}$.
