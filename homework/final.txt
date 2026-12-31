@@ -1,0 +1,225 @@
+主要概念. 度量空间, 赋范空间, 希尔伯特, 三大收敛.
+
+重要定理的叙述. 线性算子三大定理.
+
+第一章. 度量空间, 赋范线性空间, 内积空间的定义, 性质. 正交基, 帕塞瓦尔不等式, 等式. 不动点定理, aa 定理.
+
+注重定理的应用. 不动点定理证明不动点, 证明方程有唯一解.
+
+里斯表示定理. black? 定理.
+
+第二章. 有界算子的性质, 定义. 巴拿赫延拓定理的应用. 凸集分离, 自反性的概念. 三大收敛.
+
+第三章. 三大定理: 开映射, 闭算子, 闭图像, 拓扑? 定理. 条件, 结论要说清楚. 共轭算子, 给个算子, 求其共轭.
+
+第四章. 书上的概念, 定理的证明. 剩余谱, 连续谱的概念. 谱的域解释.
+
+重点是经典定理的简单应用.
+
+---
+
+习题.
+
+度量空间的定义? 举例说明度量空间不一定是赋范线性空间.
+
+正定性. d(x,y)=0 iff x=y.
+对称性. d(x,y)=d(y,x).
+三角不等式. d(x,y) le d(x,z)+d(z,y).
+
+关键在于赋范线性空间有齐次性. p(alpha,x)=|alpha|p(x).
+
+R^n 上 sqrt((x_{1}-y_{1})^2+...+(x_{n}-y_{n})^2) 是个范数. 根号去掉: (x_{1}-y_{1})^2+...+(x_{n}-y_{n})^2 就不再是范数, 因为不满足齐次性. 但它仍然是度量.
+
+完备性的判断. l^infty 空间在 ||x||_infty=sup_{j ge1}|x_j| 下是巴拿赫空间.
+
+证明 ||x||_\infty 是范数. 正定性, 齐次性, 三角不等式.
+
+完备性.  x^(n)=((x)_1^(1),...,(x)_n^(n),...),
+
+||x^(n)-x^(m)||_infty to 0.
+
+|x_j^(n)-x_j^(m)|_infty le ||x^(n)-x^(m)||_infty to 0
+
+则存在 x_j=lim_{n to infty} x_j^(n) x=(x_j)_{j ge1}.
+
+当取 N_0 当 n ge N_0 时, ||x^(n)-x^(N_0)||_infty le 1,
+
+|x^(n)|<1+||x_0^{n_0}||_infty
+
+|x_j^(n)|<||x^(n)||_infty<M.
+
+x in l^infty. 给定 epsilon>0. 取与 j 无关的 N,
+
+对任意的 m, n ge N, 任意的 j ge1,
+
+都有 |x_j^(n)-x_j^(m)|le||x^(n)-x^(m)||_infty<epsilon/2.
+
+固定 n ge N, j 令 m to infty,
+
+|x_j^(n)-x_j|le epsilon/2. 则取 j 的上确界
+
+||x^(n)-x||_infty le epsilon/2 < epsilon.
+
+有界线性算子的刻画. 设 X, Y 是赋范线性空间.
+
+T circ X to Y. 证明 T 是一个有界线性算子
+
+iff T 线性且对 X 中任意有界集合. T(B) 是 Y 中任意有界集.
+
+必要性. 设 T 有界. 任取有界集 B subset X.
+
+存在 R>0, 使得 B 包含于以 0 为中心, 半径为 R 的
+
+闭球.
+
+||TX||_Y le ||T|| ||x||_X le R||T||, 任意的 x in B.
+
+充分性. T 线性. 将有界集映成有界集.
+
+B_X={z in X: ||z||_X le 1}, T(B_X) 有界.
+
+则存在 M, 使得对于任意的 z in B_X, 有 ||Tz||_Y le M.
+
+||Tx||_Y=||x||_X ||T(x/||x||_X)||_Y le M||x||.
+
+sup||Tx||_Y/||x||_X=||T||<M.
+
+设 L 为赋范线性空间 X 线性子空间 T in B(L^infty).
+
+证明存在 tilde T in B(X,l^infty),
+
+使得 tilde T_L=T 且 ||tilde T||=||T||.
+
+n ge 1, 令 pi_n: l^infty to mathbb K 第 n 个坐标映射.
+
+pi_n(a)=a_n. f_n=pi_n circ T.
+
+f_n(x)=(Tx)_n.
+
+|f_n(x)| le ||Tx||_infty le ||T|| ||x||.
+
+对每个 f_n 应用 HB 延拓定理. tilde f_n in X^*
+
+满足 f_n vert_L=f_n. ||tilde f_n||=||f_n|| le ||T||.
+
+tilde T(x)=(tilde f_1(x),...,tilde f_n(x),...)
+
+对任意的 x in X,
+
+sup_(n ge 1)|tilde f_n(x)| le sup_{n ge 1} ||tilde f_{n}|| ||x|| le ||T|| ||x||<infty.
+
+tilde Tx in l^infty 且 ||tilde T|| le ||T||.
+
+设 x in L 对每个 n, (tilde T x)_n=f_n(x)=(Tx)_n.
+
+tilde T vert_L=T.
+
+||T||=sup_{x in L, ||x|| le 1} ||tilde T x||
+
+le sup_{x in X, ||x|| le 1} ||tilde T x||_infty=||tilde T||implies||tilde T||=||T||.
+
+设 X 赋范线性空间 f_k f in X^* 叙述 f_k 范数收敛, 弱收敛, 弱*收敛到 f 的定义.
+
+且举例说明 X^* 中, 弱收敛 not = 依范数收敛.
+
+范数收敛. ||f_k-f||_X^*=sup|f_k(x)-f_k| to 0.
+
+弱收敛. f_k to f iff F(f_k) to F(f), F in X^*.
+
+弱 * 收敛. f_k overstick{*}{to} f iff f_k(x) to f(x), 任意的 x in X.
+
+取 X in l^2. 对 x=(x_j)_(j ge 1). 令 f_k(x)=x_k,
+
+|x_k|le||x||_2, e_k 满足 ||e_k||_2=f(e_k)=1.
+
+||f_k||=1, 固定 x in l^2. sum_j|x_j|^2 < infty.
+
+x_k to 0 弱 * 收敛, l^2 是希尔伯特空间
+
+自反, 对任意的 F in X^**, 存在 x in X,
+
+F(f_k)=(J_x)(f_k)=x_k to 0.
+
+f_k to 0. 若依范数收敛, 极限为 0. 与 ||f||_k=1 矛盾.
+
+设 H 为希尔伯特空间. A, M, N subset H.
+
+L=span(M cap N). 证明 A^perp 是 H 闭线性子空间.
+
+L^perp=M^perp cap N^perp.
+
+x_n in A^perp 且 x_n to x.
+
+固定 a in A, lang a, x_n rang=0.
+
+|lang x, a rang|=|lang x-x_n,a rang| le
+
+||x_n-x|| ||a|| to 0 implies x in A^perp.
+
+由 M, N le L 与 L 正交向量与 M, N 正交.
+
+因此 L^perp le M^perp cap M^perp.
+
+反过来, 取 x in M^perp cap N^perp, 取 z in L,
+
+有线性组合 z=\sum_{j=1}^m k_j a_j,
+
+a_j in M cap N 与 lang x, z rang=\sum_{j=1}^m bar k_j lang x, a_j rang =v.
+
+x in L^perp, M^perp cap N^perp subset L^perp.
+
+设 M 为希尔伯特空间 H 的闭线性子空间. P_M 为到 M 正交投影. 证明 P_M^2=P_M,
+
+且对任意的 x, y in H, 均有 lang P_n x, y rang=lang x, P_n y rang.
+
+H=M+M^perp. P_m H=M.
+
+若 z in M, 则正交分解为 z=z+0.
+
+P_n z=z. x in H, P_m^2 x=P_m(P_m x)=P_m x
+
+implies P_m^2=P_m.
+
+x, y in H. 正交分解, x=x_M+x_perp.
+
+y=y_M+y_perp.
+
+lang P_m x,y rang=lang x_n, y_n+y_perp rang=lang x_m, y_m rang.
+
+设 Omega in R^n 有界区域. K in L^2(Omega times Omega), 在复希尔伯特空间 L^2(Omega) 上定义
+
+(Tn)(x)=int_Omega k(x,y) u(y) dy
+
+证明 T 有界线性. 求共轭算子 T^*. 证明金算子.
+
+固定 x, 由柯西施瓦茨公式, |(Tu)(x)|^2=(int_Omega K(x,y)u(y)dy)^2
+
+le (int_Omega|k(x,y)|^2dy)||u||_2^2.
+
+|(Tu)(x)|^2/||u||_2^2 le int_Omega |k(x,y)|^dy le M.
+
+有界线性.
+
+lang Tu, v rang=lang u, T^*v rang
+
+lang Tu,v rang=int_Omega u(y)(int_Omega k(x,y)v(x)dx)dy
+
+=iint_{Omega times Omega}K(x,y)u(y)bar v(x)dydx.
+
+bar T^*v(y)=int_Omega K(x,y)bar v(x) dx
+
+T^* v(y)=bar(int_Omega K(x,y)bar v(x) dx).
+
+K in L^2(Omega times Omega), 用有限秩核逼近 k
+
+implies T 可用有限秩算子逼近
+
+L^2(Omega times Omega) 可分, 由简单函数逼近.
+
+||k_n-k||_{L^2(Omega times Omega)} to 0.
+
+k_n 写成 sum_{i=1}^{N_n} a_i^(n)(x)b_i^(n)(y).
+
+(T_n u)(x)=sum_{i=1}^{N_n} a_i^(n)(x) int_Omega b_i^(n) (y)u(y)dy
+
+T_n 有限秩, ||T_n-T|| le ||k_n-k||_L^2 to 0, T 紧.
